@@ -1,0 +1,69 @@
+name: CybeDefend
+description: >-
+  CybeDefend AppSec Community Edition is an open source application security
+  platform, a self-hosted Snyk alternative. It gathers the findings of your code
+  scanners in one dashboard: static analysis (SAST), open source dependencies
+  (SCA), leaked secrets, infrastructure as code and CI workflows, with an MCP
+  server for coding agents.
+instructions: >-
+  The first start takes a few minutes (about 30 containers, about 3 GB of RAM).
+  Open the main domain, then enter the setup token, the value of
+  CYBEDEFEND_SETUP_TOKEN in the Environment tab, to create the first
+  administrator. Sign-in needs HTTPS on the three domains (app, storage-, mcp-).
+  Every key of the stack is derived from the master key in the master-key
+  volume, generated on the first start; back it up with the postgres-data and
+  storage-data volumes.
+changeLog:
+  - date: 2026-11-29
+    description: First release (CybeDefend v1.0.2)
+links:
+  - label: Website
+    url: https://www.cybedefend.com/open-source
+  - label: Documentation
+    url: https://github.com/CybeDefend/cybedefend/tree/v1.0.2/deploy/community
+  - label: Github
+    url: https://github.com/CybeDefend/cybedefend
+contributors:
+  - name: CybeDefend
+    url: https://github.com/CybeDefend
+schema:
+  type: object
+  required:
+    - serviceName
+  properties:
+    serviceName:
+      type: string
+      title: Service Name
+      default: cybedefend
+benefits:
+  - title: Every Scanner in One Dashboard
+    description:
+      Opengrep, Trivy, Gitleaks, zizmor and any tool that writes SARIF 2.1.0
+      land in one place, from SAST to dependencies, secrets, IaC and CI.
+  - title: Self-Hosted
+    description:
+      The whole platform runs on your server, with its own PostgreSQL, Redis and
+      S3-compatible object storage.
+  - title: Built for Coding Agents
+    description:
+      An MCP server your coding agents read, so they fix what the platform
+      found.
+features:
+  - title: Triage and Policies
+    description:
+      Your team triages findings, sets the policies that decide what blocks a
+      release, and follows each fix.
+  - title: Compliance Reports
+    description: OWASP Top 10 and CWE Top 25 reports in JSON, HTML or PDF.
+  - title: Teams and Integrations
+    description:
+      Projects, teams, roles and invitations, with GitHub, GitLab, Jira and
+      Slack integrations.
+  - title: CLI and CI Imports
+    description:
+      The CLI and CI jobs import results through the app's /api/ with a personal
+      access token.
+tags:
+  - Security
+  - Developer Tools
+  - DevSecOps
