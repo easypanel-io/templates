@@ -1,0 +1,122 @@
+name: Termalin Connector
+description: >-
+  Termalin Connector is the outbound-only agent of Termalin, an SSH client for
+  Windows, macOS, Linux, iOS and Android. It runs in one container on any
+  machine of a network, dials out to Termalin and reaches the servers, internal
+  sites and desktops on that network, with no inbound port open. The image is
+  about 5 MB, the static Connector, CA certificates and nothing else (no shell,
+  no package manager, no SSH server). It runs as uid 10001 and keeps its config
+  in the /data volume. The Connector is a hosted feature, so it needs a Termalin
+  account on Pro or the 14-day trial. The image is free to pull.
+instructions: >-
+  Get an enrolment token in the Termalin cabinet at https://termal.in/account
+  (Servers > Add a server > type Connector > Get install command). The token is
+  the last part of the install link shown there, after https://termal.in/i/.
+  Paste it into Enrolment Token. For the terminal, commands and files, also set
+  SSH Target to the host:port of an SSH server (this server's LAN address, or
+  another machine). Inside the container 127.0.0.1 is the container itself,
+  which has no SSH server. Internal sites and remote desktops (RDP, VNC) need no
+  SSH server. Then deploy. On the first start the Connector enrols, prints the
+  sign-in line in the service logs and connects. Put that line into
+  ~/.ssh/authorized_keys of the login user on the SSH server. The token, SSH
+  Target, SSH Login User and Connector Name are used only on that first start.
+  Later starts just connect, and the data volume keeps the enrolment. To enrol
+  again, remove the volume and deploy with a new token. The service has no
+  domain and publishes no port. Keep one replica. The container never updates
+  itself, so to update set a new image tag and deploy.
+changeLog:
+  - date: 2026-12-02
+    description: First release
+links:
+  - label: Website
+    url: https://termal.in
+  - label: Documentation
+    url: https://termal.in/connector-docker/
+  - label: GitHub
+    url: https://github.com/termalinapp/termalin
+  - label: Docker Hub
+    url: https://hub.docker.com/r/termalin/termalin-connector
+contributors:
+  - name: Termalin
+    url: https://github.com/termalinapp
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - termalinToken
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: termalin-connector
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: termalin/termalin-connector:0.2.13
+    termalinToken:
+      type: string
+      title: Enrolment Token
+      description: From the Termalin cabinet. Used only on the first start.
+    termalinTarget:
+      type: string
+      title: SSH Target
+      description:
+        Optional. The host:port of the SSH server that terminals, commands and
+        files go to, for example 192.168.1.10:22.
+    termalinUser:
+      type: string
+      title: SSH Login User
+      description:
+        Optional. Login user on that SSH server. Empty means the account's
+        default.
+    termalinName:
+      type: string
+      title: Connector Name
+      description: Name shown in the Termalin cabinet.
+      default: easypanel
+benefits:
+  - title: No Inbound Port
+    description:
+      The Connector opens a connection to Termalin and keeps it alive. It never
+      listens on a port, so there is nothing inbound to allow, forward or scan.
+  - title: One Container For A Network
+    description:
+      One container reaches the servers, internal sites and desktops on its
+      network. Internal sites and desktops can name any private address.
+  - title: Small Image
+    description:
+      About 5 MB, with no shell, no package manager and no SSH server. It runs
+      as uid 10001.
+  - title: Built In The Open
+    description:
+      The image is built in the public termalinapp/termalin repository, only
+      from the signed release binaries on termal.in, each checked against the
+      release manifest and its signature.
+features:
+  - title: Terminal, Commands And Files
+    description:
+      Terminal, commands, files over SFTP, metrics and backups for the SSH
+      server set as SSH Target, signed in with Termalin's short-lived
+      certificates.
+  - title: Internal Sites
+    description:
+      Internal sites do not go through SSH. The Connector connects to the site's
+      own host:port directly.
+  - title: Remote Desktops
+    description:
+      RDP and VNC desktops on the network open through the Connector, with no
+      SSH server needed.
+  - title: Private Addresses Only
+    description:
+      Dial targets must be on the private network. The Connector is not a relay
+      to the internet, and cloud metadata addresses are always refused.
+  - title: Six Architectures
+    description:
+      One multi-arch image for linux/amd64, linux/arm64, linux/arm/v7,
+      linux/arm/v6, linux/386 and linux/riscv64.
+tags:
+  - Remote Access
+  - Networking
+  - SSH
+  - Remote Desktop
