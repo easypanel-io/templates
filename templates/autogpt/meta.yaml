@@ -1,25 +1,21 @@
 name: AutoGPT
 description:
-  AutoGPT gives you a team of AI experts for research, content, sales, and
-  operations. Use the managed platform or self-host with your own infrastructure
-  and model access. This template runs the single-container edition, which
-  bundles the web app, APIs and workers with PostgreSQL, RabbitMQ, Valkey and
-  FalkorDB, and keeps all of its data in one volume.
-instructions: >-
-  Point the domain's DNS at this server before you deploy. Only the owner email
-  you enter can create an account, and the address is not verified, so sign up
-  as soon as AutoGPT opens. The first start runs database migrations for several
-  minutes; don't stop the service during that time. After you sign up, run
-  `autogpt-admin promote <your email>` in the autogpt container (for example
-  with docker exec on the server), then sign out and back in to get the
-  administrator role. To close signup, set AUTH_ALLOW_NEW_ACCOUNTS=false in the
-  service's environment and redeploy. AutoGPT needs a lot of memory: plan for 10
-  GiB or more free (v0.12.2 used about 8.6 GiB once running in our tests), plus
-  5.2 GB of disk for the image. Chat needs a model key: OpenRouter (with OpenAI
-  for memory) or another provider from the self-hosting guide.
+  AutoGPT gives you a team of AI experts for research, content, sales and
+  operations, coordinated by Otto, your head of AI. This template runs the
+  official single-container image, which bundles the web app, APIs and workers
+  with PostgreSQL, RabbitMQ, Valkey and FalkorDB.
+instructions:
+  The first start runs database migrations and takes several minutes; don't stop
+  or redeploy the service during that time. Only the admin email set below can
+  sign up, and AutoGPT does not verify it, so sign up with it as soon as AutoGPT
+  opens. Then run `autogpt-admin promote <your email>` in the service's console,
+  and sign out and back in to get the administrator role. To close signup, set
+  AUTH_ALLOW_NEW_ACCOUNTS=false in the Environment tab and deploy again. AutoGPT
+  uses about 9 GB of memory once running. Chat needs an OpenRouter API key and
+  memory also needs an OpenAI API key; the documentation covers other providers.
 changeLog:
   - date: 2026-12-03
-    description: First release (AutoGPT v0.12.2)
+    description: First release
 links:
   - label: Website
     url: https://agpt.co
@@ -28,42 +24,35 @@ links:
   - label: Github
     url: https://github.com/Significant-Gravitas/AutoGPT
 contributors:
-  - name: AutoGPT
-    url: https://agpt.co
+  - name: Nicholas Tindle
+    url: https://github.com/ntindle
 schema:
   type: object
   required:
-    - serviceName
-    - appDomain
-    - ownerEmail
+    - appServiceName
+    - appServiceImage
+    - adminEmail
   properties:
-    serviceName:
+    appServiceName:
       type: string
-      title: Service Name
+      title: App Service Name
       default: autogpt
-    appDomain:
+    appServiceImage:
       type: string
-      title: Domain
-      description:
-        The hostname you will open AutoGPT at, without https:// or a path. Its
-        DNS must point at this server.
-    ownerEmail:
+      title: App Service Image
+      default: significantgravitas/autogpt:v0.12.2
+    adminEmail:
       type: string
-      title: Owner Email
-      format: email
-      description:
-        The email address you will sign up with. Only this address can create an
-        account.
-    openRouterApiKey:
+      title: Admin Email
+      description: Only this email address can sign up.
+    openrouterApiKey:
       type: string
-      title: OpenRouter API Key (optional)
-      format: password
-      description: Used by the default chat profile.
-    openAiApiKey:
+      title: OpenRouter API Key
+      description: Optional. Used for chat and memory extraction.
+    openaiApiKey:
       type: string
-      title: OpenAI API Key (optional)
-      format: password
-      description: Used for memory embeddings in the default profile.
+      title: OpenAI API Key
+      description: Optional. Used for memory embeddings.
 benefits:
   - title: A Team of AI Experts
     description:
@@ -71,21 +60,21 @@ benefits:
       and operations, each with their own skills and workflows.
   - title: Your Infrastructure, Your Models
     description:
-      Run the platform on your own server with your own model provider keys, or
-      point it at a local OpenAI-compatible model server.
+      Run AutoGPT on your own server with your own model provider keys, or point
+      it at a local OpenAI-compatible model server.
   - title: One Container
     description:
       The web app, APIs, workers, database, queue, cache and memory store run in
-      a single container with one data volume.
+      one container with one data volume.
 features:
   - title: Otto, Your Head of AI
     description:
-      Tell Otto what slows you down and it suggests tasks and hands them to the
-      right expert.
+      Tell Otto what's on your plate. It brings in the right experts, hands over
+      the work and keeps you up to date.
   - title: Experts and Skills
     description:
-      Browse experts by category, hire them into your team and give each one a
-      budget.
+      Start with a ready-made specialist or create your own, and shape each
+      one's role with instructions, context, skills and connected apps.
   - title: Workflows and Schedules
     description:
       Build agent workflows in the visual builder and run them on a schedule.
