@@ -25,6 +25,8 @@ changeLog:
       of hardcoding it, and added timezone and SMTP security as form fields
   - date: 2024-12-16
     description: Template Release
+  - date: 2026-12-03
+    description: Update to osTicket 1.18.5
 
 links:
   - label: Website
@@ -62,7 +64,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/dtsoden/osticket:1.18.4
+      default: ghcr.io/dtsoden/osticket:1.18.5
     helpdeskName:
       type: string
       title: Helpdesk Name
