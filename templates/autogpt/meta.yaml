@@ -1,0 +1,88 @@
+name: AutoGPT
+description:
+  AutoGPT gives you a team of AI experts for research, content, sales and
+  operations, coordinated by Otto, your head of AI. This template runs the
+  official single-container image, which bundles the web app, APIs and workers
+  with PostgreSQL, RabbitMQ, Valkey and FalkorDB.
+instructions:
+  The first start runs database migrations and takes several minutes; don't stop
+  or redeploy the service during that time. Only the admin email set below can
+  sign up, and AutoGPT does not verify it, so sign up with it as soon as AutoGPT
+  opens. Then run `autogpt-admin promote <your email>` in the service's console,
+  and sign out and back in to get the administrator role. To close signup, set
+  AUTH_ALLOW_NEW_ACCOUNTS=false in the Environment tab and deploy again. AutoGPT
+  uses about 9 GB of memory once running. Chat needs an OpenRouter API key and
+  memory also needs an OpenAI API key; the documentation covers other providers.
+changeLog:
+  - date: 2026-12-03
+    description: First release
+links:
+  - label: Website
+    url: https://agpt.co
+  - label: Documentation
+    url: https://agpt.co/docs/platform/self-hosting/single-container
+  - label: Github
+    url: https://github.com/Significant-Gravitas/AutoGPT
+contributors:
+  - name: AutoGPT
+    url: https://github.com/Significant-Gravitas
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - adminEmail
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: autogpt
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: significantgravitas/autogpt:v0.12.2
+    adminEmail:
+      type: string
+      title: Admin Email
+      description: Only this email address can sign up.
+    openrouterApiKey:
+      type: string
+      title: OpenRouter API Key
+      description: Optional. Used for chat and memory extraction.
+    openaiApiKey:
+      type: string
+      title: OpenAI API Key
+      description: Optional. Used for memory embeddings.
+benefits:
+  - title: A Team of AI Experts
+    description:
+      Hire ready-made experts for marketing, sales, finance, research, support
+      and operations, each with their own skills and workflows.
+  - title: Your Infrastructure, Your Models
+    description:
+      Run AutoGPT on your own server with your own model provider keys, or point
+      it at a local OpenAI-compatible model server.
+  - title: One Container
+    description:
+      The web app, APIs, workers, database, queue, cache and memory store run in
+      one container with one data volume.
+features:
+  - title: Otto, Your Head of AI
+    description:
+      Tell Otto what's on your plate. It brings in the right experts, hands over
+      the work and keeps you up to date.
+  - title: Experts and Skills
+    description:
+      Start with a ready-made specialist or create your own, and shape each
+      one's role with instructions, context, skills and connected apps.
+  - title: Workflows and Schedules
+    description:
+      Build agent workflows in the visual builder and run them on a schedule.
+  - title: Integrations
+    description:
+      Connect GitHub, Google, Notion, Slack, Linear and other tools. Some need
+      OAuth app credentials that you configure on your server.
+tags:
+  - AI
+  - Automation
+  - Productivity
