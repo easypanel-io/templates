@@ -74,7 +74,7 @@ export function generate(input: Input): Output {
         `DASHBOARD_URL=${dashboardUrl}`,
         `COOKIE_SECRET=${cookieSecret}`,
         `ENCRYPTION_KEY=${encryptionKey}`,
-        `TRUSTED_IP_HEADER_ORDER=x-forwarded-for`,
+        `TRUSTED_IP_HEADER_ORDER=x-real-ip,x-forwarded-for`,
         `ALLOW_REGISTRATION=false`,
         `ALLOW_INVITATION=true`,
         `SMTP_HOST=${input.smtpHost ?? ""}`,
