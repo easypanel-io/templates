@@ -1,0 +1,82 @@
+name: LoopForge
+description:
+  LoopForge is a self-hosted workspace where your team ships software with
+  coding agents. Describe what you need to Main Bot in chat and it opens a
+  Docker sandbox, checks out your repositories, delegates to project roles and
+  opens the PR. When a way of working proves itself, save it as a LOOP, a
+  reusable delivery workflow of agents, scripts and human gates. Coding-agent
+  CLIs such as Codex, Claude Code, OpenCode, Cursor CLI and CodeBuddy do the
+  work, and LoopForge adds the roles, sandboxes, checkpoints and history around
+  them.
+
+instructions:
+  Open the domain right after the deploy and create your account. The first
+  account becomes the administrator, and anyone who can reach the page can sign
+  up, so after that set AGENTFLOW_ALLOW_SIGNUP=false in the Environment tab
+  unless your team still needs to register. Model API keys and GitHub are set up
+  from personal settings. LoopForge starts its sandboxes through the Docker
+  socket, which gives it control of the server's Docker, so only use it with a
+  team you trust.
+
+changeLog:
+  - date: 2026-12-07
+    description: Template Release
+
+links:
+  - label: Github
+    url: https://github.com/Tencent/LoopForge
+  - label: Documentation
+    url: https://github.com/Tencent/LoopForge/tree/main/docs
+
+contributors:
+  - name: Ahson Shaikh
+    url: https://github.com/AhsonShaikh-Easypanel
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: loopforge
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/tencent/loopforge:0.4.5
+
+benefits:
+  - title: Repeatable Delivery
+    description: Every requirement goes through the same LOOP stages and checks.
+  - title: Use Your Own Agents
+    description:
+      Pick the coding-agent CLI and model for each role, with your own keys.
+  - title: Self-Hosted
+    description:
+      Code, sandboxes and history stay on your server, under the MIT license.
+
+features:
+  - title: Main Bot Chat
+    description:
+      Ask for a change in chat and get a PR from a sandboxed workspace.
+  - title: LOOP Workflows
+    description:
+      Chain agent, script, human gate and sub-LOOP nodes, with conditional
+      routing and branch joins.
+  - title: Human Approval Gates
+    description: Approve a step or send the work back to an earlier one.
+  - title: Docker Sandboxes
+    description: Each run and conversation works in its own container.
+  - title: Logs and Artifacts
+    description:
+      Node status, tool traces, logs and artifacts for every run, with retry and
+      rerun from any node.
+
+tags:
+  - AI
+  - Coding Agents
+  - Developer Tools
+  - Automation
+  - Workflow
