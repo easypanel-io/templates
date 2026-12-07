@@ -1,4 +1,4 @@
-import { Output, randomString, Services } from "~templates-utils";
+import { Output, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
@@ -12,7 +12,6 @@ export function generate(input: Input): Output {
         `LICENSE_KEY=${input.licenseKey}`,
         `BBX_TEST_AGREEMENT=${input.acceptAgreement}`,
         `PORT=8080`,
-        `LOGIN_TOKEN=${randomString(32)}`,
         `BBX_SERVICE_HOSTS={"main":"$(EASYPANEL_DOMAIN)","audio":"audio-$(EASYPANEL_DOMAIN)","docs":"docs-$(EASYPANEL_DOMAIN)","devtools":"devtools-$(EASYPANEL_DOMAIN)"}`,
       ].join("\n"),
       source: {
