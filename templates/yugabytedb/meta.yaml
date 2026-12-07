@@ -1,0 +1,88 @@
+name: YugabyteDB
+description:
+  YugabyteDB is an open source distributed SQL database. Its YSQL API reuses the
+  PostgreSQL query layer, so PostgreSQL drivers, ORMs and tools work with it,
+  and it also offers YCQL, a Cassandra-compatible API. Data is split into
+  tablets and replicated with Raft, which lets a cluster grow by adding nodes
+  and survive node failures. This template runs a single node with yugabyted,
+  the same setup the project recommends for development and small workloads.
+
+instructions:
+  The first start takes a minute or two while the node initializes. The web UI
+  on the domain is behind HTTP Basic Auth, user admin, with the password listed
+  under the service's Basic Auth settings. YSQL listens on port 5433 inside the
+  project only. Connect from other services with host $(PROJECT_NAME)_<service
+  name>, port 5433, user yugabyte and the YSQL_PASSWORD from the Environment
+  tab. YCQL is on port 9042 with user cassandra and YCQL_PASSWORD. The passwords
+  are only applied on the first start, so changing them later in the Environment
+  tab has no effect.
+
+changeLog:
+  - date: 2026-12-07
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://www.yugabyte.com/
+  - label: Documentation
+    url: https://docs.yugabyte.com/
+  - label: Github
+    url: https://github.com/yugabyte/yugabyte-db
+
+contributors:
+  - name: Ahson Shaikh
+    url: https://github.com/AhsonShaikh-Easypanel
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: yugabytedb
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: yugabytedb/yugabyte:2025.2.9.1-b3
+    databaseName:
+      type: string
+      title: Database Name
+      default: app
+
+benefits:
+  - title: PostgreSQL Compatible
+    description:
+      YSQL speaks the PostgreSQL wire protocol, so existing drivers and tools
+      connect without changes.
+  - title: Room to Grow
+    description:
+      Start with one node and move to a multi-node cluster when you need more
+      capacity or fault tolerance.
+  - title: Open Source
+    description: Released under the Apache 2.0 license.
+
+features:
+  - title: YSQL and YCQL
+    description:
+      A PostgreSQL-compatible SQL API and a Cassandra-compatible API in the same
+      database.
+  - title: Distributed Transactions
+    description: ACID transactions across tablets, backed by Raft replication.
+  - title: Web UI
+    description:
+      The yugabyted UI shows cluster health, nodes, databases, tables and slow
+      queries.
+  - title: Password Authentication
+    description:
+      YSQL and YCQL authentication is turned on at first start with generated
+      passwords.
+
+tags:
+  - Database
+  - SQL
+  - PostgreSQL
+  - Distributed
