@@ -1,0 +1,108 @@
+name: Postal
+description:
+  Postal is an open source mail delivery platform for sending and receiving
+  email from websites and web servers, similar to Sendgrid, Mailgun or Postmark.
+  Applications send mail through SMTP or an HTTP API, and Postal handles
+  queueing, delivery, retries, bounces, DKIM signing, click and open tracking,
+  and webhooks. Incoming mail can be routed to HTTP endpoints or other
+  addresses. This template runs the Postal v3 web, SMTP and worker processes
+  from the official image, with MariaDB for storage.
+
+instructions:
+  Before deploying, point an A record for the Postal hostname at this server,
+  and make sure port 25 is free on the server and that your provider allows
+  outbound port 25. The web service creates the database and the first admin on
+  its first start, which takes about a minute. Log in at https://<hostname> with
+  ADMIN_EMAIL and ADMIN_PASSWORD from the web service's Environment tab. DNS
+  records, using postal.example.com for your hostname and 1.2.3.4 for the server
+  IP - A postal.example.com 1.2.3.4. TXT spf.postal.example.com "v=spf1
+  ip4:1.2.3.4 ~all". A rp.postal.example.com 1.2.3.4. MX rp.postal.example.com
+  10 postal.example.com. TXT rp.postal.example.com "v=spf1 a mx
+  include:spf.postal.example.com ~all". TXT
+  postal._domainkey.rp.postal.example.com with the value printed by running
+  postal default-dkim-record in the web service console. MX
+  routes.postal.example.com 10 postal.example.com, if you want to receive mail
+  on routes. A track.postal.example.com 1.2.3.4, if you use click tracking. Also
+  ask your provider for a PTR record from the server IP to your hostname. Each
+  sending domain you add in Postal shows its own SPF, DKIM and return path
+  records. For Postal's own emails, such as password resets, create SMTP
+  credentials in a mail server and set SMTP_USERNAME and SMTP_PASSWORD on the
+  web service.
+
+changeLog:
+  - date: 2026-12-07
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://postalserver.io/
+  - label: Documentation
+    url: https://docs.postalserver.io/
+  - label: Github
+    url: https://github.com/postalserver/postal
+
+contributors:
+  - name: Ahson Shaikh
+    url: https://github.com/AhsonShaikh-Easypanel
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - postalHostname
+    - adminEmail
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: postal
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/postalserver/postal:3.5.0
+    postalHostname:
+      type: string
+      title: Postal Hostname
+      description:
+        Hostname for the web interface and SMTP server, for example
+        postal.example.com. Its A record must point to this server.
+    adminEmail:
+      type: string
+      title: Admin Email
+      description: Email address of the first admin user.
+
+benefits:
+  - title: Your Own Mail Infrastructure
+    description:
+      Send transactional and bulk email from your own server and IP instead of a
+      paid email API.
+  - title: Works With Any App
+    description:
+      Anything that can send through SMTP or call an HTTP API can use Postal.
+  - title: Open Source
+    description: Released under the MIT license.
+
+features:
+  - title: SMTP and HTTP API
+    description: Send messages over SMTP or with a JSON HTTP API.
+  - title: Incoming Mail Routing
+    description:
+      Forward received mail to HTTP endpoints, other addresses or hold it in
+      Postal.
+  - title: Tracking and Webhooks
+    description: Open and click tracking, delivery status and bounce webhooks.
+  - title: Multiple Organizations and Servers
+    description:
+      Separate mail servers with their own domains, credentials, message history
+      and retention.
+  - title: DKIM, SPF and Suppression Lists
+    description:
+      DKIM signing for every domain, DNS checks and automatic suppression of
+      bouncing addresses.
+
+tags:
+  - Email
+  - SMTP
+  - Mail Server
+  - Transactional Email
