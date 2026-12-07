@@ -11,8 +11,8 @@ export function generate(input: Input): Output {
       env: [
         `PUBLIC_URL=https://$(PRIMARY_DOMAIN)`,
         `TOKEN_ENCRYPTION_KEY=${randomString(48)}`,
-        `ALLOWED_WISE_USERS=${input.allowedWiseUsers ?? ""}`,
-        `WRITES_ENABLED=${input.writesEnabled === false ? "false" : "true"}`,
+        `ALLOWED_WISE_USERS=${input.allowedWiseUsers}`,
+        `WRITES_ENABLED=${input.writesEnabled === true ? "true" : "false"}`,
       ].join("\n"),
       source: {
         type: "image",

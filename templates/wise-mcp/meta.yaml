@@ -3,18 +3,18 @@ description:
   Wise MCP is a self-hosted MCP server (unofficial, by BlanketByte) that
   connects Claude and ChatGPT to your Wise account. Ask about balances, Jars,
   card payments, transfers and recipients across personal and business profiles,
-  with clean merchant names and amounts. It can also prepare transfers, new
-  recipients and cancellations, always two-step - you approve each change in
-  chat, and transfers are created unpaid, so money only moves when you pay in
-  the Wise app. Login is a Wise personal API token pasted on the server's own
-  page, stored AES-256-GCM encrypted, with OAuth 2.1 for the AI clients, an
-  allowlist of Wise user ids and session management. Independent project, not
-  affiliated with Wise.
+  with clean merchant names and amounts. Read-only by default; if you turn
+  writes on, it can also prepare transfers, new recipients and cancellations,
+  always two-step - you approve each change in chat, and transfers are created
+  unpaid, so money only moves when you pay in the Wise app. Login is a Wise
+  personal API token pasted on the server's own page, stored AES-256-GCM
+  encrypted, with OAuth 2.1 for the AI clients, an allowlist of Wise user ids
+  and session management. Independent project, not affiliated with Wise.
 instructions:
   Open your app's domain over HTTPS and add https://YOUR-DOMAIN/mcp as a custom
-  connector in Claude or ChatGPT. On the first login the page shows your Wise
-  user id - set it in ALLOWED_WISE_USERS (Environment) and redeploy, then
-  connect again.
+  connector in Claude or ChatGPT. Only the Wise user ids in ALLOWED_WISE_USERS
+  can log in; if a login is refused, the page shows the id to add. The server is
+  read-only unless you set WRITES_ENABLED=true (Environment) and redeploy.
 changeLog:
   - date: 2026-10-11
     description: first release
@@ -33,6 +33,7 @@ schema:
   required:
     - appServiceName
     - appServiceImage
+    - allowedWiseUsers
   properties:
     appServiceName:
       type: string
@@ -41,21 +42,21 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/blanketbyte/wise-mcp:latest
+      default: ghcr.io/blanketbyte/wise-mcp:1.1.1
     allowedWiseUsers:
       type: string
       title: Allowed Wise user ids
       description:
-        Comma-separated. Leave empty for the first login - the page shows your
-        id.
-      default: ""
+        Only these Wise accounts can log in (comma-separated). Your id is the id
+        field of https://api.wise.com/v1/me, called with your Wise API token; a
+        refused login also shows it.
     writesEnabled:
       type: boolean
       title: Allow preparing transfers and recipients
       description:
-        Always two-step, and transfers are paid by you in the Wise app. Turn off
-        for read-only.
-      default: true
+        Off by default (read-only). When on, every change is two-step and
+        transfers are only paid by you in the Wise app.
+      default: false
 benefits:
   - title: Ask your AI about your money
     description:
