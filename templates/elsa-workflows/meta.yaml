@@ -1,0 +1,78 @@
+name: Elsa Workflows
+description:
+  Elsa Workflows is an open-source workflow engine for .NET. This template runs
+  Elsa Server, which executes workflows and exposes the REST API, together with
+  Elsa Studio, the browser-based designer where you build workflows by dragging
+  activities onto a flowchart. Workflows can be triggered by HTTP requests,
+  timers or events, and can run C#, JavaScript, Python or Liquid expressions.
+
+instructions:
+  Open the domain and sign in with the username admin and the
+  DefaultAdminUser__AdminPassword from the service environment. Workflows, users
+  and run history are kept in a SQLite database in the data volume. HTTP
+  endpoint activities are served under /workflows on the same domain, and the
+  REST API is at /elsa/api.
+
+changeLog:
+  - date: 2026-12-07
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://elsaworkflows.io
+  - label: Documentation
+    url: https://docs.elsaworkflows.io
+  - label: Github
+    url: https://github.com/elsa-workflows/elsa-core
+
+contributors:
+  - name: Ahson Shaikh
+    url: https://github.com/AhsonShaikh-Easypanel
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: elsa-workflows
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: elsaworkflows/elsa-server-and-studio-v3:3.10.3
+
+benefits:
+  - title: Visual Designer
+    description:
+      Build and edit workflows in the browser without redeploying any code.
+  - title: Long-Running Workflows
+    description:
+      Workflows can wait for events, timers or approvals and resume where they
+      left off.
+  - title: Open Source
+    description: Self-host the engine and designer under the MIT license.
+
+features:
+  - title: Flowchart Designer
+    description:
+      Drag activities onto a canvas, connect them and set their inputs.
+  - title: HTTP Workflows
+    description:
+      Expose workflows as HTTP endpoints and send HTTP requests from them.
+  - title: Scheduling
+    description: Start workflows on a timer, a cron schedule or at a set time.
+  - title: Expressions
+    description: Use C#, JavaScript, Python or Liquid inside activity inputs.
+  - title: Run History
+    description:
+      Inspect each workflow instance, its activity log and any incidents.
+
+tags:
+  - Workflow
+  - Automation
+  - .NET
+  - Low Code
+  - Developer Tools
