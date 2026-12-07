@@ -1,0 +1,80 @@
+name: BrowserBox
+description:
+  BrowserBox is remote browser isolation you host yourself. It runs a real
+  Chromium browser on your own server and streams it to your team or into your
+  product, with audio, document viewing and devtools. It is commercial software,
+  so this template needs your own BrowserBox license key. Get a 7-day paid
+  evaluation at https://browserbox.io/go/cat-easypanel?to=evaluate. Plan for at
+  least 4 GB RAM and four hostnames that all point at this server.
+instructions:
+  Set your license key and accept the license terms before deploying. After
+  deploy, read the generated login link with docker exec into the container and
+  cat /home/bbuser/.config/dosaygo/bbpro/login.link. BrowserBox needs four
+  hostnames (main, audio, docs, devtools); this template creates all four from
+  the Easypanel domain. To use your own, change them under Domains and update
+  BBX_SERVICE_HOSTS in the app environment to match.
+changeLog:
+  - date: 2026-12-07
+    description: first release
+links:
+  - label: Website
+    url: https://browserbox.io/go/cat-easypanel?to=evaluate
+  - label: Documentation
+    url: https://github.com/BrowserBox/BrowserBox#readme
+  - label: Github
+    url: https://github.com/BrowserBox/BrowserBox
+contributors:
+  - name: DOSAYGO
+    url: https://browserbox.io
+schema:
+  type: object
+  required:
+    - projectName
+    - appServiceName
+    - appServiceImage
+    - licenseKey
+    - acceptAgreement
+  properties:
+    projectName:
+      type: string
+      title: Project Name
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: browserbox
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/browserbox/browserbox:21.0.3
+    licenseKey:
+      type: string
+      title: BrowserBox License Key
+      description: Your own license key, not included with this template
+    acceptAgreement:
+      type: string
+      title: Accept License Terms (type true)
+      description:
+        Type true to accept the terms at https://dosaygo.com/terms.txt and the
+        BrowserBox license at
+        https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+      default: "false"
+benefits:
+  - title: Browser Off the Endpoint
+    description:
+      Web content runs in Chromium on your server, not on the user's device.
+  - title: Self-Hosted
+    description: Sessions, files and logs stay on infrastructure you control.
+  - title: Any Device
+    description:
+      Users get the full web in a modern browser with no client install.
+features:
+  - title: Full Chromium
+    description: A real browser with audio, document viewing and devtools.
+  - title: Embeddable
+    description: Stream a session to your team or embed it in your product.
+  - title: Bring Your Own License
+    description: Commercial software; evaluation and purchase at browserbox.io.
+tags:
+  - Browser
+  - Security
+  - Remote Browser
