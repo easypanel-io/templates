@@ -1,0 +1,77 @@
+name: AI Relay
+description:
+  AI Relay is a lightweight, MIT-licensed personal multi-relay AI API gateway
+  that unifies OpenAI (/v1/chat/completions, /v1/responses), Claude
+  (/v1/messages), and Gemini Native (/v1beta) endpoints behind a single
+  self-hosted service. Aggregate official API keys and third-party NewAPI or
+  OneAPI relays with Tier 1-2-3 cost routing, Retry-After 429 cooldown, 402/401
+  key quarantine, unified balance probing, and a visual Admin Console with zero
+  external database required.
+instructions:
+  Open https://your-domain/admin after deployment to finish first-time setup,
+  add upstream providers, and configure routing tiers. A random RELAY_API_KEY
+  is generated automatically in the service environment variables; you can view
+  or change it in Easypanel at any time.
+changeLog:
+  - date: 2026-12-09
+    description: First release (v3.3.2)
+links:
+  - label: Website
+    url: https://airelay.moyuday.com/demo
+  - label: Documentation
+    url: https://github.com/MoyuFamily/ai-relay#readme
+  - label: Github
+    url: https://github.com/MoyuFamily/ai-relay
+contributors:
+  - name: ParsifalC
+    url: https://github.com/ParsifalC
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: ai-relay
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/moyufamily/ai-relay:3.3.2
+benefits:
+  - title: Single Entry Point For AI Coding Tools
+    description:
+      Connect Claude Code, Codex CLI, Antigravity, Cursor, and Cherry Studio to
+      one gateway instead of juggling separate keys and endpoints.
+  - title: Automatic Multi-Relay Failover
+    description:
+      Avoid interrupted sessions with Tier 1-2-3 cost routing, Retry-After 429
+      cooldown, and automatic 402/401 key quarantine.
+  - title: Zero External Database Required
+    description:
+      Runs as a single lightweight container with all configuration, logs, and
+      analytics persisted to a single /app/data volume.
+features:
+  - title: Three Native Protocols
+    description:
+      Supports OpenAI (/v1/chat/completions, /v1/responses), Claude
+      (/v1/messages), and Gemini Native (/v1beta) with pass-through and
+      cross-protocol translation.
+  - title: Tier Cost Routing And Failover
+    description:
+      Automatically groups identical models across providers into Tier 1, 2,
+      and 3 pools with automatic cooldown on 429 and quarantine on 402/401.
+  - title: Unified Balance Probing And Alerts
+    description:
+      Monitors balances across supported upstream relays and sends webhook
+      alerts to Slack, Feishu, WeCom, or DingTalk.
+  - title: Visual Admin Console
+    description:
+      Manage providers, model routing, live request logs, and usage analytics
+      directly from /admin.
+tags:
+  - AI
+  - API Gateway
+  - Developer Tools
+  - Proxy
