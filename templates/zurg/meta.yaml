@@ -1,0 +1,75 @@
+name: zurg
+description:
+  zurg serves your Real-Debrid library as a WebDAV folder, with a dashboard to
+  manage it. Plex, Jellyfin, Emby and Infuse read the folder like a normal
+  drive, while the files stay on Real-Debrid and stream when played. Movies and
+  shows are sorted into folders of their own, and zurg repairs torrents whose
+  files stop working. zurg is free, closed-source software from Debrid Media
+  Manager.
+instructions:
+  Enter your Real-Debrid API token from https://real-debrid.com/apitoken. The
+  WebDAV folder is at /dav/ on the service's domain and the dashboard at /. Both
+  ask for the login in the config.yml mount (username zurg, a generated
+  password), where the other settings can be changed too.
+changeLog:
+  - date: 2026-12-09
+    description: first release
+links:
+  - label: Website
+    url: https://zurg.debridmediamanager.com/
+  - label: Documentation
+    url: https://notes.debridmediamanager.com/zurg/
+  - label: Github
+    url: https://github.com/debridmediamanager/zurg-public
+contributors:
+  - name: Ben Adrian Sarmiento
+    url: https://github.com/yowmamasita
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - realDebridToken
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: zurg
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/debridmediamanager/zurg-public:v1.0.1
+    realDebridToken:
+      type: string
+      title: Real-Debrid API Token
+      description: From https://real-debrid.com/apitoken
+benefits:
+  - title: Your Library as a Folder
+    description:
+      Media servers and players read your Real-Debrid library over WebDAV like a
+      local drive, without downloading it first.
+  - title: Organized
+    description:
+      Movies and shows land in folders of their own, ready for Plex, Jellyfin
+      and Emby libraries.
+  - title: Self-Repairing
+    description:
+      zurg notices torrents whose files stop working and repairs them.
+features:
+  - title: WebDAV Server
+    description:
+      Mount the library with rclone or open it directly in Infuse and other
+      WebDAV clients.
+  - title: Dashboard
+    description:
+      See the library, the traffic served and zurg's state, and change its
+      settings.
+  - title: Media Server Updates
+    description:
+      Tells Plex, Jellyfin or Emby what changed, so new titles appear without a
+      full scan.
+tags:
+  - Media
+  - Streaming
+  - WebDAV
+  - Real-Debrid
