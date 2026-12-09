@@ -18,8 +18,7 @@ export function generate(input: Input): Output {
         "RELAY_DATA_DIR=/app/data",
         "ENABLE_SELF_HOSTED_CRON=true",
         `RELAY_API_KEY=${relayApiKey}`,
-      ].join("
-"),
+      ].join("\n"),
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
