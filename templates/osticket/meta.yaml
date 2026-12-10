@@ -1,17 +1,15 @@
 name: OSTicket
-description:
-  OSTicket is a widely-used, open-source ticketing system designed to streamline
-  customer support management. It provides a user-friendly interface for
-  handling, tracking, and organizing support tickets across multiple channels,
-  including email, web forms, and API integrations. With OSTicket, you can
-  efficiently manage inquiries, automate workflows, and improve customer
+description: OSTicket is a widely-used, open-source ticketing system designed to
+  streamline customer support management. It provides a user-friendly interface
+  for handling, tracking, and organizing support tickets across multiple
+  channels, including email, web forms, and API integrations. With OSTicket, you
+  can efficiently manage inquiries, automate workflows, and improve customer
   satisfaction.
-instructions:
-  The official osTicket Docker image has been discontinued, so this template
-  runs a community-built image instead (github.com/dtsoden/osticket), which
-  builds from osTicket's own release source and is rebuilt automatically as new
-  versions ship. OSTicket installs itself on the first start, which takes a
-  minute while the database comes up. Sign in to the staff panel at /scp with
+instructions: The official osTicket Docker image has been discontinued, so this
+  template runs a community-built image instead (github.com/dtsoden/osticket),
+  which builds from osTicket's own release source and is rebuilt automatically
+  as new versions ship. OSTicket installs itself on the first start, which takes
+  a minute while the database comes up. Sign in to the staff panel at /scp with
   the admin username you chose. If you left the admin password empty, a random
   one was generated; find it as ADMIN_PASS in the app's Environment tab. The
   helpdesk and admin settings are only used for that first install; change them
@@ -19,10 +17,10 @@ instructions:
   mail from any email address that has no SMTP account set up inside OSTicket.
 changeLog:
   - date: 2026-10-27
-    description:
-      Replaced the discontinued official image with a community-maintained image
-      built from osTicket's own releases, generated the install secret instead
-      of hardcoding it, and added timezone and SMTP security as form fields
+    description: Replaced the discontinued official image with a
+      community-maintained image built from osTicket's own releases, generated
+      the install secret instead of hardcoding it, and added timezone and SMTP
+      security as form fields
   - date: 2024-12-16
     description: Template Release
 
@@ -33,12 +31,6 @@ links:
     url: https://docs.osticket.com
   - label: Github
     url: https://github.com/osTicket/osTicket
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
-  - name: David Soden
-    url: https://github.com/dtsoden
 
 schema:
   type: object
@@ -89,16 +81,14 @@ schema:
       type: string
       title: Admin Username
       default: ostadmin
-      description:
-        Letters, digits, dots, dashes and underscores. "admin" and "osticket"
-        are not allowed.
+      description: Letters, digits, dots, dashes and underscores. "admin" and
+        "osticket" are not allowed.
     adminPassword:
       type: string
       title: Admin Password
       secret: true
-      description:
-        6 to 128 characters. Leave empty to generate one (shown as ADMIN_PASS in
-        the Environment tab).
+      description: 6 to 128 characters. Leave empty to generate one (shown as
+        ADMIN_PASS in the Environment tab).
     timezone:
       type: string
       title: Timezone
@@ -137,42 +127,6 @@ schema:
       type: string
       title: SMTP From Email
       description: Envelope sender, usually the same as the helpdesk email.
-
-benefits:
-  - title: Streamlined Ticket Management
-    description:
-      OSTicket simplifies the process of handling, organizing, and managing
-      customer support tickets across multiple channels, improving response
-      times and customer satisfaction.
-  - title: Self-Hosted Solution
-    description:
-      Retain full control over your customer support system with a self-hosted
-      solution, ensuring privacy and security for your organization.
-  - title: Workflow Automation
-    description:
-      Automate common support processes like ticket routing, escalation, and
-      responses to save time and boost team efficiency.
-features:
-  - title: Multi-Channel Ticket Support
-    description:
-      Receive and manage tickets through email, web forms, and API integrations
-      to centralize customer inquiries in one platform.
-  - title: Customizable Ticket Workflows
-    description:
-      Define custom workflows, forms, and fields to meet your specific support
-      needs.
-  - title: Reporting and Analytics
-    description:
-      Gain valuable insights into your support team's performance with built-in
-      reporting and analytics tools.
-  - title: SLA Management
-    description:
-      Track and enforce Service Level Agreements (SLAs) to ensure tickets are
-      resolved within committed timelines.
-  - title: Knowledge Base
-    description:
-      Provide self-service options to customers by creating and managing a
-      searchable knowledge base with FAQs and guides.
 tags:
   - Ticketing System
   - Customer Support
