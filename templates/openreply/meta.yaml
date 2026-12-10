@@ -1,0 +1,77 @@
+name: OpenReply
+description: OpenReply is an open-source Instagram comment-to-DM automation tool
+  and self-hosted ManyChat alternative. It watches Instagram post and reel
+  comments through Meta webhooks, matches configured keywords, queues delivery
+  jobs, and sends private replies through the official Meta API. The app
+  includes a Next.js dashboard, campaign templates, tracked links, DM logs,
+  role-based workspaces, email magic-link login, and a long-running worker
+  process backed by PostgreSQL and Redis.
+instructions: Before deploying, create a Meta developer app and a Resend
+  account. Set the Meta and Resend values in the template form. After
+  deployment, configure Meta with the OAuth redirect URL
+  https://your-domain/api/instagram/callback and webhook callback URL
+  https://your-domain/api/webhook using the same webhook verify token entered
+  here. The web service and worker must both stay running; the worker sends DMs
+  from the queue.
+changeLog:
+  - date: 2026-08-08
+    description: First release
+links:
+  - label: GitHub
+    url: https://github.com/diwenne/openreply
+  - label: Documentation
+    url: https://github.com/diwenne/openreply/blob/main/docs/setup.md
+schema:
+  type: object
+  required:
+    - appServiceName
+    - sourceRef
+    - resendApiKey
+    - emailFrom
+    - instagramAppId
+    - instagramAppSecret
+    - facebookAppSecret
+    - webhookVerifyToken
+    - metaGraphApiVersion
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: openreply
+    sourceRef:
+      type: string
+      title: Source Ref
+      default: main
+    resendApiKey:
+      type: string
+      title: Resend API Key
+    emailFrom:
+      type: string
+      title: Email From
+      default: OpenReply <login@example.com>
+    instagramAppId:
+      type: string
+      title: Instagram App ID
+    instagramAppSecret:
+      type: string
+      title: Instagram App Secret
+    facebookAppSecret:
+      type: string
+      title: Facebook App Secret
+    webhookVerifyToken:
+      type: string
+      title: Webhook Verify Token
+    metaGraphApiVersion:
+      type: string
+      title: Meta Graph API Version
+      default: v25.0
+tags:
+  - Instagram
+  - Automation
+  - Social Media
+  - Marketing
+  - ManyChat Alternative
+  - Next.js
+  - PostgreSQL
+  - Redis
+  - Open Source
