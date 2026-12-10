@@ -1,19 +1,18 @@
 name: FlarePanel
-description:
-  FlarePanel is open-source (AGPL) web and product analytics. It covers
-  pageviews, realtime visitors, funnels, retention, profiles, session replay,
-  revenue, AI crawler tracking (GPTBot, ClaudeBot and others) and an AI chat
-  that answers questions about your data with your own API key. It uses no
+description: FlarePanel is open-source (AGPL) web and product analytics. It
+  covers pageviews, realtime visitors, funnels, retention, profiles, session
+  replay, revenue, AI crawler tracking (GPTBot, ClaudeBot and others) and an AI
+  chat that answers questions about your data with your own API key. It uses no
   cookies by default. This template runs the server edition, with the API and
   background jobs in one container, the dashboard, ClickHouse for events, Redis
   and Redpanda.
-instructions:
-  Enter the domain you will open the dashboard on (without https://). The
-  dashboard is served on that domain and the API under /api on the same domain.
-  Open the domain after the first deploy and create the first account; later
-  accounts need an invitation unless you set ALLOW_REGISTRATION=true on the API
-  service. The server needs about 4 GB of memory. Keep a copy of ENCRYPTION_KEY
-  from the API service, since stored integration keys cannot be read without it.
+instructions: Enter the domain you will open the dashboard on (without
+  https://). The dashboard is served on that domain and the API under /api on
+  the same domain. Open the domain after the first deploy and create the first
+  account; later accounts need an invitation unless you set
+  ALLOW_REGISTRATION=true on the API service. The server needs about 4 GB of
+  memory. Keep a copy of ENCRYPTION_KEY from the API service, since stored
+  integration keys cannot be read without it.
 changeLog:
   - date: 2026-12-05
     description: First release
@@ -24,9 +23,6 @@ links:
     url: https://docs.flarepanel.dev/self-hosting/server
   - label: GitHub
     url: https://github.com/flarepanel-dev/flarepanel
-contributors:
-  - name: FlarePanel
-    url: https://github.com/flarepanel-dev
 schema:
   type: object
   required:
@@ -42,8 +38,7 @@ schema:
     appDomain:
       type: string
       title: Domain
-      description:
-        "The domain for the dashboard, e.g. analytics.example.com, without
+      description: "The domain for the dashboard, e.g. analytics.example.com, without
         https://"
     apiServiceImage:
       type: string
@@ -73,28 +68,6 @@ schema:
       type: string
       title: Email Sender Address
       default: ""
-benefits:
-  - title: Your Data, Your Server
-    description:
-      Events stay in your own ClickHouse. Nothing is sent to a third party.
-  - title: No Cookie Banner
-    description: Tracks visitors without cookies by default.
-  - title: Web and Product Analytics in One
-    description:
-      Traffic sources and pages next to funnels, retention and session replay.
-features:
-  - title: Realtime Overview
-    description: Visitors, sources, pages, countries and devices as they happen.
-  - title: Funnels and Retention
-    description: See where users drop off and who comes back.
-  - title: Session Replay
-    description: Watch recorded sessions to see what users did.
-  - title: AI Crawler Tracking
-    description: See which pages GPTBot, ClaudeBot and other AI crawlers read.
-  - title: AI Chat
-    description: Ask questions about your analytics with your own model key.
-  - title: Revenue Tracking
-    description: Attribute revenue to pages, sources and countries.
 tags:
   - Analytics
   - Product Analytics
