@@ -1,0 +1,45 @@
+name: Posteria
+description: Posteria is a self-hosted, web-based media poster management
+  system. It lets you organise and store custom artwork for your movies, TV
+  shows, seasons, and collections. Posters can be uploaded from local files or
+  URLs, pulled automatically from TMDB, TVDB, and Fanart.tv, or synced directly
+  from your Plex server — with scheduled auto-imports and a full-screen poster
+  wall for browsing your library.
+instructions: After deployment, open your service URL to reach the Posteria web UI.
+changeLog:
+  - date: 2026-06-24
+    description: Initial release (v1.7.5)
+links:
+  - label: Website
+    url: https://posteria.app
+  - label: GitHub
+    url: https://github.com/jeremehancock/Posteria
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - authUsername
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: posteria
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: bozodev/posteria:1.7.5
+    authUsername:
+      type: string
+      title: Admin Username
+      default: admin
+    authPassword:
+      type: string
+      title: Admin Password
+      description: Leave empty to auto-generate it.
+tags:
+  - Media
+  - Plex
+  - Posters
+  - Media Management
+  - Self-hosted
