@@ -1,0 +1,70 @@
+name: Castor
+
+description: Castor is a business-oriented AI agent designed to drop into real
+  workflows — customer ops, internal automation, knowledge retrieval, scheduled
+  reporting, custom integrations. Deploy on your own infrastructure and bring
+  any OpenAI-compatible LLM provider — Azure OpenAI, AWS Bedrock, OpenAI, Groq,
+  OpenRouter, DeepSeek, Together — or run a local model via LM Studio or Ollama
+  for fully on-prem deployments. Chat via web UI, terminal, or Telegram. Your
+  data, your provider, your rules.
+
+instructions: After deployment, open the Web UI and go to Settings → Model to
+  configure your LLM provider. Set the LLM Provider URL to your provider
+  endpoint (e.g. https://api.openai.com/v1 for OpenAI) and the LLM API Key to
+  your key. For Telegram bot support, go to Settings → Telegram and follow the
+  setup wizard. All state (database, vector memory, wiki, skills) persists in
+  the mounted volume, so it survives restarts and image upgrades.
+
+changeLog:
+  - date: 2026-07-28
+    description: Rebrand to Castor, image v0.25.0, correct env vars + data volume
+  - date: 2026-05-13
+    description: first release
+
+links:
+  - label: Website
+    url: https://github.com/deepfounder-ai/castor
+  - label: Documentation
+    url: https://github.com/deepfounder-ai/castor/blob/main/README.md
+  - label: Github
+    url: https://github.com/deepfounder-ai/castor
+  - label: Community
+    url: https://t.me/castor_ai
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: castor
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/deepfounder-ai/castor:0.25.0
+    llmUrl:
+      type: string
+      title: LLM Provider URL
+      default: https://api.openai.com/v1
+    llmModel:
+      type: string
+      title: LLM Model Name
+      default: gpt-4o-mini
+    llmKey:
+      type: string
+      title: LLM API Key
+      default: ""
+    webPassword:
+      type: string
+      title: Web UI Password (optional)
+      default: ""
+
+tags:
+  - AI
+  - Automation
+  - Business
+  - Productivity
+  - Self-Hosted
