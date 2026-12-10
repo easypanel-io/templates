@@ -1,0 +1,64 @@
+name: n8n (Queue Mode)
+description: n8n is a workflow automation platform with a visual editor, 400+
+  integrations and support for custom JavaScript and Python code. This template
+  runs n8n in queue mode, the setup n8n recommends for heavier workloads. The
+  main instance serves the editor, receives webhooks and runs triggers, then
+  pushes executions into a Redis queue. A separate worker picks them up and runs
+  them, so long or busy workflows don't slow down the editor. The worker gets a
+  task runner sidecar for Code node execution, and PostgreSQL stores workflows,
+  credentials and execution data.
+
+instructions: Open the domain and create the owner account on the first screen.
+  Manual and production executions run on the worker, so check the worker logs
+  if a workflow seems stuck. To add capacity, raise WORKER_CONCURRENCY on the
+  worker service or add another worker with its own runner, using the same
+  environment and pointing the new runner's N8N_RUNNERS_TASK_BROKER_URI at the
+  new worker. If you use Wait nodes that resume on a webhook call, copy
+  WEBHOOK_URL from the main service to the worker so resume URLs point to your
+  domain. Keep N8N_ENCRYPTION_KEY the same on every n8n service, or saved
+  credentials can't be decrypted.
+
+changeLog:
+  - date: 2026-12-07
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://n8n.io/
+  - label: Queue Mode Documentation
+    url: https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode
+  - label: Github
+    url: https://github.com/n8n-io/n8n
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - runnerServiceImage
+    - workerConcurrency
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: n8n
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: docker.n8n.io/n8nio/n8n:2.21.0
+    runnerServiceImage:
+      type: string
+      title: Runner Service Image
+      description: Must be the same version as the n8n image.
+      default: n8nio/runners:2.21.0
+    workerConcurrency:
+      type: string
+      title: Worker Concurrency
+      description: How many executions the worker runs at the same time.
+      default: "10"
+
+tags:
+  - Automation
+  - Workflow
+  - Integration
+  - Scalable
