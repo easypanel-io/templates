@@ -1,16 +1,15 @@
 name: Valkey
-description:
-  Valkey is an open source, high-performance key/value datastore. It started as
-  a fork of Redis and is backed by the Linux Foundation under the BSD license.
-  It works with existing Redis clients and can be used as a cache, a message
-  queue or a primary database.
+description: Valkey is an open source, high-performance key/value datastore. It
+  started as a fork of Redis and is backed by the Linux Foundation under the BSD
+  license. It works with existing Redis clients and can be used as a cache, a
+  message queue or a primary database.
 
-instructions:
-  Other services in the same project can connect on port 6379, using the project
-  name and service name joined by an underscore as the host (for example
-  myproject_valkey). The password is the VALKEY_PASSWORD value in the service's
-  Environment tab. To open a shell, run `valkey-cli -a "$VALKEY_PASSWORD"` in
-  the service console. The port is not exposed to the internet by default.
+instructions: Other services in the same project can connect on port 6379, using
+  the project name and service name joined by an underscore as the host (for
+  example myproject_valkey). The password is the VALKEY_PASSWORD value in the
+  service's Environment tab. To open a shell, run `valkey-cli -a
+  "$VALKEY_PASSWORD"` in the service console. The port is not exposed to the
+  internet by default.
 
 changeLog:
   - date: 2026-12-03
@@ -26,10 +25,6 @@ links:
   - label: Github
     url: https://github.com/valkey-io/valkey
 
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
-
 schema:
   type: object
   required:
@@ -44,32 +39,6 @@ schema:
       type: string
       title: App Service Image
       default: valkey/valkey:9.2.1
-
-benefits:
-  - title: Open Source
-    description:
-      Released under the BSD license and governed by the Linux Foundation.
-  - title: Works with Redis Clients
-    description:
-      Existing Redis clients and libraries can connect without code changes.
-  - title: Fast
-    description:
-      Keeps data in memory and uses I/O threads to handle a high number of
-      requests.
-
-features:
-  - title: Rich Data Types
-    description:
-      Strings, hashes, lists, sets, sorted sets, streams, bitmaps and geospatial
-      indexes.
-  - title: Persistence
-    description:
-      Writes are saved to an append-only file on a volume, so data survives
-      restarts.
-  - title: Pub/Sub and Streams
-    description: Build message queues and real-time features.
-  - title: Lua Scripting
-    description: Run scripts and functions on the server.
 
 tags:
   - Database
