@@ -1,8 +1,7 @@
 name: Poste
-description:
-  Poste is a self-hosted mail server solution that provides a complete and
-  secure email hosting platform. It offers built-in features such as spam
-  filtering, DKIM signing, and webmail access to ensure a reliable email
+description: Poste is a self-hosted mail server solution that provides a
+  complete and secure email hosting platform. It offers built-in features such
+  as spam filtering, DKIM signing, and webmail access to ensure a reliable email
   experience. This app is a Docker containerized version of Poste, making it
   easy to deploy and manage across various environments.
 instructions: null
@@ -17,14 +16,13 @@ changeLog:
     description: Version bumped to 2.5.9
   - date: 2026-05-05
     description: Version bumped to 2.5.11
+  - date: 2026-11-09
+    description: Version bumped to 2.5.22
 links:
   - label: Documentation
     url: https://poste.io/docs
   - label: Github
     url: https://github.com/analogic/poste.io
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -49,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: analogic/poste.io:2.5.11
+      default: analogic/poste.io:2.5.22
     customHttpPort:
       type: string
       title: Custom HTTP Port
@@ -94,51 +92,6 @@ schema:
       type: string
       title: Email Filter Port
       default: "4190"
-benefits:
-  - title: Self-Hosted Mail Server
-    description:
-      Poste is a self-hosted email server solution that ensures privacy and data
-      ownership. Users have full control over their email accounts, domains, and
-      mail data without relying on third-party services.
-  - title: Secure & Encrypted Communication
-    description:
-      Poste includes built-in support for TLS encryption, DKIM signing, SPF, and
-      DMARC to enhance email security and prevent phishing attacks.
-  - title: Multi-Platform Support
-    description:
-      The app is compatible with multiple architectures, including x86-64 and
-      arm64, ensuring broad deployment possibilities.
-  - title: Customizable & Extensible
-    description:
-      Poste offers configuration options, allowing administrators to tailor the
-      email server to their specific needs, including domain management, email
-      filtering, and authentication settings.
-
-features:
-  - title: Webmail Interface
-    description:
-      Poste provides a user-friendly webmail interface, allowing users to access
-      and manage their emails directly from a browser.
-  - title: Spam & Malware Protection
-    description:
-      The app includes built-in spam filtering and virus scanning to ensure
-      incoming and outgoing emails are safe and free from malicious content.
-  - title: Domain & Account Management
-    description:
-      Administrators can easily create and manage email accounts, set up custom
-      domains, and configure forwarding rules within the Poste dashboard.
-  - title: Secure Email Protocols
-    description:
-      Poste supports standard email protocols such as SMTP, IMAP, and POP3,
-      ensuring compatibility with a wide range of email clients.
-  - title: Easy SSL Integration
-    description:
-      Poste simplifies SSL certificate management with built-in Let's Encrypt
-      support, making it easy to enable HTTPS for secure email access.
-  - title: Easy Deployment with Docker
-    description:
-      Poste is containerized for quick and seamless deployment, simplifying the
-      installation and management process.
 
 tags:
   - Email
