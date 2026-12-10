@@ -1,22 +1,20 @@
 name: Quivr
-description:
-  Quivr is an open source engine that turns incoming documents and images into
-  search and alerts. You send content through its HTTP API or connect a source
-  such as an RSS feed, and plugins read the file formats, split and embed the
-  text, and check new documents against your alert rules. Searches can use
-  keywords, vectors or both. This template runs the Quivr API and worker with
-  the services they depend on, PostgreSQL, Temporal, SeaweedFS for object
+description: Quivr is an open source engine that turns incoming documents and
+  images into search and alerts. You send content through its HTTP API or
+  connect a source such as an RSS feed, and plugins read the file formats, split
+  and embed the text, and check new documents against your alert rules. Searches
+  can use keywords, vectors or both. This template runs the Quivr API and worker
+  with the services they depend on, PostgreSQL, Temporal, SeaweedFS for object
   storage, Weaviate for the search index and a CPU embedding server, plus the
   Quivr web app for searching and browsing your content.
 
-instructions:
-  The stack needs about 6 GB of RAM. The first start takes a few minutes while
-  Temporal creates its schema and the API runs its migrations, and the API and
-  worker restart until their dependencies are ready. Open the main service's
-  domain and log in with DEMO_PASSWORD from its Environment tab. The HTTP API is
-  on the api service's domain, authenticated with QUIVR_API_KEY as a Bearer
-  token. Keep QUIVR_CURSOR_KEY and QUIVR_CREDENTIAL_KEY the same on the api and
-  worker services.
+instructions: The stack needs about 6 GB of RAM. The first start takes a few
+  minutes while Temporal creates its schema and the API runs its migrations, and
+  the API and worker restart until their dependencies are ready. Open the main
+  service's domain and log in with DEMO_PASSWORD from its Environment tab. The
+  HTTP API is on the api service's domain, authenticated with QUIVR_API_KEY as a
+  Bearer token. Keep QUIVR_CURSOR_KEY and QUIVR_CREDENTIAL_KEY the same on the
+  api and worker services.
 
 changeLog:
   - date: 2026-12-07
@@ -27,10 +25,6 @@ links:
     url: https://docs.quivr.thevibecompany.co/
   - label: Github
     url: https://github.com/QuivrHQ/quivr
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 
 schema:
   type: object
@@ -76,36 +70,6 @@ schema:
       type: string
       title: Weaviate Image
       default: cr.weaviate.io/semitechnologies/weaviate:1.40.8
-
-benefits:
-  - title: Search Your Own Content
-    description:
-      Index documents, feeds and images on your own server and search them with
-      keyword, vector or hybrid queries.
-  - title: Alerts on New Content
-    description: Saved queries check each new document as it becomes searchable.
-  - title: Open Source
-    description: Released under the MIT license.
-
-features:
-  - title: HTTP API
-    description:
-      Add content, run searches and manage corpora, connectors and alerts over
-      HTTP.
-  - title: Connectors
-    description:
-      Pull content from RSS feeds, object storage and other sources on a
-      schedule.
-  - title: Plugins
-    description:
-      PDF text extraction, NewsML-G2, image metadata and alert evaluation run as
-      plugins next to the engine.
-  - title: Local Embeddings
-    description:
-      Text is embedded with an E5 model on the CPU, so no external AI API is
-      needed.
-  - title: Web App
-    description: Search, browse corpora and manage alerts from the browser.
 
 tags:
   - AI
