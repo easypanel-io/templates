@@ -1,0 +1,37 @@
+name: Argus
+description: Argus is a lightweight monitor that watches GitHub, Docker Hub, and
+  other sources for new software releases, then notifies you via Gotify, Slack,
+  Discord, and more — or triggers a webhook to auto-deploy the update.
+instructions: >-
+  Open your domain and log in as admin with the ARGUS_WEB_BASIC_AUTH_PASSWORD
+  from the Environment tab. Argus starts with no watched services; add them from
+  the UI. The config file, watched-service state and release history are all
+  kept on the "data" volume, so changes made in the UI survive redeploys.
+changeLog:
+  - date: 2026-09-02
+    description: first release
+links:
+  - label: Website
+    url: https://release-argus.io
+  - label: GitHub
+    url: https://github.com/release-argus/Argus
+  - label: Documentation
+    url: https://release-argus.io/docs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: argus
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/release-argus/argus:0.39.1
+tags:
+  - Monitoring
+  - Notifications
+  - Self-Hosted

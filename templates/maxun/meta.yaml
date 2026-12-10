@@ -1,9 +1,8 @@
 name: Maxun
-description:
-  Maxun is a self-hosted data automation platform that combines a modern
-  frontend with a backend capable of browser automation (Playwright), file
-  storage via MinIO, and PostgreSQL persistence. It lets you run data collection
-  and integration workflows with headless Chromium, store assets in
+description: Maxun is a self-hosted data automation platform that combines a
+  modern frontend with a backend capable of browser automation (Playwright),
+  file storage via MinIO, and PostgreSQL persistence. It lets you run data
+  collection and integration workflows with headless Chromium, store assets in
   S3-compatible storage, and manage everything from a web interface. Ideal for
   teams who need a self-hosted automation stack with database, object storage,
   and browser automation included.
@@ -15,6 +14,8 @@ changeLog:
     description: Template Release
   - date: 2026-05-08
     description: Version bumped to v0.0.49
+  - date: 2026-11-09
+    description: Version bumped to v0.1.0
 
 links:
   - label: GitHub
@@ -23,10 +24,6 @@ links:
     url: https://www.maxun.dev/?ref=ghread
   - label: Documentation
     url: https://docs.maxun.dev/?ref=ghread
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -43,45 +40,15 @@ schema:
     backendImage:
       type: string
       title: Backend Image
-      default: getmaxun/maxun-backend:v0.0.49
+      default: getmaxun/maxun-backend:v0.1.0
     frontendImage:
       type: string
       title: Frontend Image
-      default: getmaxun/maxun-frontend:v0.0.49
+      default: getmaxun/maxun-frontend:v0.1.0
     minioImage:
       type: string
       title: Minio Image
       default: minio/minio:RELEASE.2025-07-23T15-54-02Z
-
-benefits:
-  - title: Full Stack Included
-    description:
-      Ships with backend, frontend, PostgreSQL, and MinIO for a complete
-      automation stack.
-  - title: Headless Browser Ready
-    description:
-      Playwright enabled for browser automation with sensible defaults for
-      Docker.
-  - title: Object Storage Built-In
-    description:
-      MinIO provides S3-compatible storage for assets and automation outputs.
-  - title: Self-Hosted Control
-    description:
-      Keep data, storage, and automation private on your own infrastructure.
-
-features:
-  - title: PostgreSQL Persistence
-    description:
-      Production-grade database for Maxun data and automation results.
-  - title: MinIO S3 Storage
-    description:
-      Store files, exports, and automation artifacts in S3-compatible storage.
-  - title: Playwright Support
-    description:
-      Headless Chromium with required flags for running inside containers.
-  - title: Web UI
-    description:
-      Frontend served separately with configurable public URL and backend URL.
 
 tags:
   - Automation

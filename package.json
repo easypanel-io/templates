@@ -13,12 +13,9 @@
     "build-templates": "ts-node -r tsconfig-paths/register ./scripts/build-templates.ts && ts-node -r tsconfig-paths/register ./scripts/build-templates-list.ts",
     "move-templates": "rm -rf ../panel/templates/* && cp -r ./templates/* ../panel/templates/",
     "build-and-move-templates": "run-s build-templates move-templates",
-    "build-docs": "ts-node -r tsconfig-paths/register ./scripts/build-docs.ts",
-    "move-docs": "rm -rf ../website/docs/05-templates/* && cp -r ./docs/* ../website/docs/05-templates/",
-    "build-and-move-docs": "run-s build-docs move-docs",
     "check-for-updates": "ts-node -r tsconfig-paths/register ./scripts/check-for-updates.ts",
     "generate-tags": "ts-node -r tsconfig-paths/register ./scripts/ai-tags.ts",
-    "build-all": "run-s build-and-move-templates build-and-move-docs"
+    "build-all": "run-s build-and-move-templates"
   },
   "dependencies": {
     "@ai-sdk/google": "^1.2.18",
