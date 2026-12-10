@@ -1,0 +1,46 @@
+name: Feasible
+description: Feasible is web analytics you run yourself. It is one Go binary
+  with a SQLite database per account, so there is no database server to add. It
+  sets no cookies and never writes visitor IP addresses to disk. The dashboard
+  shows visitors, sources, pages, countries and devices, with realtime, goals
+  and funnels.
+instructions: Sign in with the owner email you entered. The password is
+  generated once and printed in the log of the account container, so save it and
+  change it after you sign in. On later deploys that container stops with
+  "already registered", which is expected. If you change the domain, change
+  FEASIBLE_APP_BASE_URL in the environment to match. Keep FEASIBLE_INGEST_SALT
+  the same.
+changeLog:
+  - date: 2026-12-02
+    description: first release
+links:
+  - label: Website
+    url: https://feasible.lol
+  - label: Documentation
+    url: https://feasible.lol/docs/self-hosting/
+  - label: Github
+    url: https://github.com/Feasible-Analytics/app.feasible.lol
+schema:
+  type: object
+  required:
+    - serviceName
+    - image
+    - ownerEmail
+  properties:
+    serviceName:
+      type: string
+      title: Service Name
+      default: feasible
+    image:
+      type: string
+      title: Image
+      default: ghcr.io/feasible-analytics/feasible:0.0.79
+    ownerEmail:
+      type: string
+      title: Owner Email
+      description: You sign in with this, and it is the support address your install shows.
+      default: admin@example.com
+tags:
+  - Analytics
+  - Privacy
+  - Self-hosted
