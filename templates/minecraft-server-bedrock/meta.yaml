@@ -1,7 +1,6 @@
 name: Minecraft Bedrock Server
-description:
-  The itzg/minecraft-bedrock-server app is designed to provide a seamless
-  Minecraft Server experience for the Bedrock Edition. It automatically
+description: The itzg/minecraft-bedrock-server app is designed to provide a
+  seamless Minecraft Server experience for the Bedrock Edition. It automatically
   downloads the latest stable version of the Minecraft server at startup,
   ensuring you're always up-to-date with the game's latest features and
   improvements. The app also allows you to run or upgrade to any specific
@@ -18,14 +17,13 @@ changeLog:
     description: Update to 2025.5.0
   - date: 2025-12-29
     description: Version bumped to 2025.12.2
+  - date: 2026-11-10
+    description: Version bumped to 2026.11.0
 links:
   - label: Github
     url: https://github.com/itzg/docker-minecraft-bedrock-server
   - label: Docker
     url: https://hub.docker.com/r/itzg/minecraft-bedrock-server
-contributors:
-  - name: Serban Alexandru
-    url: https://github.com/serban-alexandru
 schema:
   type: object
   required:
@@ -39,7 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: itzg/minecraft-bedrock-server:2025.12.2
+      default: itzg/minecraft-bedrock-server:2026.11.0
     serverName:
       type: string
       title: Server Name
@@ -97,41 +95,11 @@ schema:
     onlineMode:
       type: boolean
       title: Online Mode
-      default: false
+      default: true
     serverPort:
       type: number
       title: Server Port
       default: 19132
-benefits:
-  - title: Latest Minecraft Versions
-    description:
-      The app automatically downloads the latest stable version of Minecraft
-      Server at startup, ensuring you always have the most recent features and
-      updates.
-  - title: Flexible Version Support
-    description:
-      You can run or upgrade to any specific version of Minecraft Server or the
-      latest snapshot, giving you the flexibility to choose the version that
-      best suits your needs.
-  - title: Dedicated Server for Different Platforms
-    description:
-      The app provides a dedicated server for Minecraft clients running on
-      consoles, mobile, or native Windows, ensuring a smooth and seamless gaming
-      experience across different platforms.
-features:
-  - title: Dynamic Version Support
-    description:
-      The app supports dynamic versioning, automatically downloading the latest
-      stable version of Minecraft Server at startup.
-  - title: Server Types and Modpack Support
-    description:
-      The app supports various server types and modpacks, enhancing your
-      Minecraft gaming experience with additional features and functionalities.
-  - title: Dedicated Server for Different Platforms
-    description:
-      The app provides a dedicated server for Minecraft clients running on
-      consoles, mobile, or native Windows, ensuring compatibility and a smooth
-      gaming experience.
 tags:
   - Gaming
   - Developer Tools

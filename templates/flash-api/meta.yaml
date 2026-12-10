@@ -1,0 +1,49 @@
+name: Flash API
+description: Flash API is a self-hosted multi-session WhatsApp API platform
+  built on the Baileys library. It lets you connect multiple WhatsApp accounts
+  simultaneously, manage sessions via QR code, and send text, images, video,
+  audio, documents, locations, and polls through a REST API secured by an API
+  key. Features include real-time webhooks and WebSocket support for incoming
+  message events, contact and group management, a built-in web Manager
+  dashboard, and full session persistence in Postgres with Redis-backed caching
+  and queues.
+instructions: After deployment, open your domain to log into the Manager panel
+  with username admin and the Manager Password set in this template's form (or
+  the auto-generated one, if left blank). Use the GLOBAL_API_KEY shown in the
+  app environment variables to authenticate API requests directly. Create a
+  session by calling POST /api/session/create_sessao with gerar_qrcode set to
+  true, then scan the returned QR code with WhatsApp on your phone. Database
+  migrations run automatically on every container start, no manual step
+  required.
+changeLog:
+  - date: 2026-10-08
+    description: First Release
+links:
+  - label: GitHub
+    url: https://github.com/clsshbr2/FlashApi
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: flash-api
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: flashconect/flash-api:v1.0.6
+    managerPassword:
+      type: string
+      title: Manager Password
+      description: "Leave blank to auto-generate a random password."
+tags:
+  - WhatsApp
+  - Messaging
+  - API
+  - Automation
+  - Self-Hosted
+  - Node.js
+  - Chatbot

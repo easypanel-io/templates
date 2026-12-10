@@ -1,10 +1,9 @@
 name: Immich
-description:
-  Immich is a self-hosted photo and video backup solution designed for
-  individuals and families to store and manage their media files efficiently. It
-  provides a modern interface with features like automatic uploads,
-  deduplication, and powerful search capabilities. Immich ensures that you
-  maintain full control over your media while offering a smooth and
+description: Immich is a self-hosted photo and video backup solution designed
+  for individuals and families to store and manage their media files
+  efficiently. It provides a modern interface with features like automatic
+  uploads, deduplication, and powerful search capabilities. Immich ensures that
+  you maintain full control over your media while offering a smooth and
   user-friendly experience.
 
 instructions: Wait for the migration to complete.
@@ -18,15 +17,13 @@ changeLog:
     description: Version bumped to v2.4.1
   - date: 2026-05-08
     description: Version bumped to v2.7.5
+  - date: 2026-11-10
+    description: Version bumped to v3.3.6
 links:
   - label: Documentation
     url: https://immich.app/docs
   - label: Github
     url: https://github.com/immich-app/immich
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -42,43 +39,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/immich-app/immich-server:v2.7.5
+      default: ghcr.io/immich-app/immich-server:v3.3.6
     mlServiceImage:
       type: string
       title: ML Service Image
-      default: ghcr.io/immich-app/immich-machine-learning:v2.7.5
-
-benefits:
-  - title: Secure Media Backup
-    description:
-      Immich allows you to back up your photos and videos securely, ensuring
-      privacy and accessibility at all times.
-  - title: Self-Hosted Control
-    description:
-      Maintain full control over your media files with a self-hosted solution
-      designed for flexibility and security.
-  - title: Advanced Search and Categorization
-    description:
-      Leverage machine learning for smart categorization, facial recognition,
-      and efficient searching of your media library.
-
-features:
-  - title: Automatic Uploads
-    description:
-      Automatically back up photos and videos from your devices, keeping your
-      media synchronized effortlessly.
-  - title: Machine Learning Integration
-    description:
-      Use built-in machine learning capabilities for facial recognition and
-      advanced media tagging.
-  - title: Modern Web Interface
-    description:
-      Enjoy an intuitive and sleek web interface for managing your media files
-      with ease.
-  - title: Deduplication
-    description:
-      Save storage space with automatic detection and removal of duplicate
-      files.
+      default: ghcr.io/immich-app/immich-machine-learning:v3.3.6
 
 tags:
   - Media Backup
