@@ -1,0 +1,62 @@
+name: Operately
+description: Operately is an open-source company operating system for managing
+  goals, projects, and work reviews. It gives every team a shared work map of
+  goals and projects, with structured check-ins and reviews instead of status
+  meetings.
+instructions: >-
+  On first visit, create your company and admin account. Email delivery is
+  optional — leave the SMTP fields blank to skip it, or fill them in later to
+  enable invitations and notifications. Uploaded files are stored on the "media"
+  volume. Database creation and migrations run automatically every time the app
+  starts, before it begins serving requests; this is safe to repeat on every
+  restart.
+changeLog:
+  - date: 2026-09-03
+    description: first release
+links:
+  - label: Website
+    url: https://operately.com
+  - label: GitHub
+    url: https://github.com/operately/operately
+  - label: Documentation
+    url: https://github.com/operately/operately/blob/main/docs/installation/single-host.md
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: operately
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: operately/operately:1.9.0
+    allowSignupWithEmail:
+      type: boolean
+      title: Allow Signup With Email
+      default: true
+    smtpServer:
+      type: string
+      title: SMTP Server
+      description: Optional. Required to send invitations and notifications.
+    smtpPort:
+      type: number
+      title: SMTP Port
+      default: 587
+    smtpUsername:
+      type: string
+      title: SMTP Username
+    smtpPassword:
+      type: string
+      title: SMTP Password
+    smtpSsl:
+      type: boolean
+      title: SMTP Use SSL
+      default: false
+tags:
+  - Project Management
+  - Productivity
+  - Self-Hosted
