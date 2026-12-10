@@ -1,13 +1,12 @@
 name: Novu
-description:
-  Novu is an open-source notification infrastructure platform that provides a
-  unified API for managing notifications across multiple channels including
-  email, SMS, push notifications, in-app notifications, and chat. This template
-  deploys a complete Novu infrastructure with separate services for API, Worker,
-  WebSocket, and Dashboard components, backed by MongoDB and Redis. Built for
-  developers who need reliable, scalable notification delivery with features
-  like workflow automation, template management, subscriber management, and
-  real-time analytics. Perfect for applications that require sophisticated
+description: Novu is an open-source notification infrastructure platform that
+  provides a unified API for managing notifications across multiple channels
+  including email, SMS, push notifications, in-app notifications, and chat. This
+  template deploys a complete Novu infrastructure with separate services for
+  API, Worker, WebSocket, and Dashboard components, backed by MongoDB and Redis.
+  Built for developers who need reliable, scalable notification delivery with
+  features like workflow automation, template management, subscriber management,
+  and real-time analytics. Perfect for applications that require sophisticated
   notification systems with multi-channel delivery, personalization, and
   comprehensive tracking capabilities.
 
@@ -28,10 +27,6 @@ links:
     url: https://novu.co
   - label: Documentation
     url: https://docs.novu.co
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -62,46 +57,6 @@ schema:
       type: string
       title: WebSocket Service Image
       default: ghcr.io/novuhq/novu/ws:3.19.0
-
-benefits:
-  - title: Multi-Channel Notifications
-    description:
-      Send notifications across email, SMS, push, in-app, and chat channels
-      through a single unified API.
-  - title: Workflow Automation
-    description:
-      Create complex notification workflows with triggers, delays, and
-      conditional logic for sophisticated messaging.
-  - title: Developer-Friendly
-    description:
-      Comprehensive APIs, SDKs, and documentation designed specifically for
-      developers and development teams.
-
-features:
-  - title: Unified Notification API
-    description:
-      Single API to manage notifications across all channels including email,
-      SMS, push, in-app, and chat.
-  - title: Workflow Management
-    description:
-      Visual workflow builder for creating complex notification sequences with
-      conditions and triggers.
-  - title: Template Engine
-    description:
-      Rich template system for creating and managing notification content across
-      different channels.
-  - title: Subscriber Management
-    description:
-      Comprehensive subscriber management with preferences, segmentation, and
-      targeting capabilities.
-  - title: Real-time Analytics
-    description:
-      Detailed analytics and insights into notification delivery, engagement,
-      and performance metrics.
-  - title: Provider Integration
-    description:
-      Support for multiple notification providers including SendGrid, Twilio,
-      Firebase, and many others.
 
 tags:
   - Notifications
