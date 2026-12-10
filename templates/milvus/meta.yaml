@@ -1,10 +1,10 @@
 name: Milvus
-description:
-  Milvus is an open-source vector database designed for AI applications and
-  similarity search. It provides high-performance vector search capabilities and
-  is optimized for handling large-scale vector data. Milvus supports various
-  index types and search methods, making it ideal for applications like
-  recommendation systems, image search, and natural language processing.
+description: Milvus is an open-source vector database designed for AI
+  applications and similarity search. It provides high-performance vector search
+  capabilities and is optimized for handling large-scale vector data. Milvus
+  supports various index types and search methods, making it ideal for
+  applications like recommendation systems, image search, and natural language
+  processing.
 
 instructions: null
 
@@ -20,9 +20,6 @@ links:
     url: https://milvus.io/docs/
   - label: GitHub
     url: https://github.com/milvus-io/milvus
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -59,24 +56,6 @@ schema:
       title: MinIO Secret Key
       description: Secret key for MinIO
       default: "minioadmin"
-benefits:
-  - title: Vector Search
-    description: High-performance vector similarity search capabilities.
-  - title: Scalability
-    description: Designed for handling large-scale vector data.
-  - title: Multiple Index Types
-    description: Support for various index types and search methods.
-  - title: AI Integration
-    description: Optimized for AI and machine learning applications.
-features:
-  - title: Vector Database
-    description: Native support for vector data storage and search.
-  - title: Distributed Architecture
-    description: Scalable distributed architecture.
-  - title: Rich APIs
-    description: Multiple programming language support.
-  - title: Monitoring
-    description: Built-in monitoring and management tools.
 tags:
   - Database
   - Vector Database
