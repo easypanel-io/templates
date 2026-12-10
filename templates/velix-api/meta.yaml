@@ -1,0 +1,53 @@
+name: Velix API
+description: Velix is a self-hosted WhatsApp API built in Go. Connect multiple
+  WhatsApp numbers, send and receive messages via REST, get real-time webhooks,
+  and integrate with n8n and Chatwoot out of the box. It features a web-based
+  admin panel for managing instances, QR code pairing, per-instance API keys,
+  and automatic media download with local storage. Designed for agencies and
+  developers who need reliable WhatsApp automation at scale.
+instructions: |
+  After deployment, open the admin panel at your domain to register your first
+  account. Then create a WhatsApp instance and scan the QR code to connect your
+  phone number. Each instance gets its own API key for secure access.
+changeLog:
+  - date: 2026-09-13
+    description: security hardening, in-app usage guide, QA tests, Chatwoot SSRF fix
+  - date: 2026-04-14
+    description: first release
+links:
+  - label: Website
+    url: https://github.com/paulolinder/velix-api
+  - label: Documentation
+    url: https://github.com/paulolinder/velix-api
+  - label: Github
+    url: https://github.com/paulolinder/velix-api
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+    - redisServiceName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: velix-api
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/paulolinder/velix-api:1.1.0
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: velix-db
+    redisServiceName:
+      type: string
+      title: Redis Service Name
+      default: velix-redis
+tags:
+  - WhatsApp
+  - API
+  - Messaging
+  - Chatbot
+  - Automation

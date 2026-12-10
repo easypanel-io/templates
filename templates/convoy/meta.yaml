@@ -1,0 +1,56 @@
+name: Convoy
+description: Convoy is a self-hosted webhooks gateway. It receives, transforms,
+  retries, and delivers webhooks between your services, with a dashboard for
+  tracking every event and delivery. This template runs Convoy's real production
+  architecture — separate control-plane (web) and data-plane (agent) processes
+  behind a Caddy gateway, backed by Postgres and Redis — matching the project's
+  own reference docker-compose rather than a single container.
+instructions: On first boot, an admin account is created with the email you
+  configured and a randomly generated password printed to the web service's
+  deploy logs. Open those logs, copy the password, and sign in. Self-signup is
+  disabled by default. Once signed in, create an organization and project to get
+  your ingestion and API endpoints.
+changeLog:
+  - date: 2026-07-21
+    description: first release
+  - date: 2026-11-06
+    description: Version bumped to v26.9.3
+links:
+  - label: Website
+    url: https://getconvoy.io
+  - label: GitHub
+    url: https://github.com/frain-dev/convoy
+  - label: Documentation
+    url: https://getconvoy.io/docs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - adminEmail
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: convoy
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: getconvoy/convoy:v26.9.3
+    adminEmail:
+      type: string
+      title: Admin Email
+      default: admin@example.com
+      description: Email for the first admin account. Its password is generated on
+        first boot — find it in the web service's deploy logs.
+    publicDomain:
+      type: string
+      title: Public Domain
+      description: Optional, without https:// or a trailing slash (e.g.
+        convoy.example.com). Leave blank to deploy on the domain Easypanel
+        assigns automatically.
+tags:
+  - Webhooks
+  - API Gateway
+  - Self-Hosted
+  - Developer Tools

@@ -1,0 +1,41 @@
+name: BookOrbit
+description: >-
+  BookOrbit is a self-hosted book management and reading tracker application.
+  Organize your library, track reading progress, manage wishlists, and get
+  AI-powered book recommendations — all on your own server.
+instructions: >-
+  After deployment, open the app and complete the initial setup using your
+  SETUP_BOOTSTRAP_TOKEN (shown in the service environment variables). Create
+  your admin account during setup. The token is only needed once for the first
+  login bootstrap.
+changeLog:
+  - date: "2026-06-01"
+    description: Initial template release for BookOrbit v1.7.0
+  - date: 2026-11-06
+    description: Version bumped to 3.6.0
+links:
+  - label: Website
+    url: https://bookorbit.app
+  - label: Documentation
+    url: https://bookorbit.app/installation.html
+  - label: GitHub
+    url: https://github.com/bookorbit/bookorbit
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: bookorbit
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/bookorbit/bookorbit:3.6.0
+tags:
+  - Books
+  - Reading
+  - Library
+  - Self-Hosted

@@ -1,0 +1,47 @@
+name: WP AutoFlow
+description: WP AutoFlow is the ultimate self-hosted orchestrator for WordPress
+  automation. It allows you to scrape content from any website, rewrite it using
+  advanced AI (GPT-5, o3-mini), handle media with custom watermarking, and
+  publish directly to multiple WordPress sites. Built for performance, it uses
+  Redis and BullMQ to handle heavy workloads asynchronously without slowing down
+  your server.
+instructions: After installation, click on the URL that's using the port 3000
+  internally for the container. Once the browser opens the web page, create an
+  account.
+changeLog:
+  - date: 2026-04-22
+    description: First Release
+  - date: 2026-11-09
+    description: Version bumped to v1.0.1
+links:
+  - label: Website
+    url: https://wpautoflow.com
+  - label: Documentation
+    url: https://docs.wpautoflow.com
+  - label: Github
+    url: https://github.com/wp-autoflow/wp-autoflow
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - openaiApiKey
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: wp-autoflow
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: fabioselau/wp-autoflow:v1.0.1
+    openaiApiKey:
+      type: string
+      title: OpenAI API Key
+      description: Your secret key for AI rewriting (GPT-5/o3-mini)
+tags:
+  - Automation
+  - AI
+  - WordPress
+  - SEO
+  - Scraper

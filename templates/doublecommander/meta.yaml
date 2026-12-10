@@ -1,12 +1,13 @@
 name: Double Commander
-description:
-  A cross-platform open-source file manager with two panels side by side. It is
-  inspired by Total Commander and features a modern interface with extensive
-  file management capabilities.
+description: A cross-platform open-source file manager with two panels side by
+  side. It is inspired by Total Commander and features a modern interface with
+  extensive file management capabilities.
 instructions: null
 changeLog:
   - date: 2025-05-07
     description: Initial release
+  - date: 2026-04-29
+    description: Version bumped to version-9bcf3fdc
 links:
   - label: GitHub
     url: https://github.com/doublecmd/doublecmd
@@ -14,9 +15,6 @@ links:
     url: https://hub.docker.com/r/linuxserver/doublecommander
   - label: Website
     url: https://doublecmd.sourceforge.io
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -30,27 +28,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lscr.io/linuxserver/doublecommander:version-20b432aa
-benefits:
-  - title: Dual Panel
-    description: Two-panel file management interface
-  - title: Cross-Platform
-    description: Works on multiple operating systems
-  - title: Feature-Rich
-    description: Extensive file management capabilities
-  - title: Open Source
-    description: Free and open-source file manager
-features:
-  - title: File Management
-    description: Advanced file operations and management
-  - title: FTP Support
-    description: Built-in FTP client
-  - title: Archive Support
-    description: Handle various archive formats
-  - title: Search
-    description: Powerful file search capabilities
-  - title: Customization
-    description: Highly customizable interface
+      default: lscr.io/linuxserver/doublecommander:version-9bcf3fdc
 tags:
   - File Manager
   - FTP Client

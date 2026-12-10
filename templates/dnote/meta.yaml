@@ -1,10 +1,13 @@
 name: Dnote
-description:
-  Dnote is a simple command-line notebook application that helps you capture and
-  organize your thoughts. It provides a clean interface for taking notes and
-  organizing them into books.
-instructions: Configure the SMTP server to send verification emails.
+description: Dnote is a simple command-line notebook application that helps you
+  capture and organize your thoughts. It provides a clean interface for taking
+  notes and organizing them into books.
+instructions: >-
+  Configure SMTP to enable email verification and password resets. Dnote v3 uses
+  embedded SQLite — no external database is required.
 changeLog:
+  - date: 2026-05-19
+    description: Updated to v3.0.0
   - date: 2025-04-11
     description: First Release
 links:
@@ -14,9 +17,6 @@ links:
     url: https://dnote.io
   - label: Documentation
     url: https://www.getdnote.com/blog/introducing-dnote-web/
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -35,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: dnote/dnote:2.1.1
+      default: dnote/dnote:3.0.0
     SmtpHost:
       type: string
       title: SMTP Host
@@ -56,26 +56,6 @@ schema:
       type: string
       title: SMTP From
       default: your-email@gmail.com
-benefits:
-  - title: Note Taking
-    description: Simple and efficient note-taking
-  - title: Organization
-    description: Organize notes into books
-  - title: Command Line
-    description: Access notes from the command line
-  - title: Self-Hosted
-    description: Keep your notes private and secure
-features:
-  - title: Note Management
-    description: Create and manage notes easily
-  - title: Book Organization
-    description: Organize notes into books
-  - title: Search
-    description: Search through your notes
-  - title: CLI Access
-    description: Access notes from the command line
-  - title: Web Interface
-    description: Access notes through a web interface
 tags:
   - Note Taking
   - CLI

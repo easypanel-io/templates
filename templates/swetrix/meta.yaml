@@ -1,18 +1,24 @@
 name: Swetrix
-description:
-  Swetrix is a powerful, privacy-focused analytics platform that provides
-  comprehensive website and application analytics. Built with modern
+description: Swetrix is a powerful, privacy-focused analytics platform that
+  provides comprehensive website and application analytics. Built with modern
   technologies, it offers real-time data collection, beautiful dashboards, and
   detailed insights into user behavior. Features include event tracking,
   performance monitoring, user session analysis, and customizable reports.
   Self-hosted solution that ensures complete data privacy and control while
   providing enterprise-grade analytics capabilities.
-instructions: null
+instructions: After deployment, open the Swetrix frontend URL and click Sign Up
+  to create your account. Once registered, log in with your credentials to
+  access the dashboard.
 changeLog:
   - date: 2025-06-03
     description: First release (v3.3.1)
   - date: 2025-12-29
     description: Version bumped to v4.1.0
+  - date: 2026-05-21
+    description: Version bumped to v5.2.2, ClickHouse pinned to 24.8 (26.4 breaks
+      user table)
+  - date: 2026-11-09
+    description: Version bumped to v5.5.3
 links:
   - label: GitHub
     url: https://github.com/Swetrix/swetrix
@@ -20,9 +26,6 @@ links:
     url: https://swetrix.com
   - label: Documentation
     url: https://docs.swetrix.com
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -30,8 +33,6 @@ schema:
     - frontendImage
     - apiImage
     - clickhouseImage
-    - adminEmail
-    - adminPassword
   properties:
     appServiceName:
       type: string
@@ -40,47 +41,15 @@ schema:
     frontendImage:
       type: string
       title: Frontend Image
-      default: swetrix/swetrix-fe:v4.1.0
+      default: swetrix/swetrix-fe:v5.5.3
     apiImage:
       type: string
       title: API Image
-      default: swetrix/swetrix-api:v4.1.0
+      default: swetrix/swetrix-api:v5.5.3
     clickhouseImage:
       type: string
       title: ClickHouse Image
-      default: clickhouse/clickhouse-server:24.10-alpine
-    adminEmail:
-      type: string
-      title: Admin Email
-      default: admin@example.com
-      description: "Email address for the default admin user"
-    adminPassword:
-      type: string
-      title: Admin Password
-      default: admin1234567
-      description: "Password for the default admin user"
-benefits:
-  - title: Privacy-Focused
-    description: Complete control over your analytics data with self-hosting.
-  - title: Real-time Analytics
-    description: Monitor website and application performance in real-time.
-  - title: Modern Interface
-    description: Beautiful, intuitive dashboard for visualizing analytics data.
-  - title: High Performance
-    description:
-      Built with ClickHouse for fast query processing and Redis for caching.
-features:
-  - title: Website Analytics
-    description:
-      Comprehensive tracking of page views, user sessions, and interactions.
-  - title: Event Tracking
-    description: Custom event tracking for detailed user behavior analysis.
-  - title: Performance Monitoring
-    description: Monitor page load times and application performance metrics.
-  - title: Real-time Dashboard
-    description: Live analytics dashboard with customizable charts and reports.
-  - title: API Access
-    description: RESTful API for programmatic access to analytics data.
+      default: clickhouse/clickhouse-server:24.8-alpine
 tags:
   - Analytics
   - Privacy

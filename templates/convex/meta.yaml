@@ -1,16 +1,18 @@
 name: Convex
-description:
-  Convex is the open-source reactive database and backend platform designed for
-  modern app developers. It provides real-time data synchronization,
-  TypeScript-first development, and built-in features like authentication, file
-  storage, and serverless functions. The self-hosted version includes the main
-  backend service, dashboard for data management, and PostgreSQL database
-  support. Perfect for building full-stack applications with automatic caching,
-  real-time updates, and strong consistency guarantees.
-instructions: You have to generate the admin key from the backend bash console. Run "./generate_admin_key.sh" and copy it. Go to the dashboard and login. 
+description: Convex is the open-source reactive database and backend platform
+  designed for modern app developers. It provides real-time data
+  synchronization, TypeScript-first development, and built-in features like
+  authentication, file storage, and serverless functions. The self-hosted
+  version includes the main backend service, dashboard for data management, and
+  PostgreSQL database support. Perfect for building full-stack applications with
+  automatic caching, real-time updates, and strong consistency guarantees.
+instructions: Click the "Generate Admin Key" script on the backend service, copy
+  the printed key, then use it to log into the Convex dashboard.
 changeLog:
   - date: 2026-02-02
     description: Template Release (1ece1b58fdb62ccd618f1d8183fa2d7ba414cc35)
+  - date: 2026-05-15
+    description: Update to e03b3a72dc412eeff4c1a6958ef1879712fb70e6
 links:
   - label: Website
     url: https://www.convex.dev
@@ -18,9 +20,6 @@ links:
     url: https://docs.convex.dev
   - label: GitHub
     url: https://github.com/get-convex/convex-backend
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -35,11 +34,11 @@ schema:
     appServiceImage:
       type: string
       title: Backend Service Image
-      default: ghcr.io/get-convex/convex-backend:1ece1b58fdb62ccd618f1d8183fa2d7ba414cc35
+      default: ghcr.io/get-convex/convex-backend:e03b3a72dc412eeff4c1a6958ef1879712fb70e6
     dashboardServiceImage:
       type: string
       title: Dashboard Service Image
-      default: ghcr.io/get-convex/convex-dashboard:1ece1b58fdb62ccd618f1d8183fa2d7ba414cc35
+      default: ghcr.io/get-convex/convex-dashboard:e03b3a72dc412eeff4c1a6958ef1879712fb70e6
     convexCloudOrigin:
       type: string
       title: Convex Cloud Origin
@@ -97,7 +96,8 @@ schema:
       type: string
       title: Instance Name
       default: ""
-      description: Name for this Convex instance (optional)
+      description: Name for this Convex instance (defaults to the app service name if
+        left empty)
     awsAccessKeyId:
       type: string
       title: AWS Access Key ID
@@ -133,82 +133,6 @@ schema:
       title: Load Monaco Internally
       default: ""
       description: Load Monaco editor internally (optional)
-benefits:
-  - title: Real-time Data Synchronization
-    description:
-      Automatic real-time updates across all clients with optimistic concurrency
-      control and conflict resolution for seamless user experiences.
-  - title: TypeScript-First Development
-    description:
-      Write your entire backend in TypeScript with full type safety from
-      database schema to client-side queries and mutations.
-  - title: Built-in Reactive Queries
-    description:
-      Database queries automatically cache and subscribe to data changes,
-      eliminating the need for manual cache invalidation or WebSocket
-      management.
-  - title: Strong Consistency Guarantees
-    description:
-      ACID compliance with immediate consistency, serializable isolation, and
-      automatic conflict resolution using optimistic multi-version concurrency
-      control.
-  - title: Serverless Functions Runtime
-    description:
-      Deploy server functions with automatic scaling, hot reloads, and
-      integrated development workflow using the Convex CLI.
-  - title: Integrated Development Experience
-    description:
-      Built-in dashboard for data browsing, function testing, log viewing, and
-      environment variable management with cloud-first development workflow.
-features:
-  - title: Reactive Database
-    description:
-      NoSQL-style documents with relationships, custom indexes, and real-time
-      subscriptions that automatically update your UI when data changes.
-  - title: TypeScript Functions
-    description:
-      Write queries, mutations, and actions in TypeScript with full type safety
-      and automatic code generation for client-side usage.
-  - title: Real-time Subscriptions
-    description:
-      Automatic real-time data synchronization across all connected clients with
-      optimistic updates and conflict resolution.
-  - title: Built-in Authentication
-    description:
-      Integrated user authentication system with support for various providers
-      and secure session management.
-  - title: File Storage
-    description:
-      Built-in file upload and storage capabilities with automatic URL
-      generation and secure access controls.
-  - title: Background Jobs
-    description:
-      Schedule functions to run in the background with cron job support and
-      automatic retry mechanisms for reliable task execution.
-  - title: HTTP Endpoints
-    description:
-      Create HTTP endpoints for webhooks and external API integrations with
-      automatic request routing and response handling.
-  - title: Vector Search
-    description:
-      Built-in vector search capabilities for AI and machine learning
-      applications with efficient similarity matching.
-  - title: Development Dashboard
-    description:
-      Web-based interface for browsing data, testing functions, viewing logs,
-      and managing environment variables during development.
-  - title: CLI Integration
-    description:
-      Command-line tools for deployment, function management, schema migrations,
-      and local development with hot reloading.
-  - title: Import/Export Tools
-    description:
-      Streaming import and export capabilities for data migration and backup
-      with snapshot support for point-in-time recovery.
-  - title: Runtime Validation
-    description:
-      Automatic validation for function arguments and database data with schema
-      enforcement and type checking at runtime.
 tags:
   - Database
   - Backend

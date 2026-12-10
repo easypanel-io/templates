@@ -1,11 +1,10 @@
 name: Healthchecks.io
-description:
-  Healthchecks.io is an open-source application designed for monitoring cron
-  jobs, periodic tasks, and application endpoints. It provides a lightweight and
-  efficient way to ensure critical processes are running as expected.
-  Healthchecks.io integrates with a wide range of notification methods, allowing
-  users to be alerted when tasks fail to execute within their expected
-  intervals. With its user-friendly interface and robust feature set,
+description: Healthchecks.io is an open-source application designed for
+  monitoring cron jobs, periodic tasks, and application endpoints. It provides a
+  lightweight and efficient way to ensure critical processes are running as
+  expected. Healthchecks.io integrates with a wide range of notification
+  methods, allowing users to be alerted when tasks fail to execute within their
+  expected intervals. With its user-friendly interface and robust feature set,
   Healthchecks.io empowers users to maintain reliable task execution and system
   monitoring.
 instructions: null
@@ -20,14 +19,15 @@ changeLog:
     description: Version bumped to 3.13.20251222
   - date: 2026-02-21
     description: Version bumped to 4.0.20260216
+  - date: 2026-04-29
+    description: Version bumped to 4.2.20260428
+  - date: 2026-11-06
+    description: Version bumped to 5.0.20261020
 links:
   - label: Website
     url: https://healthchecks.io
   - label: Github
     url: https://github.com/healthchecks/healthchecks
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -48,7 +48,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lscr.io/linuxserver/healthchecks:4.0.20260216
+      default: lscr.io/linuxserver/healthchecks:5.0.20261020
     superUsername:
       type: string
       title: Superuser Username
@@ -77,47 +77,6 @@ schema:
       type: boolean
       title: Enable TLS
       default: true
-benefits:
-  - title: Cron Job and Task Monitoring
-    description:
-      Healthchecks.io monitors cron jobs and periodic tasks, ensuring critical
-      operations run smoothly.
-  - title: Open-Source and Lightweight
-    description:
-      A free and open-source solution that is easy to deploy and customize for
-      your specific monitoring needs.
-  - title: Flexible Notifications
-    description:
-      Supports notifications via email, Slack, Telegram, and other integrations
-      for timely alerts.
-  - title: User-Friendly Interface
-    description:
-      Provides a clean and simple web dashboard for setting up and managing
-      checks.
-  - title: Self-Hosted Option
-    description:
-      Can be self-hosted for complete control over your monitoring data.
-features:
-  - title: Task Monitoring
-    description:
-      Tracks periodic tasks, ensuring they execute within expected timeframes.
-  - title: Notification Integrations
-    description:
-      Connects with popular notification channels for instant alerts when checks
-      fail.
-  - title: Grace Periods
-    description:
-      Configurable grace periods to account for minor delays in task execution.
-  - title: Multi-Check Management
-    description:
-      Monitor multiple tasks with unique checks and organize them into projects.
-  - title: Open-Source Community
-    description:
-      A thriving open-source community provides updates, support, and
-      enhancements.
-  - title: Easy Deployment
-    description:
-      Deployable with Docker and compatible with various hosting environments.
 tags:
   - Task Monitoring
   - Open-Source

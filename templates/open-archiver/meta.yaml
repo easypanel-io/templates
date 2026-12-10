@@ -1,9 +1,8 @@
 name: Open Archiver
-description:
-  Open Archiver is a secure, sovereign, and open-source platform for email
-  archiving and eDiscovery. It provides universal ingestion from IMAP, Google
-  Workspace, Microsoft 365, PST files, mbox files, and zipped .eml files. Emails
-  are stored in standard .eml format with deduplication, compression, and
+description: Open Archiver is a secure, sovereign, and open-source platform for
+  email archiving and eDiscovery. It provides universal ingestion from IMAP,
+  Google Workspace, Microsoft 365, PST files, mbox files, and zipped .eml files.
+  Emails are stored in standard .eml format with deduplication, compression, and
   optional AES-256 encryption at rest. Features include full-text search across
   emails and attachments (PDF, DOCX, etc.), thread discovery, file integrity
   verification, immutable audit trails, role-based access control, and pluggable
@@ -16,6 +15,10 @@ instructions: |
 changeLog:
   - date: 2026-02-27
     description: First Release (v0.4.2)
+  - date: 2026-05-08
+    description: Version bumped to v0.5.0
+  - date: 2026-11-10
+    description: Version bumped to v0.6.2
 links:
   - label: Website
     url: https://openarchiver.com
@@ -23,9 +26,6 @@ links:
     url: https://github.com/LogicLabs-OU/OpenArchiver
   - label: Documentation
     url: https://docs.openarchiver.com
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -42,54 +42,19 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: logiclabshq/open-archiver:v0.4.2
+      default: logiclabshq/open-archiver:v0.6.2
     meilisearchImage:
       type: string
       title: Meilisearch Image
-      default: getmeili/meilisearch:v1.15.2
+      default: getmeili/meilisearch:v1.56.2
     valkeyImage:
       type: string
       title: Valkey Image
-      default: valkey/valkey:8.1.6-alpine3.23
+      default: valkey/valkey:9.1.3-alpine3.24
     tikaImage:
       type: string
       title: Apache Tika Image
-      default: apache/tika:3.2.2.0-full
-benefits:
-  - title: Legally compliant email archiving
-    description:
-      Store emails in standard .eml format with file hash verification,
-      integrity reports, and immutable audit trails for regulatory compliance.
-  - title: Universal email ingestion
-    description:
-      Connect to IMAP, Google Workspace, Microsoft 365, PST, mbox, and zipped
-      .eml imports.
-  - title: Secure by design
-    description:
-      AES-256 encryption at rest, deduplication, compression, and RBAC with
-      fine-grained policies.
-  - title: Self-hosted & open source
-    description:
-      AGPL-3.0; full control over your archive with no vendor lock-in.
-features:
-  - title: Full-text search
-    description:
-      Meilisearch-backed search across email content and attachments (Tika for
-      PDF, DOCX, etc.).
-  - title: Thread discovery
-    description:
-      Identifies conversations and context for eDiscovery and compliance.
-  - title: Pluggable storage
-    description:
-      Local filesystem or S3-compatible storage with optional encryption at
-      rest.
-  - title: Integrity verification
-    description:
-      File hashes on ingestion with integrity reports to detect tampering.
-  - title: Audit trail
-    description: Immutable logging of access and actions for accountability.
-  - title: Retention policies
-    description: Granular policies for lifecycle management of archived mail.
+      default: apache/tika:3.3.3.0-full
 tags:
   - Email
   - Archiving

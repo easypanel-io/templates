@@ -1,0 +1,43 @@
+name: SnapOtter
+description: SnapOtter is a self-hosted, privacy-first image manipulation
+  platform packed into a single Docker container. It offers 50+ image tools
+  including resizing, compression, format conversion, AI background removal,
+  upscaling, OCR, and more — all processing happens locally on your server with
+  nothing leaving your network.
+instructions: After deployment, access the web interface. Default credentials
+  are username "admin" and password "admin". Change the password immediately
+  after first login. All image processing is performed locally — no data leaves
+  your server.
+changeLog:
+  - date: 2026-06-15
+    description: First Release
+  - date: 2026-11-09
+    description: Version bumped to 2.3.0
+links:
+  - label: Website
+    url: https://snapotter.com
+  - label: Documentation
+    url: https://docs.snapotter.com
+  - label: Github
+    url: https://github.com/snapotter-hq/SnapOtter
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: snapotter
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: snapotter/snapotter:2.3.0
+tags:
+  - Image Processing
+  - Media
+  - AI
+  - Privacy
+  - Self-Hosted
+  - Tools

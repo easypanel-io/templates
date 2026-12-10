@@ -1,0 +1,43 @@
+name: Quackback
+description: An open-source alternative to Canny and UserVoice — a self-hosted
+  feedback management platform with public roadmaps, changelog notifications,
+  AI-powered triage, and 24+ integrations including Slack, Linear, Jira, and
+  GitHub.
+instructions: After deployment, open the UI and create your first admin account.
+  Migrations run automatically on startup. To enable email notifications
+  configure the EMAIL_SMTP_* variables in the service environment. For
+  AI-powered duplicate detection and summarization add an OPENAI_API_KEY. File
+  uploads require S3 or S3-compatible storage (MinIO) configured via the S3_*
+  variables.
+changeLog:
+  - date: "2026-05-29"
+    description: Initial release (v0.10.5)
+  - date: 2026-11-09
+    description: Version bumped to 0.15.0
+links:
+  - label: Website
+    url: https://quackback.io
+  - label: GitHub
+    url: https://github.com/quackbackio/quackback
+  - label: Documentation
+    url: https://quackback.io/docs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: quackback
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/quackbackio/quackback:0.15.0
+tags:
+  - feedback
+  - roadmap
+  - changelog
+  - product
+  - self-hosted

@@ -1,14 +1,14 @@
 name: Khoj
-description:
-  Khoj is an AI-powered personal search and chat application that helps you find
-  and organize your personal knowledge. It supports various AI models, web
-  search integration, and code execution capabilities.
-instructions:
-  Configure your chat model provider and search api providers with khoj
-  environment variables.
+description: Khoj is an AI-powered personal search and chat application that
+  helps you find and organize your personal knowledge. It supports various AI
+  models, web search integration, and code execution capabilities.
+instructions: Configure your chat model provider and search api providers with
+  khoj environment variables.
 changeLog:
   - date: 2025-04-14
     description: First Release
+  - date: 2026-05-18
+    description: Update to v2.0.0-beta.28
 links:
   - label: Website
     url: https://khoj.dev
@@ -16,9 +16,6 @@ links:
     url: https://docs.khoj.dev
   - label: GitHub
     url: https://github.com/khoj-ai/khoj
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -36,7 +33,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/khoj-ai/khoj:1.42.9
+      default: ghcr.io/khoj-ai/khoj:2.0.0-beta.28
     databaseImage:
       type: string
       title: Database Image
@@ -48,7 +45,7 @@ schema:
     searxngImage:
       type: string
       title: SearxNG Image
-      default: searxng/searxng:2025.4.12-391bb1268
+      default: searxng/searxng:2026.1.16-697f53ecd
     adminEmail:
       type: string
       title: Admin Email
@@ -90,30 +87,6 @@ schema:
       type: string
       title: OloStep API Key
       default: ""
-benefits:
-  - title: Personal Search
-    description: Search through your personal knowledge and documents
-  - title: AI-Powered
-    description: Get intelligent answers and insights from your data
-  - title: Code Execution
-    description: Run code in a secure sandbox environment
-  - title: Web Search Integration
-    description: Combine personal and web search results
-  - title: Self-Hosted
-    description: Keep your data private and secure
-features:
-  - title: Document Search
-    description: Search through your personal documents and notes
-  - title: AI Chat
-    description: Chat with AI about your personal knowledge
-  - title: Code Sandbox
-    description: Run code in a secure environment
-  - title: Web Search
-    description: Search the web with privacy
-  - title: Multi-Model Support
-    description: Use various AI models for different tasks
-  - title: Admin Interface
-    description: Manage your Khoj instance
 tags:
   - AI
   - Search

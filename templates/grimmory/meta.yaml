@@ -1,0 +1,43 @@
+name: Grimmory
+description: Grimmory is a self-hosted digital library for serious readers and a
+  community fork of Booklore. It lets you organize, read, and manage books
+  across multiple formats including EPUB, MOBI, AZW3, PDF, CBZ, and audiobook
+  formats. Features include metadata enrichment, a built-in browser reader, Kobo
+  and KOReader device sync, OPDS catalog, multi-user support, and a BookDrop
+  watched folder for automatic imports.
+instructions: After deployment navigate to the provided domain. A setup wizard
+  will guide you through creating the initial admin account. Add your book
+  library by placing files in the /books volume or using the BookDrop
+  auto-import folder at /bookdrop.
+changeLog:
+  - date: 2026-06-12
+    description: First release
+  - date: 2026-11-06
+    description: Version bumped to v3.5.0
+links:
+  - label: Website
+    url: https://grimmory.org
+  - label: Docs
+    url: https://grimmory.org/docs
+  - label: GitHub
+    url: https://github.com/grimmory-tools/grimmory
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: grimmory
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/grimmory-tools/grimmory:v3.5.0
+tags:
+  - Books
+  - Library
+  - Reading
+  - Self-Hosted
+  - Media

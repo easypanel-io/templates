@@ -1,7 +1,6 @@
 name: OnlyOffice
-description:
-  OnlyOffice is a self-hosted office suite that provides powerful document,
-  spreadsheet, and presentation editing capabilities. It offers full
+description: OnlyOffice is a self-hosted office suite that provides powerful
+  document, spreadsheet, and presentation editing capabilities. It offers full
   compatibility with Microsoft Office formats and allows real-time document
   collaboration. Designed for businesses, teams, and individuals, OnlyOffice
   ensures secure, private, and efficient document management. It includes
@@ -17,14 +16,15 @@ changeLog:
     description: first release
   - date: 2025-12-29
     description: Version bumped to 9.2
+  - date: 2026-05-05
+    description: Version bumped to 9.3.1.2
+  - date: 2026-11-09
+    description: Version bumped to 10.0.0.1
 links:
   - label: Documentation
     url: https://helpcenter.onlyoffice.com/
   - label: Github
     url: https://github.com/ONLYOFFICE
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -38,49 +38,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: onlyoffice/documentserver:9.2
-benefits:
-  - title: Full Office Suite Functionality
-    description:
-      OnlyOffice provides a complete set of tools for creating and editing
-      documents, spreadsheets, and presentations. It ensures compatibility with
-      Microsoft Office formats, making it a powerful alternative for businesses
-      and individuals.
-  - title: Real-Time Collaboration
-    description:
-      OnlyOffice enables teams to work together on documents in real time. Users
-      can co-edit, comment, and track changes, ensuring efficient collaboration
-      while maintaining document integrity.
-  - title: Self-Hosted & Secure
-    description:
-      OnlyOffice can be deployed on your own server, ensuring full control over
-      your data. It supports encryption, access permissions, and integration
-      with identity management systems for enhanced security.
-features:
-  - title: Microsoft Office Compatibility
-    description:
-      OnlyOffice supports and maintains full compatibility with DOCX, XLSX, and
-      PPTX formats, allowing seamless document exchange between users of
-      different office suites.
-  - title: Integrated Document Management
-    description:
-      Includes a built-in document management system that enables file
-      organization, sharing, and permission control, providing an all-in-one
-      productivity solution.
-  - title: Plugin Support
-    description:
-      Extend OnlyOffice functionality with plugins, including features like text
-      translation, spell checking, and document signing.
-  - title: API & Automation
-    description:
-      OnlyOffice provides a powerful API for developers to integrate and
-      automate document workflows, making it highly customizable for enterprise
-      needs.
-  - title: Multi-Platform Access
-    description:
-      With web, desktop, and mobile applications, OnlyOffice ensures users can
-      access their documents from any device, maintaining productivity on the
-      go.
+      default: onlyoffice/documentserver:10.0.0.1
 tags:
   - Office Suite
   - Productivity

@@ -1,0 +1,46 @@
+name: Paperclip
+description: Paperclip is an open-source orchestration platform for running
+  autonomous AI-powered businesses. It provides a Node.js server and React UI
+  that coordinates teams of AI agents — supporting Claude Code, Codex, Cursor,
+  Bash, and HTTP webhooks — through a structured org chart with roles, budgets,
+  governance, and goal alignment. Agents are assigned missions, given budgets,
+  and run on heartbeat schedules, while you monitor costs and audit every
+  tool-call from one dashboard.
+
+instructions: After the deployment is complete, open the service console and go
+  to the Scripts tab. Run the Onboard script and copy the invite and paste it in
+  the browser and create the admin user.
+
+changeLog:
+  - date: 2026-05-11
+    description: first release
+
+links:
+  - label: Website
+    url: https://paperclip.ing
+  - label: Documentation
+    url: https://paperclip.ing/docs
+  - label: Github
+    url: https://github.com/paperclipai/paperclip
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: paperclip
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/paperclipai/paperclip:sha-8af38fb
+
+tags:
+  - AI
+  - Automation
+  - Agents
+  - Orchestration
+  - Self-Hosted

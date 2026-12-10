@@ -1,0 +1,45 @@
+name: Cleanuparr
+description: Cleanuparr is an advanced automated download manager for the
+  Servarr ecosystem (Sonarr, Radarr, Lidarr, Readarr, Whisparr). It monitors and
+  cleans up problematic downloads across qBittorrent, Transmission, Deluge,
+  µTorrent, and rTorrent clients. Core features include a strike-based system
+  for failed imports, stalled and slow downloads; automatic blocklist-based
+  malware file detection and removal; auto-triggered replacement searches when
+  downloads are removed; seeding duration and ratio cleanup; orphaned file
+  detection with hardlink checking; proactive missing-content and
+  quality-upgrade searching; and smart notifications for all events. All
+  configuration and state are stored in a single /config volume — no external
+  database is required.
+instructions: After deployment open the app URL. Create your Account. Configure
+  your Sonarr, Radarr, and download client connections under Settings. All
+  automation rules are managed from the web interface.
+changeLog:
+  - date: 2026-07-01
+    description: first release
+  - date: 2026-11-06
+    description: Version bumped to 2.10.12
+links:
+  - label: GitHub
+    url: https://github.com/Cleanuparr/Cleanuparr
+  - label: Documentation
+    url: https://cleanuparr.github.io/Cleanuparr/
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: cleanuparr
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/cleanuparr/cleanuparr:2.10.12
+tags:
+  - Media
+  - Automation
+  - Download Manager
+  - Servarr
+  - Self-Hosted

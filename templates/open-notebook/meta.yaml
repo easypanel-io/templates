@@ -1,0 +1,51 @@
+name: Open Notebook
+description: An open-source, privacy-focused alternative to Google's Notebook
+  LM. Supports 18+ AI providers, multi-modal content (PDFs, videos, audio, web
+  pages), podcast generation, full-text and vector search, and a full REST API.
+instructions: After deployment, open the Web UI at the assigned domain (port
+  8502). Configure your AI provider API keys in the Settings page inside the
+  app. Supported providers include OpenAI, Anthropic, Ollama, LM Studio, and 14+
+  more. The REST API is available on port 5055.
+changeLog:
+  - date: "2026-05-25"
+    description: Initial release (v1.8.5)
+links:
+  - label: Website
+    url: https://www.open-notebook.ai
+  - label: GitHub
+    url: https://github.com/lfnovo/open-notebook
+  - label: Documentation
+    url: https://github.com/lfnovo/open-notebook/tree/main/docs
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - surrealDbImage
+    - appServiceImage
+    - encryptionKey
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: open-notebook
+    surrealDbImage:
+      type: string
+      title: SurrealDB Image
+      default: surrealdb/surrealdb:v2.6.5-dev
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: lfnovo/open_notebook:1.8.5
+    encryptionKey:
+      type: string
+      title: Encryption Key
+      description: Secret key used to encrypt your AI provider API keys in the
+        database. Change this to a unique random string.
+      default: ""
+tags:
+  - ai
+  - notes
+  - notebook
+  - research
+  - llm

@@ -1,0 +1,41 @@
+name: Faved
+description: Faved is a privately-hosted, open-source bookmark manager with
+  customizable nested tags, designed for handling large collections efficiently.
+  It offers automatic title and description fetching, duplicate detection,
+  powerful search and filtering, bulk actions, and a responsive design across
+  all devices.
+instructions: After deployment, access the web interface and click "Create
+  Database" to initialize the SQLite database. All bookmarks and data are stored
+  in the persistent storage volume.
+changeLog:
+  - date: 2026-06-15
+    description: First Release
+  - date: 2026-11-06
+    description: Version bumped to 2.10.1
+links:
+  - label: Website
+    url: https://faved.dev
+  - label: Documentation
+    url: https://faved.dev/docs/getting-started/introduction
+  - label: Github
+    url: https://github.com/denho/faved
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: faved
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: denho/faved:2.10.1
+tags:
+  - Bookmarks
+  - Organization
+  - Productivity
+  - Self-Hosted
+  - Notes

@@ -1,0 +1,36 @@
+name: Jetlog
+description: Jetlog is a self-hostable personal flight tracker and viewer. It
+  provides a world map view of all your flights, detailed statistics, and a
+  clean responsive interface for adding, editing, and deleting flight records.
+  It supports secure authentication with multiple users, data import from
+  MyFlightRadar24 and custom CSV files, and data export to CSV or iCal. Jetlog
+  optionally integrates with external APIs for automatic flight data fetching
+  from a flight number.
+instructions: After deployment, log in with the default username and password
+  "admin". Change your password immediately after the first login.
+changeLog:
+  - date: 2026-06-29
+    description: first release
+links:
+  - label: Github
+    url: https://github.com/pbogre/jetlog
+  - label: Documentation
+    url: https://github.com/pbogre/jetlog/wiki
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: jetlog
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: pbogre/jetlog:1.2
+tags:
+  - Travel
+  - Productivity
+  - Self-Hosted
