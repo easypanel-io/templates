@@ -1,6 +1,5 @@
 name: Cerbos
-description:
-  Cerbos is an open-source authorization layer that lets you define
+description: Cerbos is an open-source authorization layer that lets you define
   context-aware access control rules for your application in simple YAML
   policies, managed through your existing Git-ops workflow. It runs as a
   stateless Policy Decision Point (PDP) that your backend services call over
@@ -26,9 +25,6 @@ links:
     url: https://github.com/cerbos/cerbos
   - label: Documentation
     url: https://docs.cerbos.dev
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -43,25 +39,6 @@ schema:
       type: string
       title: App Service Image
       default: ghcr.io/cerbos/cerbos:0.57.0
-benefits:
-  - title: Policy As Code
-    description:
-      Define access rules in YAML, versioned in your own Git repository
-  - title: Stateless
-    description: No database required — policies are loaded straight from disk
-  - title: Self-Hosted
-    description:
-      Runs entirely on your own infrastructure, no data leaves your project
-features:
-  - title: RBAC and ABAC
-    description:
-      Start with simple roles, then add dynamic, attribute-based conditions
-  - title: HTTP and gRPC APIs
-    description: Call CheckResources and PlanResources from any language or SDK
-  - title: Live Policy Reloading
-    description: Edit policy files and Cerbos picks up the changes automatically
-  - title: Derived Roles
-    description: Extend RBAC roles dynamically based on request context
 tags:
   - Security
   - Authorization
