@@ -1,8 +1,7 @@
 name: Centrifugo
-description:
-  Centrifugo is a scalable real-time messaging server that can be used to add
-  real-time features to your applications. It supports WebSocket and SockJS
-  connections, providing a robust solution for real-time communication.
+description: Centrifugo is a scalable real-time messaging server that can be
+  used to add real-time features to your applications. It supports WebSocket and
+  SockJS connections, providing a robust solution for real-time communication.
 
 instructions: null
 
@@ -14,7 +13,7 @@ changeLog:
   - date: 2026-02-18
     description: Version bumped to v6.6.0
   - date: 2026-04-29
-    description: Version bumped to v6.7.1  
+    description: Version bumped to v6.7.1
   - date: 2026-11-06
     description: Version bumped to v6.10.2
 links:
@@ -24,9 +23,6 @@ links:
     url: https://centrifugal.dev/docs/getting-started/introduction
   - label: GitHub
     url: https://github.com/centrifugal/centrifugo
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -61,24 +57,6 @@ schema:
       type: string
       title: HMAC Secret Key
       default: secret
-benefits:
-  - title: Real-time Communication
-    description: Enable real-time features in your applications.
-  - title: Scalable
-    description: Built to handle high loads and scale horizontally.
-  - title: WebSocket Support
-    description: Native WebSocket and SockJS protocol support.
-  - title: Easy Integration
-    description: Simple to integrate with existing applications.
-features:
-  - title: Web Interface
-    description: Built-in web interface for monitoring and management.
-  - title: Multiple Protocols
-    description: Support for WebSocket, SockJS, and HTTP long-polling.
-  - title: Authentication
-    description: Flexible authentication and authorization options.
-  - title: Channel Management
-    description: Efficient channel-based message routing.
 tags:
   - Real-time
   - WebSocket

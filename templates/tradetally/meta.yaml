@@ -1,7 +1,6 @@
 name: TradeTally
-description:
-  TradeTally is an advanced trade tracking and analytics platform for active
-  traders — a self-hosted alternative to TraderVue with broker auto-sync,
+description: TradeTally is an advanced trade tracking and analytics platform for
+  active traders — a self-hosted alternative to TraderVue with broker auto-sync,
   behavioral analytics, a trading journal, and public trade sharing.
 instructions: >-
   Open your domain to reach TradeTally and create the first account, which
@@ -21,9 +20,6 @@ links:
     url: https://github.com/GeneBO98/tradetally
   - label: Documentation
     url: https://docs.tradetally.io
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -79,29 +75,6 @@ schema:
       type: string
       title: From Address
       default: noreply@tradetally.io
-benefits:
-  - title: Broker Auto-Sync
-    description:
-      Connect brokers directly and let TradeTally pull in trades automatically
-      instead of manual CSV imports.
-  - title: Behavioral Analytics
-    description:
-      Surfaces win rate, profit factor, and setup performance to find what
-      actually moves your P&L.
-  - title: Trading Journal
-    description:
-      Journal setups alongside your trades, with calendar and dashboard views of
-      performance over time.
-features:
-  - title: Public Trade Sharing
-    description:
-      Optionally share individual trades or a public profile with the community.
-  - title: Gamification & Leaderboards
-    description: Streaks and leaderboards to keep consistent journaling habits.
-  - title: Mobile & OAuth2 Support
-    description:
-      Built-in OAuth2 token issuance and device tracking for companion mobile
-      apps.
 tags:
   - Finance
   - Trading
