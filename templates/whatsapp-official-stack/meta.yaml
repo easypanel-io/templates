@@ -1,20 +1,19 @@
 name: WhatsApp Official Stack
-description:
-  Chatwoot, n8n and Typebot in one project, wired to WhatsApp's official Cloud
-  API through ZapClaw. Chatwoot takes its WhatsApp traffic from ZapClaw with one
-  environment variable, n8n receives ZapClaw's native webhook, and Typebot
-  reaches WhatsApp through a small relay that is included. The WhatsApp number
-  stays in the WhatsApp Business app on the phone (Coexistence), and you need no
-  Meta app of your own. ZapClaw has a free plan with no card.
-instructions:
-  "Create a ZapClaw account at https://zapclaw.app, connect your number, and
-  follow the README of https://github.com/zapclaw/whatsapp-official-stack:
-  create the Chatwoot inbox, point ZapClaw's Chatwoot destination at the
-  Chatwoot address, and set ZapClaw's native webhook to the n8n webhook URL. The
-  relay service stays idle until you fill ZAPCLAW_API_KEY, ZAPCLAW_SECRET and
-  TYPEBOT_PUBLIC_ID in its environment and deploy it. Typebot has no password
-  and signs in by email: add SMTP_HOST, SMTP_PORT, SMTP_USERNAME, SMTP_PASSWORD
-  and NEXT_PUBLIC_SMTP_FROM to both Typebot services and deploy them again."
+description: Chatwoot, n8n and Typebot in one project, wired to WhatsApp's
+  official Cloud API through ZapClaw. Chatwoot takes its WhatsApp traffic from
+  ZapClaw with one environment variable, n8n receives ZapClaw's native webhook,
+  and Typebot reaches WhatsApp through a small relay that is included. The
+  WhatsApp number stays in the WhatsApp Business app on the phone (Coexistence),
+  and you need no Meta app of your own. ZapClaw has a free plan with no card.
+instructions: "Create a ZapClaw account at https://zapclaw.app, connect your
+  number, and follow the README of
+  https://github.com/zapclaw/whatsapp-official-stack: create the Chatwoot inbox,
+  point ZapClaw's Chatwoot destination at the Chatwoot address, and set
+  ZapClaw's native webhook to the n8n webhook URL. The relay service stays idle
+  until you fill ZAPCLAW_API_KEY, ZAPCLAW_SECRET and TYPEBOT_PUBLIC_ID in its
+  environment and deploy it. Typebot has no password and signs in by email: add
+  SMTP_HOST, SMTP_PORT, SMTP_USERNAME, SMTP_PASSWORD and NEXT_PUBLIC_SMTP_FROM
+  to both Typebot services and deploy them again."
 changeLog:
   - date: 2026-12-08
     description: first release
@@ -25,9 +24,6 @@ links:
     url: https://github.com/zapclaw/whatsapp-official-stack
   - label: Github
     url: https://github.com/zapclaw/whatsapp-official-stack
-contributors:
-  - name: ZapClaw
-    url: https://github.com/zapclaw
 schema:
   type: object
   required:
@@ -83,32 +79,6 @@ schema:
       title: Typebot Admin Email
       default: admin@example.com
       description: The email that gets Typebot's unlimited plan
-benefits:
-  - title: The official WhatsApp API
-    description:
-      Messages travel on Meta's Cloud API, not through a library that imitates
-      WhatsApp Web, so the number is not put at risk by an unofficial client.
-  - title: The number stays on the phone
-    description:
-      With WhatsApp Coexistence the WhatsApp Business app keeps working next to
-      Chatwoot, n8n and Typebot.
-  - title: No Meta app of your own
-    description:
-      You connect the number through ZapClaw's Embedded Signup. There is no Meta
-      app to create, review or maintain.
-features:
-  - title: Chatwoot
-    description:
-      Shared inbox for your team. Chatwoot's built in WhatsApp Cloud channel
-      talks to ZapClaw through one environment variable.
-  - title: n8n
-    description:
-      Automation on every message. ZapClaw posts signed webhooks to n8n and n8n
-      replies through ZapClaw's REST API.
-  - title: Typebot
-    description:
-      Your published bots answer on WhatsApp through the included relay, which
-      keeps one session per customer.
 tags:
   - Chat
   - Customer Support
