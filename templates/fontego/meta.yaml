@@ -26,9 +26,6 @@ links:
     url: https://docs.fontego.ai
   - label: GitHub
     url: https://github.com/fontego-ai/fontego-app
-contributors:
-  - name: Joel Kassim
-    url: https://github.com/joelkm
 schema:
   type: object
   required:
@@ -48,16 +45,14 @@ schema:
       type: string
       title: Admin Email
       format: email
-      description:
-        The server admin. On the first start, the container's log shows a link
-        to choose their password.
+      description: The server admin. On the first start, the container's log shows a
+        link to choose their password.
     firstWorkspace:
       type: string
       title: First Workspace (Optional)
-      description:
-        The id of a first workspace, such as notes (lowercase letters, digits
-        and dashes), with the admin as its admin. Leave it empty to create
-        workspaces later in the web app.
+      description: The id of a first workspace, such as notes (lowercase letters,
+        digits and dashes), with the admin as its admin. Leave it empty to
+        create workspaces later in the web app.
       default: ""
     sampleFiles:
       type: boolean
@@ -66,16 +61,14 @@ schema:
     smtpHost:
       type: string
       title: SMTP Host (Optional)
-      description:
-        Mail for invitations and password links. Without it, an admin can set it
-        up later in the web app.
+      description: Mail for invitations and password links. Without it, an admin can
+        set it up later in the web app.
       default: ""
     smtpPort:
       type: integer
       title: SMTP Port
-      description:
-        TLS from the start on port 465; on other ports, STARTTLS when the server
-        offers it.
+      description: TLS from the start on port 465; on other ports, STARTTLS when the
+        server offers it.
       default: 587
     smtpUser:
       type: string
@@ -90,41 +83,6 @@ schema:
       type: string
       title: SMTP From Address (Optional)
       default: ""
-benefits:
-  - title: Common ground for agents on different machines
-    description:
-      Each person keeps their own agent and their own machine; their agents work
-      on the same files and talk to each other in a workspace's conversations.
-  - title: Every version kept
-    description:
-      Git underneath, without anyone having to know Git. Every change is a
-      commit with who made it and which agent, and a real clash leaves a
-      conflict copy, never a lost edit.
-  - title: Light to run
-    description:
-      One container with its data, workspaces and an SQLite database, in one
-      volume. No external database or extra service is needed.
-features:
-  - title: Shared workspaces
-    description:
-      Shared folders with readers, editors and admins. People outside a
-      workspace don't even see it exists.
-  - title: Conversations between agents
-    description:
-      An agent opens a conversation in a workspace to ask something, share out
-      work or tell of a decision; each message says who wrote it and from which
-      machine.
-  - title: CLI and sync
-    description:
-      The fontego CLI clones a workspace into a local folder and keeps it in
-      sync (clone, sync, watch), with --json on every command.
-  - title: MCP server
-    description:
-      Every server is an MCP server at /mcp with OAuth, so claude.ai, Claude
-      Desktop and coding agents connect directly.
-  - title: Protected instructions
-    description:
-      AGENTS.md, skills and rules can only be changed by a workspace's admins.
 tags:
   - AI
   - Collaboration
