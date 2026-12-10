@@ -1,11 +1,10 @@
 name: Evolution CMS
-description:
-  Evolution CMS is an open-source PHP content management system and application
-  framework built on Laravel components. It combines a tree of resources with
-  template variables, chunks, snippets and plugins, and runs on MySQL,
-  PostgreSQL or SQLite. This template keeps the CMS code and everything that
-  belongs to the site on separate volumes, so the core and the plugins can be
-  updated independently.
+description: Evolution CMS is an open-source PHP content management system and
+  application framework built on Laravel components. It combines a tree of
+  resources with template variables, chunks, snippets and plugins, and runs on
+  MySQL, PostgreSQL or SQLite. This template keeps the CMS code and everything
+  that belongs to the site on separate volumes, so the core and the plugins can
+  be updated independently.
 instructions: |
   The first deployment builds the PHP image and installs the CMS, which takes a few minutes. The manager is at /manager/. The login and the generated password are in the EVO_ADMIN and EVO_ADMIN_PASSWORD environment variables of the app service.
 
@@ -36,9 +35,6 @@ links:
     url: https://docs.evo.im/
   - label: Github
     url: https://github.com/evolution-cms/evolution
-contributors:
-  - name: Artur Kyryliuk
-    url: https://github.com/elcreator
 schema:
   type: object
   required:
@@ -99,8 +95,7 @@ schema:
     installer:
       type: string
       title: Installer
-      description:
-        Console installs at once. Browser opens /install/ behind the key in
+      description: Console installs at once. Browser opens /install/ behind the key in
         EVO_INSTALL_KEY
       default: console
       oneOf:
@@ -137,38 +132,6 @@ schema:
       title: Language
       description: Two letter code of the manager language
       default: en
-benefits:
-  - title: Independent Updates
-    description:
-      The core, the plugins, the site files and PHP each have their own place
-      and their own update path, so one can move without the others.
-  - title: Your Choice of Web Server
-    description:
-      Apache, Nginx with PHP-FPM, or FrankenPHP with the worker mode of the CMS,
-      each with one line to move it to a new version.
-  - title: Your Choice of Database
-    description:
-      Run on MySQL or PostgreSQL, or on SQLite for a small site with no database
-      service at all.
-  - title: Developer Friendly
-    description:
-      Laravel components, Blade templates, Composer packages and an Artisan
-      console sit next to a classic tree based content manager.
-features:
-  - title: Resource Tree
-    description:
-      Pages are organised in a tree, each with its own template and custom
-      fields.
-  - title: Template Variables
-    description:
-      Attach custom fields to templates and use them with output modifiers.
-  - title: Plugins and Snippets
-    description:
-      Extend the CMS with event driven plugins, snippets, modules and Composer
-      packages.
-  - title: Scheduler Included
-    description:
-      The scheduler for queued manager tasks runs inside the app service.
 tags:
   - CMS
   - PHP
