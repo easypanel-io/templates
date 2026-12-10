@@ -1,17 +1,15 @@
 name: ScyllaDB
-description:
-  ScyllaDB is a distributed NoSQL database that is compatible with Apache
-  Cassandra but offers superior performance and lower latency. It's designed to
-  handle high-throughput, low-latency workloads with linear scalability.
-  ScyllaDB is written in C++ and uses a shared-nothing architecture, making it
-  highly efficient for modern hardware. It's particularly well-suited for
-  applications requiring high availability, consistent performance, and massive
-  scalability.
+description: ScyllaDB is a distributed NoSQL database that is compatible with
+  Apache Cassandra but offers superior performance and lower latency. It's
+  designed to handle high-throughput, low-latency workloads with linear
+  scalability. ScyllaDB is written in C++ and uses a shared-nothing
+  architecture, making it highly efficient for modern hardware. It's
+  particularly well-suited for applications requiring high availability,
+  consistent performance, and massive scalability.
 
-instructions:
-  Once the server is up, you can connect to ScyllaDB using the following ports
-  9042 - Native transport (CQL) 9160 - Thrift transport 7000 - Inter-node
-  communication 7001 - SSL inter-node communication 10000 - REST API
+instructions: Once the server is up, you can connect to ScyllaDB using the
+  following ports 9042 - Native transport (CQL) 9160 - Thrift transport 7000 -
+  Inter-node communication 7001 - SSL inter-node communication 10000 - REST API
 
 changeLog:
   - date: 2025-03-24
@@ -24,10 +22,6 @@ links:
     url: https://docs.scylladb.com/
   - label: Docker Hub
     url: https://hub.docker.com/r/scylladb/scylla
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -73,34 +67,6 @@ schema:
       title: REST Port
       description: Port for REST API
       default: "10000"
-
-benefits:
-  - title: High Performance
-    description:
-      Superior performance compared to Apache Cassandra with lower latency and
-      higher throughput.
-  - title: Linear Scalability
-    description:
-      Scale horizontally with predictable performance as you add more nodes.
-  - title: Cassandra Compatibility
-    description:
-      Drop-in replacement for Apache Cassandra with improved performance and
-      reliability.
-
-features:
-  - title: Distributed Architecture
-    description:
-      Built on a shared-nothing architecture for maximum performance and
-      reliability.
-  - title: CQL Support
-    description:
-      Compatible with Cassandra Query Language (CQL) for easy migration.
-  - title: Monitoring & Management
-    description:
-      Built-in monitoring tools and JMX support for system management.
-  - title: Data Consistency
-    description:
-      Configurable consistency levels for optimal performance and reliability.
 
 tags:
   - Database

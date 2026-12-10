@@ -1,9 +1,8 @@
 name: Cloud Commander
-description:
-  Cloud Commander is a file manager for the web. It includes a command-line
-  console and a text editor. Cloud Commander helps you manage your server and
-  work with files, directories and programs in a web browser from any computer,
-  mobile or tablet.
+description: Cloud Commander is a file manager for the web. It includes a
+  command-line console and a text editor. Cloud Commander helps you manage your
+  server and work with files, directories and programs in a web browser from any
+  computer, mobile or tablet.
 instructions:
 changeLog:
   - date: 2024-01-22
@@ -21,17 +20,14 @@ changeLog:
   - date: 2026-02-18
     description: Version bumped to 19.4.1
   - date: 2026-04-29
-    description: Version bumped to 19.15.0  
+    description: Version bumped to 19.15.0
+  - date: 2026-11-06
+    description: Version bumped to 19.21.4
 links:
   - label: Website
     url: https://cloudcmd.io
   - label: Github
     url: https://github.com/coderaiser/cloudcmd
-contributors:
-  - name: Serban Alexandru
-    url: https://github.com/serban-alexandru
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -47,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: coderaiser/cloudcmd:19.15.0
+      default: coderaiser/cloudcmd:19.21.4
     username:
       type: string
       title: Username

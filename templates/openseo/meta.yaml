@@ -1,0 +1,58 @@
+name: OpenSEO
+description: OpenSEO is an open source SEO platform and self-hostable
+  alternative to Ahrefs and Semrush. It covers keyword research, domain
+  overviews, backlinks, rank tracking, site audits, and AI visibility, powered
+  by pay-as-you-go DataForSEO data instead of a monthly subscription, plus an
+  MCP server so AI agents can run SEO research for you.
+instructions: >-
+  The app runs in single-user no-auth mode, so this template protects it with
+  Easypanel basic auth: the username is admin and the generated password is
+  under the service's Advanced > Basic Auth settings. The first start builds the
+  app and can take a few minutes before the domain responds. SEO data needs
+  DATAFORSEO_API_KEY, which is the base64 of your DataForSEO login:password (run
+  printf 'email:password' | base64), not the dashboard API key. Set
+  OPENROUTER_API_KEY to enable the SAM AI agent.
+changeLog:
+  - date: 2026-09-24
+    description: first release
+  - date: 2026-11-09
+    description: Version bumped to v0.1.26
+links:
+  - label: Website
+    url: https://openseo.so
+  - label: GitHub
+    url: https://github.com/every-app/open-seo
+  - label: Documentation
+    url: https://openseo.so/docs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: openseo
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/every-app/open-seo:v0.1.26
+    dataforseoApiKey:
+      type: string
+      title: DataForSEO API Key
+      description: Base64 of your DataForSEO login:password. Can be added later in the
+        service environment.
+    openrouterApiKey:
+      type: string
+      title: OpenRouter API Key
+      description: Optional. Enables SAM, the in-app AI SEO agent.
+    openrouterModel:
+      type: string
+      title: OpenRouter Model
+      description: Optional. Leave blank for the default model.
+tags:
+  - SEO
+  - Marketing
+  - Analytics
+  - AI

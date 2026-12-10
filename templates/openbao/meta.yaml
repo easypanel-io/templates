@@ -1,0 +1,43 @@
+name: OpenBao
+description: OpenBao is an open-source, community-driven secrets manager and
+  fork of HashiCorp Vault, stewarded by the Linux Foundation's OpenSSF. It
+  manages, stores, and distributes sensitive data — secrets, certificates, and
+  encryption keys — with fine-grained access control, dynamic secret generation,
+  data encryption as a service, and a full audit log. This template deploys
+  OpenBao in server mode with file-based storage and the built-in web UI
+  enabled.
+instructions: After deployment, open your service URL to reach the OpenBao web
+  UI initialisation wizard.
+changeLog:
+  - date: 2026-06-23
+    description: Initial release (2.5.5)
+  - date: 2026-11-10
+    description: Version bumped to 2.7.2
+links:
+  - label: Website
+    url: https://openbao.org
+  - label: Documentation
+    url: https://openbao.org/docs/
+  - label: GitHub
+    url: https://github.com/openbao/openbao
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: openbao
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: quay.io/openbao/openbao:2.7.2
+tags:
+  - Security
+  - Secrets Management
+  - Vault
+  - Encryption
+  - PKI
+  - Self-hosted

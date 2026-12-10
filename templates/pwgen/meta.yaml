@@ -1,0 +1,68 @@
+name: Pwgen
+description: Pwgen is a simple, self-hosted web application for generating
+  secure passwords and passphrases with customisable options. Users can generate
+  random passwords with configurable length and character sets (uppercase,
+  digits, special characters, homoglyph exclusion) or word-based passphrases
+  with choices of separator, capitalisation, and word count. All generated
+  passwords are optionally cross-checked against the haveibeenpwned database to
+  confirm they have not appeared in known data breaches. The app is a single
+  container with no database and supports a PWA install for offline use.
+instructions: Open the app at your domain. Configure your desired password or
+  passphrase options using the toggles and sliders, then click Generate. Click
+  "copy password" to copy the result to your clipboard. By default the app
+  checks generated passwords against the haveibeenpwned API. Set
+  NO_API_CHECK=true (the default in this template) to disable that check for
+  air-gapped or privacy-sensitive deployments.
+changeLog:
+  - date: "2026-06-26"
+    description: First Release (v1.92.5)
+links:
+  - label: Website
+    url: https://pwgen.joonatanh.com
+  - label: GitHub
+    url: https://github.com/jocxfin/pwgen
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: pwgen
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: jocxfin/pwgen:v1.92.5
+    noApiCheck:
+      type: boolean
+      title: Disable HaveIBeenPwned API Check
+      description: When enabled, skips the online check against the haveibeenpwned
+        database. Recommended for air-gapped networks or enhanced privacy.
+      default: true
+    pwLength:
+      type: number
+      title: Default Password Length
+      default: 12
+    pwIncludeUppercase:
+      type: boolean
+      title: Include Uppercase Letters by Default
+      default: true
+    pwIncludeDigits:
+      type: boolean
+      title: Include Digits by Default
+      default: true
+    pwIncludeSpecial:
+      type: boolean
+      title: Include Special Characters by Default
+      default: true
+    multiGen:
+      type: boolean
+      title: Enable Multiple Generation (up to 5 at once)
+      default: true
+tags:
+  - Security
+  - Password Manager
+  - Utilities
+  - Self-Hosted

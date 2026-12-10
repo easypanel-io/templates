@@ -1,0 +1,45 @@
+name: Lute v3
+description: Lute (Learning Using Texts) is a free, open-source web application
+  for learning foreign languages through reading. Import or paste texts in any
+  language, click unknown words to look them up, save definitions and
+  translations, and watch your comprehension grow as the app tracks each term's
+  learning status. It ships with built-in support for many European languages as
+  well as optional parsers for Japanese (MeCab) and Mandarin. All data is stored
+  in a local SQLite database — no account, no cloud, no subscription required.
+instructions: Open the app at your domain after deployment. On first launch,
+  Lute presents a built-in tutorial. Go to Settings to add your languages, then
+  create a Book and paste or import a text to start reading. Two image variants
+  are available — choose "lean" if you are not studying Japanese or Mandarin
+  (saves ~550 MB). The full image includes MeCab and Mandarin parsers. Data is
+  persisted in two volumes; /lute_data (database and user images) and
+  /lute_backup (auto-backups). Both must be mounted or the container will refuse
+  to start.
+changeLog:
+  - date: "2026-06-25"
+    description: First Release
+  - date: 2026-11-09
+    description: Version bumped to 3.10.3
+links:
+  - label: Website
+    url: https://luteorg.github.io/lute-manual/
+  - label: GitHub
+    url: https://github.com/LuteOrg/lute-v3
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: lute-v3
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: jzohrab/lute3:3.10.3
+tags:
+  - Education
+  - Language Learning
+  - Self-Hosted
+  - Productivity
