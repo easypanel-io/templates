@@ -36,9 +36,6 @@ links:
     url: https://github.com/termalinapp/termalin
   - label: Docker Hub
     url: https://hub.docker.com/r/termalin/termalin-connector
-contributors:
-  - name: Termalin
-    url: https://github.com/termalinapp
 schema:
   type: object
   required:
@@ -61,60 +58,18 @@ schema:
     termalinTarget:
       type: string
       title: SSH Target
-      description:
-        Optional. The host:port of the SSH server that terminals, commands and
-        files go to, for example 192.168.1.10:22.
+      description: Optional. The host:port of the SSH server that terminals, commands
+        and files go to, for example 192.168.1.10:22.
     termalinUser:
       type: string
       title: SSH Login User
-      description:
-        Optional. Login user on that SSH server. Empty means the account's
+      description: Optional. Login user on that SSH server. Empty means the account's
         default.
     termalinName:
       type: string
       title: Connector Name
       description: Name shown in the Termalin cabinet.
       default: easypanel
-benefits:
-  - title: No Inbound Port
-    description:
-      The Connector opens a connection to Termalin and keeps it alive. It never
-      listens on a port, so there is nothing inbound to allow, forward or scan.
-  - title: One Container For A Network
-    description:
-      One container reaches the servers, internal sites and desktops on its
-      network. Internal sites and desktops can name any private address.
-  - title: Small Image
-    description:
-      About 5 MB, with no shell, no package manager and no SSH server. It runs
-      as uid 10001.
-  - title: Built In The Open
-    description:
-      The image is built in the public termalinapp/termalin repository, only
-      from the signed release binaries on termal.in, each checked against the
-      release manifest and its signature.
-features:
-  - title: Terminal, Commands And Files
-    description:
-      Terminal, commands, files over SFTP, metrics and backups for the SSH
-      server set as SSH Target, signed in with Termalin's short-lived
-      certificates.
-  - title: Internal Sites
-    description:
-      Internal sites do not go through SSH. The Connector connects to the site's
-      own host:port directly.
-  - title: Remote Desktops
-    description:
-      RDP and VNC desktops on the network open through the Connector, with no
-      SSH server needed.
-  - title: Private Addresses Only
-    description:
-      Dial targets must be on the private network. The Connector is not a relay
-      to the internet, and cloud metadata addresses are always refused.
-  - title: Six Architectures
-    description:
-      One multi-arch image for linux/amd64, linux/arm64, linux/arm/v7,
-      linux/arm/v6, linux/386 and linux/riscv64.
 tags:
   - Remote Access
   - Networking
