@@ -1,7 +1,6 @@
 name: Notifuse
-description:
-  Notifuse is a self-hosted email marketing and automation platform with a
-  visual MJML email builder, broadcast campaigns, contact segmentation,
+description: Notifuse is a self-hosted email marketing and automation platform
+  with a visual MJML email builder, broadcast campaigns, contact segmentation,
   transactional API, and built-in cookieless web analytics. Connect your own
   SMTP or provider (Amazon SES, Mailgun, Postmark, SendGrid, SparkPost, Mailjet)
   and keep contacts, events and analytics in a database you control.
@@ -18,8 +17,7 @@ changeLog:
   - date: 2026-09-14
     description: first release
   - date: 2026-09-14
-    description:
-      Bundled a MailHog inbox by default for SMTP so the app works
+    description: Bundled a MailHog inbox by default for SMTP so the app works
       out-of-the-box; added optional SMTP fields to use a real provider instead
 links:
   - label: Website
@@ -28,9 +26,6 @@ links:
     url: https://github.com/notifuse/notifuse
   - label: Documentation
     url: https://docs.notifuse.com
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 schema:
   type: object
   required:
@@ -56,8 +51,7 @@ schema:
     smtpHost:
       type: string
       title: SMTP Host
-      description:
-        Optional. Leave blank to catch emails in the bundled MailHog inbox
+      description: Optional. Leave blank to catch emails in the bundled MailHog inbox
         instead of sending them for real.
     smtpPort:
       type: number
@@ -69,33 +63,6 @@ schema:
     smtpPassword:
       type: string
       title: SMTP Password
-benefits:
-  - title: Visual Email Builder
-    description:
-      Design broadcast and transactional emails with a drag-and-drop MJML editor
-      and Liquid personalization, no HTML required.
-  - title: Own Your Sending
-    description:
-      Connect your own SMTP or provider (Amazon SES, Mailgun, Postmark,
-      SendGrid, SparkPost, Mailjet) - mail leaves through it at your provider's
-      raw rates.
-  - title: Built-in Web Analytics
-    description:
-      Cookieless first-party web analytics stored alongside contacts and events,
-      with goals and attribution.
-features:
-  - title: Broadcast Campaigns
-    description:
-      Segment filters, A/B testing, automatic UTM tagging, and send-time data
-      feeds.
-  - title: Visual Automations
-    description:
-      Build flows with delays, conditional branches, weighted A/B splits, list
-      membership changes, outbound webhooks, and exit on reply.
-  - title: Transactional API & SMTP Bridge
-    description:
-      Send transactional email via API or through an SMTP bridge so existing
-      applications can send without code changes.
 tags:
   - Email Marketing
   - Newsletter
