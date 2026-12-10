@@ -1,11 +1,10 @@
 name: Gameyfin
-description:
-  Gameyfin is a free and open-source application for managing your video game
-  library. Track installed and wanted games, fetch metadata (e.g. IGDB, Steam),
-  and use plugins for downloads and extra providers. It runs as a Kotlin /
-  Spring Boot app with a web UI, PF4J plugins, and optional OIDC. Docker is the
-  recommended install path; persist db, data, plugin data, logs, and mount at
-  least one folder for your game files.
+description: Gameyfin is a free and open-source application for managing your
+  video game library. Track installed and wanted games, fetch metadata (e.g.
+  IGDB, Steam), and use plugins for downloads and extra providers. It runs as a
+  Kotlin / Spring Boot app with a web UI, PF4J plugins, and optional OIDC.
+  Docker is the recommended install path; persist db, data, plugin data, logs,
+  and mount at least one folder for your game files.
 
 instructions: |
   APP_KEY is generated on deploy (32 random bytes, Base64). Do not change it
@@ -23,9 +22,9 @@ changeLog:
   - date: 2025-10-02
     description: First Release
   - date: 2026-03-20
-    description:
-      Website/docs links, setup instructions, plugindata volume, /library mount,
-      Base64 APP_KEY, APP_URL, configurable PUID/PGID (1000), image pin 2.4.0
+    description: Website/docs links, setup instructions, plugindata volume, /library
+      mount, Base64 APP_KEY, APP_URL, configurable PUID/PGID (1000), image pin
+      2.4.0
   - date: 2026-11-06
     description: Version bumped to 2.6.0
 
@@ -38,10 +37,6 @@ links:
     url: https://github.com/gameyfin/gameyfin
   - label: Container registry (GHCR)
     url: https://github.com/gameyfin/gameyfin/pkgs/container/gameyfin
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -69,34 +64,6 @@ schema:
       title: PGID
       default: "1000"
       description: Container group ID for file ownership (non-root).
-
-benefits:
-  - title: Self-hosted library
-    description:
-      Own your metadata and library layout without relying on a hosted service.
-  - title: Metadata & plugins
-    description:
-      Multiple metadata sources and a plugin system with data under plugindata.
-  - title: Reverse-proxy ready
-    description:
-      APP_URL is set from your primary domain for correct links and first-run
-      logs.
-
-features:
-  - title: Library & metadata
-    description: Organize games and enrich them with IGDB and other providers.
-  - title: Plugin system
-    description:
-      Download and metadata plugins; state persists in /opt/gameyfin/plugindata.
-  - title: Docker layout
-    description:
-      Matches upstream compose for db, data, plugindata, logs, plus a library
-      path.
-  - title: Encrypted DB fields
-    description:
-      APP_KEY secures sensitive values stored in the embedded database.
-  - title: Authentication
-    description: Local accounts and optional OpenID Connect.
 
 tags:
   - Games
