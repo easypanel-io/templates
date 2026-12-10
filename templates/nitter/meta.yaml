@@ -1,9 +1,8 @@
 name: Nitter
-description:
-  Nitter is a free and open source alternative front-end for Twitter/X, focused
-  on privacy and performance. It renders timelines, profiles, and search results
-  without JavaScript, ads, or tracking, and is on average around 15 times
-  lighter than Twitter, often loading pages 2-4x faster.
+description: Nitter is a free and open source alternative front-end for
+  Twitter/X, focused on privacy and performance. It renders timelines, profiles,
+  and search results without JavaScript, ads, or tracking, and is on average
+  around 15 times lighter than Twitter, often loading pages 2-4x faster.
 instructions: >-
   Nitter requires session tokens from a real Twitter/X account to authenticate
   API requests — it will not start without them. Generate a "sessions.jsonl"
@@ -23,9 +22,6 @@ links:
     url: https://github.com/zedeus/nitter
   - label: Documentation
     url: https://github.com/zedeus/nitter#readme
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 schema:
   type: object
   required:
@@ -44,11 +40,10 @@ schema:
     sessionsJsonl:
       type: string
       title: Sessions (sessions.jsonl content)
-      description:
-        Required — Nitter refuses to start without it. Paste the JSONL output of
-        "tools/create_session_browser.py <username> <password>" from the Nitter
-        repo, run against a Twitter/X account you control. One JSON object per
-        line.
+      description: Required — Nitter refuses to start without it. Paste the JSONL
+        output of "tools/create_session_browser.py <username> <password>" from
+        the Nitter repo, run against a Twitter/X account you control. One JSON
+        object per line.
     siteTitle:
       type: string
       title: Site Title
@@ -60,38 +55,12 @@ schema:
     proxyVideos:
       type: boolean
       title: Proxy Videos
-      description:
-        Route video playback through the instance instead of Twitter's CDN.
+      description: Route video playback through the instance instead of Twitter's CDN.
       default: true
     infiniteScroll:
       type: boolean
       title: Infinite Scroll
       default: false
-benefits:
-  - title: No JavaScript Required
-    description:
-      Browse full timelines, profiles, and search results with JavaScript
-      disabled.
-  - title: Privacy-Focused
-    description:
-      No ads, no JavaScript analytics, no IP-based tracking of your browsing.
-  - title: Lightweight & Fast
-    description:
-      Around 15 times lighter than Twitter, with pages typically loading 2-4x
-      faster.
-features:
-  - title: RSS Feeds
-    description:
-      Subscribe to user tweets, replies, media, search queries, and lists over
-      RSS.
-  - title: Media Proxying
-    description:
-      Images and videos are proxied through the instance, signed with a random
-      HMAC key.
-  - title: No Account Required
-    description:
-      Uses Twitter's unofficial guest API, so no developer account or API key is
-      needed.
 tags:
   - Social Network
   - Privacy

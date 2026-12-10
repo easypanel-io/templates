@@ -1,8 +1,7 @@
 name: Xwiki
-description:
-  XWiki is a powerful, open source enterprise wiki platform designed for
-  collaboration and content management. It offers extensive features to create,
-  manage, and share knowledge effectively.
+description: XWiki is a powerful, open source enterprise wiki platform designed
+  for collaboration and content management. It offers extensive features to
+  create, manage, and share knowledge effectively.
 instructions: null
 changeLog:
   - date: 2025-03-12
@@ -20,9 +19,6 @@ changeLog:
 links:
   - label: Github
     url: https://github.com/xwiki/xwiki-platform
-contributors:
-  - name: Ahson Shaikh
-    url: https://www.github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -44,30 +40,6 @@ schema:
       title: Database Service Image
       default: postgres:17
       description: PostgreSQL Docker image
-benefits:
-  - title: Collaborative Editing
-    description:
-      XWiki offers robust collaborative editing features for real-time teamwork.
-  - title: Enterprise Integration
-    description:
-      XWiki seamlessly integrates with various enterprise systems for flexible
-      workflows.
-  - title: Open Source Community
-    description:
-      Built on an open source platform, XWiki benefits from a vibrant community
-      and continuous innovation.
-features:
-  - title: Wiki Engine
-    description:
-      Provides a powerful wiki engine for creating and managing content.
-  - title: WYSIWYG Editor
-    description: Enables easy content editing with a user-friendly interface.
-  - title: Extensible Architecture
-    description:
-      Supports customization and extension to fit diverse organizational needs.
-  - title: Collaborative Tools
-    description:
-      Includes tools for discussion, version control, and collaborative work.
 tags:
   - Wiki
   - Collaboration
