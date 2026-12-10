@@ -23,9 +23,6 @@ links:
     url: https://github.com/CybeDefend/cybedefend/tree/v1.0.2/deploy/community
   - label: Github
     url: https://github.com/CybeDefend/cybedefend
-contributors:
-  - name: CybeDefend
-    url: https://github.com/CybeDefend
 schema:
   type: object
   required:
@@ -35,34 +32,6 @@ schema:
       type: string
       title: Service Name
       default: cybedefend
-benefits:
-  - title: Every Scanner in One Dashboard
-    description:
-      Opengrep, Trivy, Gitleaks, zizmor and any tool that writes SARIF 2.1.0
-      land in one place, from SAST to dependencies, secrets, IaC and CI.
-  - title: Self-Hosted
-    description:
-      The whole platform runs on your server, with its own PostgreSQL, Redis and
-      S3-compatible object storage.
-  - title: Built for Coding Agents
-    description:
-      An MCP server your coding agents read, so they fix what the platform
-      found.
-features:
-  - title: Triage and Policies
-    description:
-      Your team triages findings, sets the policies that decide what blocks a
-      release, and follows each fix.
-  - title: Compliance Reports
-    description: OWASP Top 10 and CWE Top 25 reports in JSON, HTML or PDF.
-  - title: Teams and Integrations
-    description:
-      Projects, teams, roles and invitations, with GitHub, GitLab, Jira and
-      Slack integrations.
-  - title: CLI and CI Imports
-    description:
-      The CLI and CI jobs import results through the app's /api/ with a personal
-      access token.
 tags:
   - Security
   - Developer Tools
