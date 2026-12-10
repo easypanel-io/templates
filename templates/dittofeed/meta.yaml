@@ -1,17 +1,15 @@
 name: Dittofeed
-description:
-  Dittofeed is an advanced, self-hosted customer engagement platform designed to
-  streamline and enhance your marketing automation workflows. It empowers
-  businesses with real-time insights, robust data-driven personalization, and
-  multi-channel communication tools, including email, SMS, and push
-  notifications. Dittofeed offers a user-friendly interface, powerful API
-  integrations, and extensive customization options, making it ideal for
+description: Dittofeed is an advanced, self-hosted customer engagement platform
+  designed to streamline and enhance your marketing automation workflows. It
+  empowers businesses with real-time insights, robust data-driven
+  personalization, and multi-channel communication tools, including email, SMS,
+  and push notifications. Dittofeed offers a user-friendly interface, powerful
+  API integrations, and extensive customization options, making it ideal for
   organizations of all sizes. By providing a self-hosted solution, Dittofeed
   ensures data privacy and compliance while giving you full control over your
   infrastructure and customer data.
-instructions:
-  Please remove the bootstrap environment variable after the initial setup is
-  complete.
+instructions: Please remove the bootstrap environment variable after the initial
+  setup is complete.
 changeLog:
   - date: 2025-01-03
     description: Template Release
@@ -28,10 +26,6 @@ links:
     url: https://docs.dittofeed.com/introduction
   - label: Github
     url: https://github.com/dittofeed/dittofeed
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -96,38 +90,6 @@ schema:
       type: string
       title: Minio Password
       default: password
-benefits:
-  - title: Streamlined Marketing Automation
-    description:
-      Dittofeed simplifies customer engagement by providing an intuitive way to
-      manage, analyze, and optimize your marketing workflows across multiple
-      channels.
-  - title: Self-Hosted Flexibility
-    description:
-      Maintain full control over your customer data and operations with a
-      self-hosted setup that ensures privacy and compliance.
-  - title: Enhanced Customer Insights
-    description:
-      Gain valuable insights into customer behavior and engagement with detailed
-      analytics and reporting tools.
-
-features:
-  - title: Powerful API Access
-    description:
-      Seamlessly integrate Dittofeed into your existing systems using its robust
-      API for efficient data handling and personalized communications.
-  - title: Multi-Channel Communication
-    description:
-      Engage with customers through email, SMS, push notifications, and other
-      channels, all from a unified platform.
-  - title: Customizable Campaigns
-    description:
-      Tailor your marketing campaigns with dynamic content, audience
-      segmentation, and automated triggers to maximize engagement.
-  - title: Real-Time Analytics
-    description:
-      Monitor campaign performance with real-time metrics, user interactions,
-      and conversion tracking for data-driven decision-making.
 
 tags:
   - Marketing Automation

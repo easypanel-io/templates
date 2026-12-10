@@ -1,0 +1,42 @@
+name: Pasta
+description: PASTA (Plex Audio and Subtitle Track Automation) is a browser-based
+  tool that connects directly to your Plex media server and lets you bulk-change
+  audio and subtitle tracks across an entire TV series, a single season, or
+  individual episodes. It solves the frustration of having to manually set
+  preferred audio/subtitle tracks on every episode after adding a new show. The
+  app runs entirely client-side — no backend processing, no user data sent to
+  third-party servers. Users authenticate against their own Plex server using a
+  Plex token or OAuth.
+instructions: After deployment open the app URL in your browser. Enter your Plex
+  server URL (e.g. http://your-plex-ip:32400) and your Plex authentication token
+  on the settings page, then browse your libraries to select a show. PASTA works
+  fastest when the browser is on the same network as the Plex server.
+changeLog:
+  - date: 2026-07-01
+    description: first release
+  - date: 2026-11-09
+    description: Version bumped to 2.3.0
+links:
+  - label: Website
+    url: https://www.pastatool.com
+  - label: GitHub
+    url: https://github.com/cglatot/pasta
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: pasta
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: cglatot/pasta:2.3.0
+tags:
+  - Media
+  - Plex
+  - Automation
+  - Self-Hosted

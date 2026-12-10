@@ -1,0 +1,67 @@
+name: MMP
+description: Maker Management Platform (MMP) is an open-source self-hosted
+  system for organising and managing 3D printing and maker projects. It provides
+  a web UI with a visual library of STL and 3MF files, automatically renders 3D
+  model thumbnails, manages project collections with linked assets (models,
+  slices, images, and documents), and integrates with Klipper and OctoPrint to
+  send slices directly to your printer. Projects can be imported from
+  Thingiverse via the MMP Companion browser extension. The stack is two
+  containers — a Go backend agent and a React frontend — with all state stored
+  in local volumes.
+instructions: Open the UI at your domain after deployment. On first load you
+  will see an empty library. The agent scans the /library volume for STL, 3MF,
+  and other maker files and renders 3D previews automatically in the background.
+
+  To use slicer integration, ensure port 8000 on the agent service is reachable
+  from your slicer (it is published as a host port). See the MMP documentation
+  for PrusaSlicer / Orca Slicer configuration.
+
+  To import projects from Thingiverse, add your Thingiverse API token to the
+  thingiverseToken field, or edit /data/config.toml inside the agent container
+  after first run.
+changeLog:
+  - date: "2026-06-26"
+    description: First Release
+links:
+  - label: GitHub (Agent)
+    url: https://github.com/maker-management-platform/agent
+  - label: GitHub (UI)
+    url: https://github.com/maker-management-platform/mmp-ui
+  - label: Documentation
+    url: https://github.com/Maker-Management-Platform/docs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - agentServiceImage
+    - uiServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: mmp
+    agentServiceImage:
+      type: string
+      title: Agent Image
+      default: ghcr.io/maker-management-platform/agent:v1.3.2
+    uiServiceImage:
+      type: string
+      title: UI Image
+      default: ghcr.io/maker-management-platform/mmp-ui:v1.3.0
+    thingiverseToken:
+      type: string
+      title: Thingiverse API Token
+      description: Optional. Allows MMP to import projects directly from Thingiverse.
+        Get a token at https://www.thingiverse.com/apps/create.
+      default: ""
+    modelRenderColor:
+      type: string
+      title: 3D Model Render Color
+      description: Hex colour used when rendering 3D model preview images.
+      default: "#167DF0"
+tags:
+  - 3D Printing
+  - Maker
+  - Self-Hosted
+  - Productivity
+  - File Management

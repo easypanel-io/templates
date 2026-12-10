@@ -1,0 +1,45 @@
+name: Pønskelisten
+description: Pønskelisten is a self-hosted, collaborative wishlist app for
+  creating and sharing gift ideas with friends and family without ruining the
+  surprise. Wishes can be claimed anonymously — other members see an item is
+  taken, but the list owner never finds out who claimed it. Wishlists are
+  organized into groups so the same list can be shared with multiple people, and
+  the first registered user automatically becomes the admin. This template runs
+  Pønskelisten with its built-in SQLite database, so there is nothing extra to
+  provision.
+instructions: Registration requires an invite code. Check the app container logs
+  after first deploy for the generated invite code, register the first account
+  (it becomes admin automatically), then create additional invite codes from the
+  admin panel.
+changeLog:
+  - date: 2026-07-10
+    description: first release
+  - date: 2026-11-09
+    description: Version bumped to v2.6.0
+links:
+  - label: GitHub
+    url: https://github.com/aunefyren/poenskelisten
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - timezone
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: poenskelisten
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/aunefyren/poenskelisten:v2.6.0
+    timezone:
+      type: string
+      title: Timezone
+      default: UTC
+tags:
+  - Wishlist
+  - Gift Planning
+  - Collaboration
+  - Self-Hosted

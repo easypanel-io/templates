@@ -1,0 +1,62 @@
+name: Thrifty
+description: Thrifty is a simple self-hosted budgeting and expense tracker for
+  households. Track spending across multiple users without accounts or passwords
+  — the app itself has no login system of any kind, so this template puts a
+  Caddy proxy in front of the UI and API and protects it with HTTP Basic Auth
+  instead.
+instructions: Open the app URL and sign in with the HTTP Basic Auth prompt using
+  username admin and the auto-generated password shown as the proxy service's
+  basic auth entry in Easypanel. A Caddy proxy sits in front of the UI and API
+  and is the only service with a public domain, so the API is never reachable
+  without those credentials.
+changeLog:
+  - date: 2026-07-21
+    description: first release
+links:
+  - label: GitHub
+    url: https://github.com/tiehfood/thrifty
+schema:
+  type: object
+  required:
+    - appServiceName
+    - uiServiceImage
+    - apiServiceImage
+    - currencyCode
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: thrifty
+    uiServiceImage:
+      type: string
+      title: UI Service Image
+      default: tiehfood/thrifty-ui:1.12.1
+    apiServiceImage:
+      type: string
+      title: API Service Image
+      default: tiehfood/thrifty-api:1.12.1
+    currencyCode:
+      type: string
+      title: Currency
+      oneOf:
+        - enum:
+            - EUR
+          title: Euro
+        - enum:
+            - USD
+          title: US Dollar
+        - enum:
+            - GBP
+          title: British Pound
+        - enum:
+            - CAD
+          title: Canadian Dollar
+        - enum:
+            - AUD
+          title: Australian Dollar
+      default: EUR
+tags:
+  - Budgeting
+  - Personal Finance
+  - Self-Hosted
+  - Household

@@ -1,0 +1,48 @@
+name: SuggestArr
+description: SuggestArr is a self-hosted media automation tool that monitors
+  recently watched content from Jellyfin, Plex, or Emby, discovers similar
+  movies and TV shows via the TMDb API, and automatically submits download
+  requests to Jellyseerr or Overseerr. It runs on a configurable cron schedule,
+  supports AI-powered recommendations through any OpenAI-compatible LLM (Ollama,
+  OpenRouter, etc.), and provides a web UI for managing services, schedules,
+  users, and real-time logs. All data is persisted to a single SQLite database
+  stored in the config volume — no external database is required.
+instructions: After deployment open the app URL. A setup wizard will guide you
+  through creating an admin account, entering your TMDb API key, connecting your
+  media server (Jellyfin, Plex, or Emby), and configuring your Jellyseerr or
+  Overseerr instance. Optionally link Trakt accounts per-user from the Profile
+  page after setup.
+changeLog:
+  - date: 2026-07-01
+    description: first release (v2.9.1)
+  - date: 2026-11-09
+    description: Version bumped to v3.4.0
+links:
+  - label: Website
+    url: https://giuseppe99barchetta.github.io/SuggestArr/
+  - label: GitHub
+    url: https://github.com/giuseppe99barchetta/SuggestArr
+  - label: Documentation
+    url: https://giuseppe99barchetta.github.io/SuggestArr/
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: suggestarr
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ciuse99/suggestarr:v3.4.0
+tags:
+  - Media
+  - Automation
+  - Recommendation
+  - Jellyfin
+  - Plex
+  - Servarr
+  - Self-Hosted

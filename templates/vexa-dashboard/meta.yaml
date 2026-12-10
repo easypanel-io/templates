@@ -20,8 +20,7 @@ instructions: |
 
 changeLog:
   - date: 2025-01-01
-    description:
-      First release - All-in-one deployment with Vexa API and Dashboard
+    description: First release - All-in-one deployment with Vexa API and Dashboard
 
 links:
   - label: Website
@@ -32,12 +31,6 @@ links:
     url: https://github.com/Vexa-ai/vexa-dashboard
   - label: API GitHub
     url: https://github.com/Vexa-ai/vexa
-
-contributors:
-  - name: Vexa Team
-    url: https://github.com/Vexa-ai
-  - name: Loan Talvat
-    url: https://github.com/loan-talvat
 
 schema:
   type: object
@@ -71,49 +64,6 @@ schema:
       type: string
       title: Default Bot Name (appears in meetings)
       default: Vexa Transcription Bot
-
-benefits:
-  - title: All-in-One Deployment
-    description:
-      Deploy the complete Vexa stack (API + Dashboard + Database) with a single
-      click. No complex configuration required.
-  - title: 100% Self-Hosted
-    description:
-      All your meeting data stays on your infrastructure. No data sent to
-      third-party services. Complete privacy and control.
-  - title: Real-Time Transcription
-    description:
-      Get live transcriptions as meetings happen via WebSocket. Support for 100+
-      languages with Whisper AI.
-  - title: AI-Powered Analysis
-    description:
-      Optional AI assistant to chat with your transcripts. Supports OpenAI,
-      Anthropic, Groq, and local Ollama.
-
-features:
-  - title: Multi-Platform Support
-    description:
-      Send transcription bots to Google Meet and Microsoft Teams meetings. Zoom
-      support coming soon.
-  - title: Live Transcription
-    description:
-      Watch transcriptions appear in real-time via WebSocket connection with
-      sub-second latency.
-  - title: Export Options
-    description:
-      Download transcripts in multiple formats including TXT, JSON, SRT
-      subtitles, and VTT captions.
-  - title: User Management
-    description:
-      Admin dashboard for managing users, API tokens, and monitoring active
-      transcription bots.
-  - title: Magic Link Auth
-    description:
-      Secure passwordless authentication via email. Just configure SMTP and
-      users get sign-in links.
-  - title: Dark Mode
-    description:
-      System-aware theme switching for comfortable viewing in any environment.
 
 tags:
   - Transcription
