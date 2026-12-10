@@ -2,15 +2,15 @@ name: Orbit by Noveum
 changeLog:
   - date: 2026-09-24
     description: Initial Orbit template with realtime collaboration and private file storage
-description:
-  Free, open-source task management for people and AI agents. Issues, projects,
-  sprints, docs and files with realtime collaboration and an OAuth MCP endpoint.
-instructions:
-  "Bind HTTPS domains for the app and storage, then create your account and
-  workspace. Migrations and private storage initialization are automatic.
-  Configure Resend and EMAIL_FROM for invitations and password recovery.
-  Preserve secrets and back up PostgreSQL and MinIO before upgrades. Hosted MCP:
-  https://orbit.noveum.ai/mcp. Self-hosted MCP: your app HTTPS origin plus /mcp."
+description: Free, open-source task management for people and AI agents. Issues,
+  projects, sprints, docs and files with realtime collaboration and an OAuth MCP
+  endpoint.
+instructions: "Bind HTTPS domains for the app and storage, then create your
+  account and workspace. Migrations and private storage initialization are
+  automatic. Configure Resend and EMAIL_FROM for invitations and password
+  recovery. Preserve secrets and back up PostgreSQL and MinIO before upgrades.
+  Hosted MCP: https://orbit.noveum.ai/mcp. Self-hosted MCP: your app HTTPS
+  origin plus /mcp."
 links:
   - label: Website
     url: https://orbit.noveum.ai
@@ -18,9 +18,6 @@ links:
     url: https://github.com/Noveum/orbit/blob/containers-2026.09.24/docs/container-catalogs.md
   - label: GitHub
     url: https://github.com/Noveum/orbit
-contributors:
-  - name: Noveum
-    url: https://noveum.ai
 schema:
   type: object
   required:
