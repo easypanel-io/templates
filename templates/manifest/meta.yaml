@@ -1,0 +1,56 @@
+name: Manifest
+description: Manifest is an open-source model router for AI agents and apps.
+  Connect OpenAI-compatible clients to one endpoint, route requests across your
+  own provider API keys, subscriptions, local models, and custom providers, and
+  keep usage data in your own infrastructure.
+instructions: Open the generated domain after deployment and create the first
+  admin account. Fresh installs redirect to /setup. Use a real HTTPS domain
+  before configuring OAuth callback URLs or production authentication flows.
+  Anonymous telemetry is enabled by default and can be disabled from the
+  template options.
+changeLog:
+  - date: 2026-07-08
+    description: Initial Manifest template
+links:
+  - label: Website
+    url: https://manifest.build
+  - label: Documentation
+    url: https://manifest.build/docs
+  - label: GitHub
+    url: https://github.com/mnfst/manifest
+  - label: Docker Hub
+    url: https://hub.docker.com/r/manifestdotbuild/manifest
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: manifest
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: manifestdotbuild/manifest:6
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: manifest-db
+    telemetryDisabled:
+      type: string
+      title: Anonymous Telemetry
+      default: "0"
+      oneOf:
+        - enum:
+            - "0"
+          title: Enabled (default)
+        - enum:
+            - "1"
+          title: Disabled
+tags:
+  - AI
+  - Developer Tools
+  - Databases

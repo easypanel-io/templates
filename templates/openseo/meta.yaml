@@ -1,10 +1,9 @@
 name: OpenSEO
-description:
-  OpenSEO is an open source SEO platform and self-hostable alternative to Ahrefs
-  and Semrush. It covers keyword research, domain overviews, backlinks, rank
-  tracking, site audits, and AI visibility, powered by pay-as-you-go DataForSEO
-  data instead of a monthly subscription, plus an MCP server so AI agents can
-  run SEO research for you.
+description: OpenSEO is an open source SEO platform and self-hostable
+  alternative to Ahrefs and Semrush. It covers keyword research, domain
+  overviews, backlinks, rank tracking, site audits, and AI visibility, powered
+  by pay-as-you-go DataForSEO data instead of a monthly subscription, plus an
+  MCP server so AI agents can run SEO research for you.
 instructions: >-
   The app runs in single-user no-auth mode, so this template protects it with
   Easypanel basic auth: the username is admin and the generated password is
@@ -16,6 +15,8 @@ instructions: >-
 changeLog:
   - date: 2026-09-24
     description: first release
+  - date: 2026-11-09
+    description: Version bumped to v0.1.26
 links:
   - label: Website
     url: https://openseo.so
@@ -23,9 +24,6 @@ links:
     url: https://github.com/every-app/open-seo
   - label: Documentation
     url: https://openseo.so/docs
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -39,12 +37,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/every-app/open-seo:v0.1.9
+      default: ghcr.io/every-app/open-seo:v0.1.26
     dataforseoApiKey:
       type: string
       title: DataForSEO API Key
-      description:
-        Base64 of your DataForSEO login:password. Can be added later in the
+      description: Base64 of your DataForSEO login:password. Can be added later in the
         service environment.
     openrouterApiKey:
       type: string
@@ -54,33 +51,6 @@ schema:
       type: string
       title: OpenRouter Model
       description: Optional. Leave blank for the default model.
-benefits:
-  - title: Pay Only For What You Use
-    description:
-      Data comes from your own DataForSEO account at raw API rates, with no
-      monthly SEO tool subscription.
-  - title: Own Your SEO Workspace
-    description:
-      Projects, saved keywords, and audit history live on your server under an
-      MIT license.
-  - title: Built For AI Agents
-    description:
-      A built-in MCP server and the SAM agent let Claude, ChatGPT, and other
-      agents run keyword and competitor research.
-features:
-  - title: Keyword Research
-    description:
-      Search volume, CPC, difficulty, search trends, and SERP analysis for any
-      market.
-  - title: Domain & Backlink Analysis
-    description:
-      Domain overviews, ranked keywords, competitors, and backlink profiles.
-  - title: Rank Tracking & Site Audits
-    description:
-      Track keyword positions over time and crawl sites for technical SEO
-      issues.
-  - title: AI Visibility
-    description: See how your brand shows up in AI search answers.
 tags:
   - SEO
   - Marketing
