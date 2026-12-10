@@ -1,16 +1,14 @@
 name: MeshCentral
-description:
-  MeshCentral is an open-source, self-hosted remote management server. You
-  install its small agent on Windows, Linux or macOS machines and then manage
-  them from the browser with remote desktop, terminal, file transfer, power
-  actions and hardware details, without a VPN or open ports on the managed
-  machines. It also supports Intel AMT for out-of-band access.
+description: MeshCentral is an open-source, self-hosted remote management
+  server. You install its small agent on Windows, Linux or macOS machines and
+  then manage them from the browser with remote desktop, terminal, file
+  transfer, power actions and hardware details, without a VPN or open ports on
+  the managed machines. It also supports Intel AMT for out-of-band access.
 
-instructions:
-  Open the domain and click "Create one" to register. The first account you
-  create becomes the site administrator, and sign-up is closed for everyone else
-  after that. Create a device group, then use "Add Agent" to download an
-  installer for the machines you want to manage. Settings live in
+instructions: Open the domain and click "Create one" to register. The first
+  account you create becomes the site administrator, and sign-up is closed for
+  everyone else after that. Create a device group, then use "Add Agent" to
+  download an installer for the machines you want to manage. Settings live in
   /opt/meshcentral/config.json, which you can edit from the Mounts tab.
 
 changeLog:
@@ -24,10 +22,6 @@ links:
     url: https://docs.meshcentral.com
   - label: Github
     url: https://github.com/Ylianst/MeshCentral
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 
 schema:
   type: object
@@ -43,37 +37,6 @@ schema:
       type: string
       title: App Service Image
       default: ghcr.io/ylianst/meshcentral:1.3.2
-
-benefits:
-  - title: No VPN Needed
-    description:
-      Agents connect out to your server over HTTPS, so managed machines need no
-      inbound ports.
-  - title: Everything in the Browser
-    description:
-      Remote desktop, terminal and file access work from any browser, with no
-      client software on your side.
-  - title: Self-Hosted
-    description:
-      Keep device data and session recordings on your own server under the
-      Apache 2.0 license.
-
-features:
-  - title: Remote Desktop
-    description:
-      Control a machine's screen, with multi-monitor support and session
-      recording.
-  - title: Terminal and Files
-    description:
-      Open a shell or PowerShell session and move files to and from the device.
-  - title: Device Groups
-    description: Organize machines into groups and give users access per group.
-  - title: User Management
-    description:
-      Multiple users with fine-grained rights, two-factor authentication and
-      login tokens.
-  - title: Intel AMT
-    description: Manage Intel AMT devices, including out-of-band power control.
 
 tags:
   - Remote Access
