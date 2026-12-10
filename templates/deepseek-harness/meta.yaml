@@ -1,0 +1,90 @@
+name: DeepSeek Harness
+description:
+  DeepSeek Harness (dsh) is an open source agent harness from DeepSeek AI. It
+  gives you a web interface where an AI agent can chat with you, read and edit
+  files in a workspace, run shell commands and use plugins, skills and MCP
+  servers. Everything is a plugin, so you can change the tools, presets and
+  model providers the agent uses. This template runs the dsh web interface on
+  Node.js behind your Easypanel domain, with its settings, sessions and
+  workspace kept on volumes.
+
+instructions:
+  DeepSeek Harness is a developer preview and breaking changes are expected. The
+  first start installs dsh, which takes a minute or two. Sign-in uses a launch
+  token that changes on every start. Open the service logs and click the "dsh
+  web" link, which contains the token, to sign in. After that your browser keeps
+  a session cookie. Add a model provider and its API key in Settings. Your
+  workspaces live under /workspace; if none is selected, choose /workspace in
+  the folder picker. The agent can run commands inside the container, so only
+  share the login link with people you trust.
+
+changeLog:
+  - date: 2026-12-11
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://deepseek.com/harness
+  - label: Documentation
+    url: https://deepseek-harness.github.io/deepseek-harness/
+  - label: Github
+    url: https://github.com/deepseek-ai/deepseek-harness
+
+contributors:
+  - name: Ahson Shaikh
+    url: https://github.com/AhsonShaikh-Easypanel
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - dshVersion
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: deepseek-harness
+    appServiceImage:
+      type: string
+      title: Node.js Image
+      default: node:24.23.0-bookworm
+    dshVersion:
+      type: string
+      title: DeepSeek Harness Version
+      default: 0.2.2-rc.5
+
+benefits:
+  - title: Agent in the Browser
+    description:
+      Chat with an AI agent that works on files and runs commands on your own
+      server.
+  - title: Everything Is a Plugin
+    description:
+      Tools, presets, skills and model providers are plugins you can add or
+      replace.
+  - title: Open Source
+    description: Released under the MIT license by DeepSeek AI.
+
+features:
+  - title: Web Interface
+    description:
+      Chat, session history, model settings and agent presets in the browser.
+  - title: Workspace Tools
+    description:
+      The agent reads, writes and edits files and runs a persistent shell in the
+      workspace.
+  - title: Plugins and MCP
+    description:
+      Extend the agent with community plugins, skills and MCP servers.
+  - title: Model Choice
+    description: Use DeepSeek or other model providers with your own API key.
+  - title: Token Sign-In
+    description:
+      A launch token signs in your browser, which then keeps a signed session
+      cookie.
+
+tags:
+  - AI
+  - Agents
+  - Developer Tools
