@@ -29,9 +29,6 @@ links:
     url: https://github.com/Synapsr/Louez#readme
   - label: Github
     url: https://github.com/Synapsr/Louez
-contributors:
-  - name: Synapsr
-    url: https://github.com/Synapsr
 schema:
   type: object
   required:
@@ -85,56 +82,6 @@ schema:
       type: string
       title: SMTP From Address (optional)
       default: ""
-benefits:
-  - title: A rental business, not a website
-    description: >-
-      Louez covers the whole rental loop — catalog and live availability, cart
-      and checkout, reservations, pickups and returns, customers, PDF contracts
-      and revenue statistics — instead of leaving you to bolt booking logic onto
-      a generic CMS or a spreadsheet.
-  - title: No subscription, no commission
-    description: >-
-      Self-hosting gives you the full product, with unlimited products,
-      reservations and staff accounts. You pay for the server, not per booking,
-      and your customer data stays in your own database.
-  - title: Ready on first boot
-    description: >-
-      The template ships the database and the image store alongside the app.
-      Louez installs its schema and generates its auth secret automatically, so
-      the deployment is done when the domain answers.
-  - title: Speaks your customers' language
-    description: >-
-      Storefront and dashboard are translated into 8 languages — English,
-      French, German, Spanish, Italian, Dutch, Polish and Portuguese — with
-      currency and date formats to match.
-features:
-  - title: Storefront with live availability
-    description: >-
-      A branded catalog with your logo, colors and light or dark theme. Visitors
-      filter products, pick their rental dates, see what is actually free and
-      check out with terms acceptance, then follow their bookings from a
-      passwordless customer portal.
-  - title: Reservation dashboard
-    description: >-
-      Bookings with statuses, conflict detection, pickups and returns, plus week
-      and month calendar views across the whole catalog.
-  - title: Inventory and pricing
-    description: >-
-      Products with images, stock and per-unit fleet tracking, and pricing tiers
-      that adjust the rate to the rental duration.
-  - title: Contracts and notifications
-    description: >-
-      Auto-generated PDF rental agreements, plus confirmation, reminder and
-      return emails once SMTP credentials are set.
-  - title: Team accounts
-    description: >-
-      Invite staff with role-based permissions so your team works in the same
-      dashboard without sharing one login.
-  - title: Optional AI assistant
-    description: >-
-      Connect your own AI provider to enable a storefront advisor that
-      recommends gear from your live catalog and checks real availability, and a
-      phone receptionist that answers calls and takes booking requests.
 tags:
   - Business Apps
   - E-commerce
