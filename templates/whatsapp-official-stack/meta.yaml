@@ -1,0 +1,86 @@
+name: WhatsApp Official Stack
+description: Chatwoot, n8n and Typebot in one project, wired to WhatsApp's
+  official Cloud API through ZapClaw. Chatwoot takes its WhatsApp traffic from
+  ZapClaw with one environment variable, n8n receives ZapClaw's native webhook,
+  and Typebot reaches WhatsApp through a small relay that is included. The
+  WhatsApp number stays in the WhatsApp Business app on the phone (Coexistence),
+  and you need no Meta app of your own. ZapClaw has a free plan with no card.
+instructions: "Create a ZapClaw account at https://zapclaw.app, connect your
+  number, and follow the README of
+  https://github.com/zapclaw/whatsapp-official-stack: create the Chatwoot inbox,
+  point ZapClaw's Chatwoot destination at the Chatwoot address, and set
+  ZapClaw's native webhook to the n8n webhook URL. The relay service stays idle
+  until you fill ZAPCLAW_API_KEY, ZAPCLAW_SECRET and TYPEBOT_PUBLIC_ID in its
+  environment and deploy it. Typebot has no password and signs in by email: add
+  SMTP_HOST, SMTP_PORT, SMTP_USERNAME, SMTP_PASSWORD and NEXT_PUBLIC_SMTP_FROM
+  to both Typebot services and deploy them again."
+changeLog:
+  - date: 2026-12-08
+    description: first release
+links:
+  - label: Website
+    url: https://zapclaw.app/?utm_source=easypanel&utm_medium=referral&utm_campaign=whatsapp-official-stack
+  - label: Documentation
+    url: https://github.com/zapclaw/whatsapp-official-stack
+  - label: Github
+    url: https://github.com/zapclaw/whatsapp-official-stack
+schema:
+  type: object
+  required:
+    - chatwootImage
+    - chatwootDatabaseImage
+    - redisImage
+    - postgresImage
+    - n8nImage
+    - n8nRunnerImage
+    - typebotBuilderImage
+    - typebotViewerImage
+    - relayImage
+    - typebotAdminEmail
+  properties:
+    chatwootImage:
+      type: string
+      title: Chatwoot Image
+      default: chatwoot/chatwoot:v4.20.3
+    chatwootDatabaseImage:
+      type: string
+      title: Chatwoot Database Image (needs pgvector)
+      default: pgvector/pgvector:0.8.7-pg16
+    redisImage:
+      type: string
+      title: Redis Image
+      default: redis:7.4.12-alpine
+    postgresImage:
+      type: string
+      title: Postgres Image (n8n and Typebot)
+      default: postgres:16.16-alpine
+    n8nImage:
+      type: string
+      title: n8n Image
+      default: docker.n8n.io/n8nio/n8n:3.4.3
+    n8nRunnerImage:
+      type: string
+      title: n8n Runner Image
+      default: n8nio/runners:3.4.3
+    typebotBuilderImage:
+      type: string
+      title: Typebot Builder Image
+      default: baptistearno/typebot-builder:3.19.1
+    typebotViewerImage:
+      type: string
+      title: Typebot Viewer Image
+      default: baptistearno/typebot-viewer:3.19.1
+    relayImage:
+      type: string
+      title: Typebot Relay Image
+      default: ghcr.io/zapclaw/typebot-relay:1.0.1
+    typebotAdminEmail:
+      type: string
+      title: Typebot Admin Email
+      default: admin@example.com
+      description: The email that gets Typebot's unlimited plan
+tags:
+  - Chat
+  - Customer Support
+  - Automation
+  - AI
