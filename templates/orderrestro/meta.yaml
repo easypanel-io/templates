@@ -1,0 +1,50 @@
+name: OrderRestro
+description: OrderRestro is an open-source point of sale for restaurants, cafes
+  and takeaways. It covers table and counter ordering, a kitchen display, split
+  and combined bills, customers and discounts, stock and purchases, payroll and
+  daily reports. Phones and tablets keep working through short network outages
+  and sync when they reconnect. This template runs the web app, the API backend
+  and a PostgreSQL database as three services in one project.
+instructions: On first start the backend prints a one-time setup token in its
+  logs. Open the logs of the service named orderrestro-backend in Easypanel and
+  copy the token. Then open your OrderRestro URL at /signup and paste the token
+  to create the owner account. Sign-up is closed once the owner exists. Use the
+  orderrestro service domain for the app; only that service is public.
+changeLog:
+  - date: 2026-12-10
+    description: first release
+links:
+  - label: Website
+    url: https://orderrestro.com
+  - label: Documentation
+    url: https://github.com/Raktim94/nodedr-restaurant-pos#readme
+  - label: Github
+    url: https://github.com/Raktim94/nodedr-restaurant-pos
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - backendServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: orderrestro
+    appServiceImage:
+      type: string
+      title: Web Image
+      default: ghcr.io/raktim94/nodedr-restaurant-pos-web:1.49.0
+      description: OrderRestro web app Docker image
+    backendServiceImage:
+      type: string
+      title: Backend Image
+      default: ghcr.io/raktim94/nodedr-restaurant-pos-backend:1.49.0
+      description: OrderRestro API backend Docker image
+tags:
+  - Restaurant
+  - POS
+  - Point of Sale
+  - Inventory
+  - Billing
+  - Self-Hosted
