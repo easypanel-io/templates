@@ -1,17 +1,15 @@
 name: OrderRestro
-description:
-  OrderRestro is an open-source point of sale for restaurants, cafes and
-  takeaways. It covers table and counter ordering, a kitchen display, split and
-  combined bills, customers and discounts, stock and purchases, payroll and
+description: OrderRestro is an open-source point of sale for restaurants, cafes
+  and takeaways. It covers table and counter ordering, a kitchen display, split
+  and combined bills, customers and discounts, stock and purchases, payroll and
   daily reports. Phones and tablets keep working through short network outages
   and sync when they reconnect. This template runs the web app, the API backend
   and a PostgreSQL database as three services in one project.
-instructions:
-  On first start the backend prints a one-time setup token in its logs. Open the
-  logs of the service named orderrestro-backend in Easypanel and copy the token.
-  Then open your OrderRestro URL at /signup and paste the token to create the
-  owner account. Sign-up is closed once the owner exists. Use the orderrestro
-  service domain for the app; only that service is public.
+instructions: On first start the backend prints a one-time setup token in its
+  logs. Open the logs of the service named orderrestro-backend in Easypanel and
+  copy the token. Then open your OrderRestro URL at /signup and paste the token
+  to create the owner account. Sign-up is closed once the owner exists. Use the
+  orderrestro service domain for the app; only that service is public.
 changeLog:
   - date: 2026-12-10
     description: first release
@@ -22,9 +20,6 @@ links:
     url: https://github.com/Raktim94/nodedr-restaurant-pos#readme
   - label: Github
     url: https://github.com/Raktim94/nodedr-restaurant-pos
-contributors:
-  - name: Raktim Ranjit
-    url: https://github.com/Raktim94
 schema:
   type: object
   required:
@@ -46,37 +41,6 @@ schema:
       title: Backend Image
       default: ghcr.io/raktim94/nodedr-restaurant-pos-backend:1.49.0
       description: OrderRestro API backend Docker image
-benefits:
-  - title: Run the whole floor
-    description:
-      Table and counter ordering, a kitchen display and split bills in one app
-      that works on phones, tablets and desktops.
-  - title: Keeps working offline
-    description:
-      Phones and tablets keep taking orders through short network drops and sync
-      when they reconnect.
-  - title: Know your numbers
-    description:
-      Daily reports, stock and purchase tracking and payroll without a separate
-      accounting tool.
-  - title: Your data, your server
-    description:
-      Everything stays in your own PostgreSQL database, with no per-seat fees.
-features:
-  - title: Kitchen display
-    description: Orders appear on a kitchen screen and move through preparation.
-  - title: Billing
-    description:
-      Split and combined bills, discounts, service charge and moving items
-      between open bills.
-  - title: Customers
-    description: Look customers up by phone, merge duplicates and track loyalty.
-  - title: Inventory
-    description: Stock levels, purchases and a stock journal.
-  - title: Reports
-    description: Daily sales and operations reports.
-  - title: Counter mode
-    description: A simple counter mode for takeaways and cafes.
 tags:
   - Restaurant
   - POS
