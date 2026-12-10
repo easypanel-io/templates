@@ -11,6 +11,8 @@ instructions: >-
 changeLog:
   - date: "2026-06-01"
     description: Initial template release for BookOrbit v1.7.0
+  - date: 2026-11-06
+    description: Version bumped to 3.6.0
 links:
   - label: Website
     url: https://bookorbit.app
@@ -18,9 +20,6 @@ links:
     url: https://bookorbit.app/installation.html
   - label: GitHub
     url: https://github.com/bookorbit/bookorbit
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -34,36 +33,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/bookorbit/bookorbit:1.7.0
-benefits:
-  - title: Self-Hosted Book Library
-    description: >-
-      Keep full control of your reading data. BookOrbit runs entirely on your
-      own server with no third-party data sharing.
-  - title: AI-Powered Recommendations
-    description: >-
-      Get personalized book recommendations using built-in AI features powered
-      by your reading history and preferences.
-  - title: Comprehensive Reading Tracker
-    description: >-
-      Track currently reading, finished, and wishlist books with reading stats,
-      progress updates, and collection management.
-features:
-  - title: Book Management
-    description:
-      Organize books into shelves and collections with metadata, covers, and
-      ratings.
-  - title: Reading Progress Tracking
-    description:
-      Log reading sessions and track progress page-by-page across your entire
-      library.
-  - title: Book Drop (Ingestion)
-    description:
-      Drop book files into a watched folder for automatic ingestion into your
-      library.
-  - title: PostgreSQL with pgvector
-    description:
-      Uses pgvector for semantic search and AI recommendation capabilities.
+      default: ghcr.io/bookorbit/bookorbit:3.6.0
 tags:
   - Books
   - Reading

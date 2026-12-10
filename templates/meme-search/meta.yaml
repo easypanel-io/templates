@@ -1,0 +1,78 @@
+name: Meme Search
+description: Meme Search is a self-hosted app for indexing and searching your
+  local meme collection with natural language instead of scrolling through a
+  camera roll. Every image gets an AI-generated description, embedded into
+  PostgreSQL with pgvector, and made searchable by meaning rather than filename.
+  Image descriptions can be generated locally with a bundled vision model or
+  offloaded to any OpenAI-compatible API.
+instructions: |
+  Open the app URL and drag memes into the direct-upload area, or mount
+  your own meme folders into the web and jobs services under
+  /rails/public/memes to bulk-import an existing collection. New uploads
+  are picked up by the background jobs service, described by the local
+  vision model (or your configured OpenAI-compatible API), and embedded
+  into Postgres automatically, after which they become searchable from the
+  home page.
+changeLog:
+  - date: 2026-07-13
+    description: first release
+  - date: 2026-11-10
+    description: Version bumped to v2.3.2
+links:
+  - label: Website
+    url: https://meme-search.neonwatty.com
+  - label: GitHub
+    url: https://github.com/neonwatty/meme-search
+  - label: Documentation
+    url: https://github.com/neonwatty/meme-search/blob/main/README.md
+schema:
+  type: object
+  required:
+    - appServiceName
+    - webImage
+    - generatorImage
+    - imageDescriptionProvider
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: meme-search
+    webImage:
+      type: string
+      title: Web/Jobs Image
+      default: ghcr.io/neonwatty/meme_search:v2.3.2
+    generatorImage:
+      type: string
+      title: Local Vision Model Image
+      default: ghcr.io/neonwatty/image_to_text_generator:v2.3.2
+    imageDescriptionProvider:
+      type: string
+      title: Image Description Provider
+      default: local
+      oneOf:
+        - enum:
+            - local
+          title: Local (bundled vision model, no API key needed)
+        - enum:
+            - openai
+          title: OpenAI-compatible API
+    openaiApiBaseUrl:
+      type: string
+      title: OpenAI-Compatible API Base URL
+      description: Only used when Image Description Provider is set to
+        OpenAI-compatible API.
+    openaiApiKey:
+      type: string
+      title: OpenAI-Compatible API Key
+      description: Only used when Image Description Provider is set to
+        OpenAI-compatible API.
+    openaiVisionModel:
+      type: string
+      title: OpenAI-Compatible Vision Model
+      description: Only used when Image Description Provider is set to
+        OpenAI-compatible API.
+tags:
+  - Media
+  - Search
+  - AI
+  - Self-Hosted

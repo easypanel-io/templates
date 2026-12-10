@@ -1,12 +1,11 @@
 name: Chatwoot
-description:
-  Chatwoot is a new age multi-channel customer experience platform designed for
-  businesses of all sizes. It serves as an open-source customer engagement
-  suite, providing an alternative to platforms like Intercom, Zendesk, and
-  Salesforce Service Cloud. With Chatwoot, you can manage your agents' workload,
-  track their performance through auto-updating reports, and work smarter with
-  automations. The app allows you to perform key actions on multiple
-  conversations at once and provides super quick responses to customer
+description: Chatwoot is a new age multi-channel customer experience platform
+  designed for businesses of all sizes. It serves as an open-source customer
+  engagement suite, providing an alternative to platforms like Intercom,
+  Zendesk, and Salesforce Service Cloud. With Chatwoot, you can manage your
+  agents' workload, track their performance through auto-updating reports, and
+  work smarter with automations. The app allows you to perform key actions on
+  multiple conversations at once and provides super quick responses to customer
   conversations, making your agents super productive. It also offers features to
   manage your email, Facebook, Instagram, Line, SMS, Telegram, and Twitter
   customer interactions directly from the platform. Additionally, Chatwoot
@@ -19,9 +18,7 @@ changeLog:
   - date: 2025-01-09
     description: Version bumped to v3.16.0
   - date: 2025-02-21
-    description:
-      PgVector Extention enabled PG17 has been added and version bumped to
-      v4.0.1
+    description: PgVector Extention enabled PG17 has been added and version bumped to v4.0.1
   - date: 2025-07-15
     description: Version bumped to v4.3.0
   - date: 2025-12-24
@@ -29,17 +26,14 @@ changeLog:
   - date: 2026-02-18
     description: Version bumped to v4.11.0
   - date: 2026-04-29
-    description: Version bumped to v4.13.0  
+    description: Version bumped to v4.13.0
+  - date: 2026-11-06
+    description: Version bumped to v4.19.1
 links:
   - label: Documentation
     url: https://www.chatwoot.com/help-center
   - label: Github
     url: https://github.com/chatwoot/
-contributors:
-  - name: Supernova3339
-    url: https://github.com/Supernova3339
-  - name: Berk Sümbül
-    url: https://berksmbl.com
 schema:
   type: object
   required:
@@ -61,7 +55,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: chatwoot/chatwoot:v4.13.0
+      default: chatwoot/chatwoot:v4.19.1
     sidekiqServiceName:
       type: string
       title: Sidekiq Service Name
@@ -74,54 +68,6 @@ schema:
       type: string
       title: Redis Service Name
       default: chatwoot-redis
-benefits:
-  - title: Efficient Customer Engagement
-    description:
-      Chatwoot is a powerful customer engagement suite that allows businesses to
-      manage their customer interactions across multiple channels. It provides a
-      streamlined platform for handling customer queries, ensuring quick
-      responses and high productivity.
-  - title: Multi-Channel Support
-    description:
-      With Chatwoot, businesses can stay connected with their customers across
-      various platforms including email, Facebook, Instagram, Line, SMS,
-      Telegram, Twitter, and WhatsApp. This ensures a seamless customer
-      experience, regardless of the communication channel.
-  - title: Real-Time Insights
-    description:
-      Chatwoot provides real-time insights into your conversations and agent
-      performance. It allows businesses to track their customer satisfaction
-      score on autopilot, ensuring continuous improvement in customer service.
-features:
-  - title: Shared Inbox
-    description:
-      Chatwoot offers a shared inbox feature that allows teams to collaborate
-      and solve customer queries together. This ensures efficient workload
-      management and faster resolution of customer issues.
-  - title: Automations
-    description:
-      Work smarter with Chatwoot's automation feature. It allows businesses to
-      perform key actions on multiple conversations at once, saving time and
-      improving efficiency.
-  - title: Live Chat Channels
-    description:
-      Chatwoot provides live chat channels to facilitate real-time communication
-      with customers. This feature enables businesses to provide instant support
-      and enhance customer satisfaction.
-  - title: Chatbots
-    description:
-      Chatwoot's chatbot feature allows businesses to automate conversations,
-      providing quick responses to customer queries and improving agent
-      productivity.
-  - title: Mobile Apps
-    description:
-      Stay connected with your customers on the go with Chatwoot's mobile apps.
-      It ensures uninterrupted customer service, regardless of your location.
-  - title: Integrations
-    description:
-      Chatwoot can be integrated with various platforms including Slack,
-      Dialogflow, and more. This allows businesses to extend Chatwoot's
-      functionalities for back-office operations and other use cases.
 tags:
   - Chat
   - Customer Support

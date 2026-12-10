@@ -1,0 +1,38 @@
+name: Erugo
+description: Erugo is a self-hosted, open source alternative to WeTransfer for
+  sharing files and folders. Drag files into the browser to generate a share
+  link with an optional expiry date, download limit, and password, then track
+  who has downloaded what. It stores everything in a single SQLite database by
+  default and generates its own encryption key and JWT secret on first boot, so
+  there is no setup step beyond deploying the container.
+instructions: Open the app URL and complete the interactive setup wizard to
+  create the first admin account. Uploaded files, the SQLite database, and the
+  generated app key are stored in the persistent storage volume, so back it up
+  if you rely on Erugo for anything important.
+changeLog:
+  - date: 2026-07-13
+    description: first release
+links:
+  - label: Website
+    url: https://erugo.io
+  - label: GitHub
+    url: https://github.com/ErugoOSS/Erugo
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: erugo
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: wardy784/erugo:0.2.15
+tags:
+  - File Sharing
+  - File Transfer
+  - Self-Hosted
+  - Productivity

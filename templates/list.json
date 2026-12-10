@@ -1,5 +1,17 @@
 [
   {
+    "slug": "13ft",
+    "logo": "logo.png",
+    "name": "13ft",
+    "description": "13ft is a self-hosted paywall bypass and \"read it later\" style proxy. Paste an article URL and it fetches the page the way a search engine crawler would see it, falling back to Freedium or an archive.org/archive.today snapshot if the direct fetch is blocked. It's fully stateless with no login of its own, so it is protected with HTTP Basic Auth instead.",
+    "tags": [
+      "Paywall Bypass",
+      "Proxy",
+      "Self-Hosted",
+      "Privacy"
+    ]
+  },
+  {
     "slug": "2fauth",
     "logo": "logo.png",
     "name": "2FAuth",
@@ -238,6 +250,18 @@
     ]
   },
   {
+    "slug": "anonaddy",
+    "logo": "logo.png",
+    "name": "AnonAddy",
+    "description": "AnonAddy (addy.io) is an open-source email alias and forwarding service that lets you create unlimited email aliases to protect your real address. This template runs the official all-in-one app image (web, queue worker, Postfix SMTP, and Rspamd bundled together) alongside MySQL and Redis.",
+    "tags": [
+      "Email",
+      "Privacy",
+      "Self-Hosting",
+      "Open Source"
+    ]
+  },
+  {
     "slug": "anonupload",
     "logo": "logo.png",
     "name": "AnonUpload",
@@ -307,6 +331,20 @@
       "Analytics",
       "Dashboard",
       "SQL"
+    ]
+  },
+  {
+    "slug": "appboard",
+    "logo": "logo.png",
+    "name": "AppBoard",
+    "description": "AppBoard is an open-source, self-hostable ASO (App Store Optimization) tool. Manage your App Store and Google Play listings, track keyword rankings day by day, organize screenshots and publish metadata — all from one admin panel. It ships as a Next.js admin panel backed by an Elysia/Bun REST API and a PostgreSQL database. A bootstrap admin account is created on first boot, so you can sign in with email + password without configuring SMTP. Optional SMTP enables email login and rank/report emails, and an OpenRouter key enables AI-assisted research.",
+    "tags": [
+      "ASO",
+      "App Store",
+      "Google Play",
+      "Marketing",
+      "SEO",
+      "Self-Hosted"
     ]
   },
   {
@@ -406,6 +444,17 @@
     ]
   },
   {
+    "slug": "argus",
+    "logo": "logo.png",
+    "name": "Argus",
+    "description": "Argus is a lightweight monitor that watches GitHub, Docker Hub, and other sources for new software releases, then notifies you via Gotify, Slack, Discord, and more — or triggers a webhook to auto-deploy the update.",
+    "tags": [
+      "Monitoring",
+      "Notifications",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "ariang",
     "logo": "logo.png",
     "name": "AriaNg",
@@ -486,6 +535,25 @@
       "Music Discovery",
       "Soulseek",
       "Navidrome"
+    ]
+  },
+  {
+    "slug": "authelia",
+    "logo": "logo.png",
+    "name": "Authelia",
+    "description": "Authelia is an open-source authentication and authorization server providing two-factor authentication and single sign-on (SSO) for your applications via a web portal. It acts as a companion to reverse proxies such as Traefik, Nginx, or Caddy to control whether requests should pass through. Authelia is also an OpenID Connect 1.0 certified identity provider, enabling modern authentication flows for applications that support it. Key features include multi-factor authentication via TOTP, WebAuthn, or Duo; fine-grained access control rules; session management with configurable timeouts; LDAP and file-based user backends; and SQLite, PostgreSQL, or MariaDB storage.",
+    "tags": [
+      "Authentication",
+      "Authorization",
+      "2FA",
+      "MFA",
+      "SSO",
+      "Single Sign-On",
+      "OpenID Connect",
+      "OIDC",
+      "Security",
+      "Identity",
+      "Access Control"
     ]
   },
   {
@@ -827,6 +895,18 @@
     ]
   },
   {
+    "slug": "bricktracker",
+    "logo": "logo.png",
+    "name": "BrickTracker",
+    "description": "BrickTracker is a self-hosted LEGO collection tracker. Add sets by number and it pulls full part, minifigure, and instruction data from Rebrickable, then lets you track missing or damaged parts, organize storage locations, and keep a wishlist of sets you want next. Everything is stored locally in SQLite, so there is no external database to run.",
+    "tags": [
+      "Collection",
+      "LEGO",
+      "Self-Hosted",
+      "Hobby"
+    ]
+  },
+  {
     "slug": "browserless",
     "logo": "logo.png",
     "name": "Browserless",
@@ -875,6 +955,18 @@
       "Self-Hosted",
       "Monitoring",
       "Sentry Compatible"
+    ]
+  },
+  {
+    "slug": "bunkerm",
+    "logo": "logo.png",
+    "name": "BunkerM",
+    "description": "BunkerM is a free, open-source, containerized MQTT management platform that bundles Eclipse Mosquitto with a full-featured web dashboard in a single Docker image. It provides dynamic security management for clients, roles, groups, and ACLs, real-time monitoring of connections and broker logs, a built-in MQTT browser for exploring topics and payloads, message history with replay, local automation through schedulers and watchers, anomaly detection, and optional cloud AI integration via BunkerAI. Everything deploys with a single container — no external database or message broker needed.",
+    "tags": [
+      "MQTT",
+      "IoT",
+      "Monitoring",
+      "Self-Hosted"
     ]
   },
   {
@@ -984,6 +1076,18 @@
     ]
   },
   {
+    "slug": "cap-captcha",
+    "logo": "logo.png",
+    "name": "Cap Captcha",
+    "description": "Cap is a lightweight, open-source CAPTCHA alternative to reCAPTCHA, hCaptcha and Cloudflare Turnstile. It uses proof-of-work and instrumentation challenges instead of visual puzzles, so users are verified in the background without picking out crosswalks or storefronts. The widget is about 250x smaller than hCaptcha, sends zero telemetry, and this standalone server includes an admin dashboard for managing site keys and viewing challenge analytics.",
+    "tags": [
+      "Security",
+      "Captcha",
+      "Developer Tools",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "cap",
     "logo": "logo.png",
     "name": "Cap",
@@ -1035,6 +1139,18 @@
       "Messaging",
       "Communication",
       "Server"
+    ]
+  },
+  {
+    "slug": "cerbos",
+    "logo": "logo.png",
+    "name": "Cerbos",
+    "description": "Cerbos is an open-source authorization layer that lets you define context-aware access control rules for your application in simple YAML policies, managed through your existing Git-ops workflow. It runs as a stateless Policy Decision Point (PDP) that your backend services call over HTTP or gRPC to check whether a principal can perform an action on a resource, supporting everything from simple RBAC to fully dynamic, attribute-based rules.",
+    "tags": [
+      "Security",
+      "Authorization",
+      "Developer Tools",
+      "Self-Hosted"
     ]
   },
   {
@@ -1162,6 +1278,17 @@
     ]
   },
   {
+    "slug": "chiyogami",
+    "logo": "logo.png",
+    "name": "Chiyogami",
+    "description": "Chiyogami is a sleek, modern, self-hosted pastebin written in Go. It supports client-side encryption via the WebCrypto API so passwords never reach the server, configurable paste expiry, public and private paste visibility, syntax highlighting via HighlightJS, Markdown rendering, user accounts and authentication, a REST API for scripted access, QR code sharing, built-in rate limiting, and a search and list view of public pastes. It uses SQLite for storage, making it lightweight and easy to deploy with a single container and one volume.",
+    "tags": [
+      "Pastebin",
+      "Productivity",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "chromium",
     "logo": "logo.png",
     "name": "Chromium",
@@ -1205,6 +1332,33 @@
       "Content Management",
       "Developer Tools",
       "Open Source"
+    ]
+  },
+  {
+    "slug": "cleanuparr",
+    "logo": "logo.png",
+    "name": "Cleanuparr",
+    "description": "Cleanuparr is an advanced automated download manager for the Servarr ecosystem (Sonarr, Radarr, Lidarr, Readarr, Whisparr). It monitors and cleans up problematic downloads across qBittorrent, Transmission, Deluge, µTorrent, and rTorrent clients. Core features include a strike-based system for failed imports, stalled and slow downloads; automatic blocklist-based malware file detection and removal; auto-triggered replacement searches when downloads are removed; seeding duration and ratio cleanup; orphaned file detection with hardlink checking; proactive missing-content and quality-upgrade searching; and smart notifications for all events. All configuration and state are stored in a single /config volume — no external database is required.",
+    "tags": [
+      "Media",
+      "Automation",
+      "Download Manager",
+      "Servarr",
+      "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "clerq",
+    "logo": "logo.png",
+    "name": "Clerq",
+    "description": "Clerq is an open-source, self-hostable back office platform that automates the administrative work for freelancers and small development studios, so you can spend less time on busywork and more time on billable work. It connects the whole workflow, from time tracking through invoice generation to payment recording, eliminating manual data transfer between tools. Clerq offers time tracking with a live timer and manual logging, full client management with records and contacts, project management with Kanban and list views, and multi-currency invoicing with automatic exchange rates, VAT handling, and branded PDF invoices. Expense tracking supports receipt uploads and categorization, with optional AI receipt scanning. Built on Next.js, Better Auth, and PostgreSQL, Clerq applies its database migrations automatically on first boot and keeps you in full control of your data.",
+    "tags": [
+      "Invoicing",
+      "Time Tracking",
+      "Freelance",
+      "Self-hosted",
+      "Next.js",
+      "PostgreSQL"
     ]
   },
   {
@@ -1278,9 +1432,9 @@
   },
   {
     "slug": "coder",
-    "logo": "logo.png",
+    "logo": "logo.svg",
     "name": "Coder",
-    "description": "Coder is an open source cloud development environment (CDE) that you download and host in your cloud. Deploy a single solution in seconds that provisions the infrastructure, IDE, language, and tools your developers desire. Upgrade to the Enterprise version and add security, governance, and observability capabilities for Platform teams.",
+    "description": "Coder is an open source platform for self-hosted cloud development environments. Developers and their AI coding agents get provisioned, ready-to-code workspaces on infrastructure you own, with the IDEs, language runtimes, and tools your team already uses. Platform teams keep central control over templates, access, and cost. Paid tiers add security, governance, and observability capabilities.",
     "tags": []
   },
   {
@@ -1368,6 +1522,18 @@
     ]
   },
   {
+    "slug": "convoy",
+    "logo": "logo.png",
+    "name": "Convoy",
+    "description": "Convoy is a self-hosted webhooks gateway. It receives, transforms, retries, and delivers webhooks between your services, with a dashboard for tracking every event and delivery. This template runs Convoy's real production architecture — separate control-plane (web) and data-plane (agent) processes behind a Caddy gateway, backed by Postgres and Redis — matching the project's own reference docker-compose rather than a single container.",
+    "tags": [
+      "Webhooks",
+      "API Gateway",
+      "Self-Hosted",
+      "Developer Tools"
+    ]
+  },
+  {
     "slug": "cookcli",
     "logo": "logo.png",
     "name": "CookCLI",
@@ -1378,6 +1544,18 @@
       "CLI",
       "Productivity",
       "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "copyparty",
+    "logo": "logo.png",
+    "name": "Copyparty",
+    "description": "Copyparty turns a server into a file server with resumable uploads and downloads, accessible from any web browser. It supports HTTP(S), WebDAV, FTP(S), SFTP and TFTP in a single lightweight process, with per-folder, per-user permissions, thumbnails, a media player, zip/tar folder downloads, full-text and tag search, a markdown viewer and editor, and RSS/OPDS feeds. It is built for turning almost any device into a capable, self-hosted alternative to cloud file-sharing services.",
+    "tags": [
+      "File Sharing",
+      "File Management",
+      "Self-Hosted",
+      "Developer Tools"
     ]
   },
   {
@@ -1566,6 +1744,19 @@
     ]
   },
   {
+    "slug": "customermates",
+    "logo": "logo.svg",
+    "name": "Customermates",
+    "description": "Customermates is an open-source CRM for contacts, organizations, deals, services and tasks. Lists, fields and relationships are configurable, and every workspace has a REST API, webhooks and an MCP endpoint for external AI clients. Self-hosted, it runs on PostgreSQL and uses the Starter feature set.",
+    "tags": [
+      "CRM",
+      "Business Apps",
+      "Productivity",
+      "Open Source",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "cyberchef",
     "logo": "logo.png",
     "name": "CyberChef",
@@ -1711,6 +1902,17 @@
     ]
   },
   {
+    "slug": "degoog",
+    "logo": "logo.png",
+    "name": "Degoog",
+    "description": "Degoog is a self-hosted search aggregator that queries Google, DuckDuckGo, Brave Search, Wikipedia, and Reddit in parallel and merges the results into one clean, ad-free, tracker-free page, with an optional AI-generated summary on top.",
+    "tags": [
+      "Search Engine",
+      "Privacy",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "deluge",
     "logo": "logo.png",
     "name": "Deluge",
@@ -1731,6 +1933,13 @@
       "Analytics",
       "Open-Source"
     ]
+  },
+  {
+    "slug": "didacta",
+    "logo": "logo.png",
+    "name": "Didacta",
+    "description": "Didacta is a fair-code, self-hosted learning platform (LMS). It ships multi-tenant isolation enforced at the database level (PostgreSQL RLS), a public course catalog with checkout, enrollment and invitation flows, gamification, certificates, reporting and a module marketplace. The API and the web app run in a single container behind one domain.",
+    "tags": []
   },
   {
     "slug": "dify",
@@ -1767,7 +1976,7 @@
     "slug": "discourse",
     "logo": "logo.png",
     "name": "Discourse",
-    "description": "Discourse is a modern, open-source discussion platform that provides a clean, intuitive interface for community discussions. It's perfect for forums, mailing lists, chat rooms, and more.",
+    "description": "Discourse is a modern, open-source discussion platform built for the next decade of the internet. It provides a clean, intuitive interface for community discussions, forums, mailing lists, and chat. Discourse is fully self-hosted and includes real-time notifications, a rich markdown editor, trust levels, plugin support, and deep email integration. This template uses the official Discourse Docker images with a bundled Postgres database and a Redis cache.",
     "tags": [
       "Forum",
       "Discussion",
@@ -1827,6 +2036,19 @@
     ]
   },
   {
+    "slug": "dockerizalo",
+    "logo": "logo.png",
+    "name": "Dockerizalo",
+    "description": "Dockerizalo is a lightweight, self-hosted deployment platform for homelabbers. Point it at a Git repository and it clones, builds, and runs the app as a container on your existing Docker host, while managing secrets, volumes, ports, and build/runtime logs from a web dashboard. It has no built-in reverse proxy for deployed apps, so pair it with your own domain routing on the containers it creates.",
+    "tags": [
+      "Self-Hosted",
+      "PaaS",
+      "Docker",
+      "DevOps",
+      "Homelab"
+    ]
+  },
+  {
     "slug": "dockge",
     "logo": "logo.png",
     "name": "Dockge",
@@ -1855,6 +2077,19 @@
       "Monitoring",
       "DevOps",
       "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "docling",
+    "logo": "logo.png",
+    "name": "Docling",
+    "description": "Docling parses and converts documents (PDF, DOCX, PPTX, HTML, images and more) into structured formats like Markdown and JSON, with advanced PDF understanding (layout, tables, reading order, formulas and code blocks). This template runs Docling Serve, a FastAPI service that exposes Docling's conversion pipeline over a REST API, with an optional web UI for trying conversions interactively.",
+    "tags": [
+      "Document Processing",
+      "PDF",
+      "AI",
+      "Developer Tools",
+      "Open Source"
     ]
   },
   {
@@ -1948,6 +2183,19 @@
     ]
   },
   {
+    "slug": "dollardollar",
+    "logo": "logo.png",
+    "name": "DollarDollar",
+    "description": "DollarDollar (FinPal) is a self-hosted, open-source personal finance management platform. It provides multi-currency expense tracking, flexible bill-splitting, budget management with notifications, investment portfolio tracking, SimpleFin account synchronisation, and OIDC authentication — all with complete data privacy because your financial data never leaves your own server.",
+    "tags": [
+      "Finance",
+      "Expense Tracking",
+      "Budgeting",
+      "Self-hosted",
+      "Personal Finance"
+    ]
+  },
+  {
     "slug": "dolphin",
     "logo": "logo.png",
     "name": "Dolphin",
@@ -1960,6 +2208,18 @@
       "Nintendo",
       "Desktop",
       "Browser"
+    ]
+  },
+  {
+    "slug": "domain-watchdog",
+    "logo": "logo.png",
+    "name": "Domain Watchdog",
+    "description": "Domain Watchdog tracks domain name registrations and alerts you before they expire. It pulls RDAP/WHOIS data on a schedule, visualizes ownership and registrar relationships between domains, and can notify you by email or webhook as an expiration date approaches.",
+    "tags": [
+      "Domain Monitoring",
+      "WHOIS",
+      "Self-Hosted",
+      "Security"
     ]
   },
   {
@@ -2010,6 +2270,17 @@
       "FTP Client",
       "Self-hosted",
       "Open Source"
+    ]
+  },
+  {
+    "slug": "downtify",
+    "logo": "logo.png",
+    "name": "Downtify",
+    "description": "Downtify is a self-hosted music downloader — paste a Spotify link and get a perfectly tagged audio file. It resolves track metadata from Spotify's public pages, finds the best match on YouTube Music, and downloads it with embedded album art and metadata. No Spotify API key or account needed.",
+    "tags": [
+      "Music",
+      "Media",
+      "Self-Hosted"
     ]
   },
   {
@@ -2122,6 +2393,17 @@
       "Open Source",
       "Enterprise CMS",
       "Modular Architecture"
+    ]
+  },
+  {
+    "slug": "dufs",
+    "logo": "logo.png",
+    "name": "Dufs",
+    "description": "Dufs is a distinctive file server that supports static file serving, uploading, searching, access control, and WebDAV — a fast, single-binary alternative to running a full cloud storage suite when you just need to browse and share a directory.",
+    "tags": [
+      "File Sharing",
+      "File Server",
+      "Self-Hosted"
     ]
   },
   {
@@ -2245,6 +2527,19 @@
     ]
   },
   {
+    "slug": "dweebui",
+    "logo": "logo.png",
+    "name": "DweebUI",
+    "description": "DweebUI is a free, open-source web UI for managing Docker and Podman containers. It provides a dynamically updating dashboard showing real-time CPU, RAM, network, and disk metrics alongside container cards with one-click start, stop, pause, restart, log, and detail controls. It also manages images, volumes, and networks, supports multi-user access with a permission system, includes an app template library compatible with Portainer, and works on Windows, Linux, and macOS. Built with Node.js, Express, HTMX, and EJS, the entire stack runs in a single container connected to the Docker socket.",
+    "tags": [
+      "Docker",
+      "Container Management",
+      "Dashboard",
+      "Self-Hosted",
+      "DevOps"
+    ]
+  },
+  {
     "slug": "easyappointments",
     "logo": "logo.png",
     "name": "EasyAppointments",
@@ -2266,6 +2561,18 @@
       "URL Shortener",
       "Link Management",
       "Security"
+    ]
+  },
+  {
+    "slug": "eigenfocus",
+    "logo": "logo.png",
+    "name": "Eigenfocus",
+    "description": "Eigenfocus is a self-hosted project management tool built around boards, issues, and time tracking, without the bloat of larger tools like Jira or Linear. It has no built-in login system by design, since it is meant for a single person or a small trusted team, so this template protects it with HTTP Basic Auth instead. Data is stored in SQLite on a persistent volume.",
+    "tags": [
+      "Project Management",
+      "Productivity",
+      "Self-Hosted",
+      "Time Tracking"
     ]
   },
   {
@@ -2376,6 +2683,18 @@
       "Home Entertainment",
       "Media Center",
       "Plex Alternative"
+    ]
+  },
+  {
+    "slug": "erugo",
+    "logo": "logo.svg",
+    "name": "Erugo",
+    "description": "Erugo is a self-hosted, open source alternative to WeTransfer for sharing files and folders. Drag files into the browser to generate a share link with an optional expiry date, download limit, and password, then track who has downloaded what. It stores everything in a single SQLite database by default and generates its own encryption key and JWT secret on first boot, so there is no setup step beyond deploying the container.",
+    "tags": [
+      "File Sharing",
+      "File Transfer",
+      "Self-Hosted",
+      "Productivity"
     ]
   },
   {
@@ -2504,7 +2823,7 @@
     "slug": "farmos",
     "logo": "logo.png",
     "name": "farmOS",
-    "description": "farmOS is a web-based farm management and record-keeping platform built on Drupal. It helps track assets, logs, plans, and maps for agricultural operations while remaining fully self-hosted and extensible.",
+    "description": "farmOS® is a web-based farm management and record-keeping platform built on Drupal. It helps track assets, logs, plans, and maps for agricultural operations while remaining fully self-hosted and extensible.",
     "tags": [
       "Agriculture",
       "Farm Management",
@@ -2799,6 +3118,21 @@
     ]
   },
   {
+    "slug": "flash-api",
+    "logo": "logo.png",
+    "name": "Flash API",
+    "description": "Flash API is a self-hosted multi-session WhatsApp API platform built on the Baileys library. It lets you connect multiple WhatsApp accounts simultaneously, manage sessions via QR code, and send text, images, video, audio, documents, locations, and polls through a REST API secured by an API key. Features include real-time webhooks and WebSocket support for incoming message events, contact and group management, a built-in web Manager dashboard, and full session persistence in Postgres with Redis-backed caching and queues.",
+    "tags": [
+      "WhatsApp",
+      "Messaging",
+      "API",
+      "Automation",
+      "Self-Hosted",
+      "Node.js",
+      "Chatbot"
+    ]
+  },
+  {
     "slug": "flashpaper",
     "logo": "logo.png",
     "name": "FlashPaper",
@@ -2825,12 +3159,47 @@
     ]
   },
   {
+    "slug": "flink",
+    "logo": "logo.png",
+    "name": "Flink",
+    "description": "Flink is a free, libre, and open source URL shortener built with ASP.NET Core. It generates QR codes and embeddable link previews for every shortened URL, supports password-protected and time-limited links, and ships with built-in spam protection that checks submissions against AdBlock/phishing blocklists. Short links can be created one at a time through the web UI or in bulk from the terminal with curl, and a Prometheus metrics endpoint is available for tracking click activity. This template runs Flink against a PostgreSQL database for production-grade reliability.",
+    "tags": [
+      "URL Shortener",
+      "QR Code",
+      "Utilities",
+      "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "flood",
+    "logo": "logo.svg",
+    "name": "Flood",
+    "description": "Flood is a monitoring service for various torrent clients. It's a Node.js service that communicates with your existing torrent client (rTorrent, qBittorrent, Transmission, or Deluge) and serves a clean, modern web UI for administering and monitoring torrents.",
+    "tags": [
+      "Media",
+      "Downloads",
+      "Self-Hosting"
+    ]
+  },
+  {
     "slug": "flowise",
     "logo": "logo.png",
     "name": "Flowise",
     "description": "Flowise is an open-source UI visual tool that allows you to build your own customized LLM (Language Learning Model) flow with ease. It is built on top of LangChainJS and is written in Node Typescript/Javascript. With Flowise, you can see your LLM apps running live, making the process of building and testing faster and more efficient. The app is extensible, allowing for custom component integrations. It offers a variety of features such as QnA retrieval chain, language translation chain, and a conversational agent with memory for chat models. Flowise is designed to make the process of visualizing and building LLM apps simple and accessible.",
     "tags": [
       "Developer Tools"
+    ]
+  },
+  {
+    "slug": "fluid-calendar",
+    "logo": "logo.svg",
+    "name": "FluidCalendar",
+    "description": "FluidCalendar is an open source calendar app that combines scheduling with task management. It syncs two-way with Google Calendar and Outlook, auto-schedules tasks into open slots on your calendar, and offers public booking pages so others can grab time on your calendar without an account. This template runs FluidCalendar against a PostgreSQL database.",
+    "tags": [
+      "Calendar",
+      "Productivity",
+      "Task Management",
+      "Self-Hosted"
     ]
   },
   {
@@ -2842,6 +3211,17 @@
       "Project Management",
       "Collaboration",
       "Task Management"
+    ]
+  },
+  {
+    "slug": "folderhost",
+    "logo": "logo.png",
+    "name": "FolderHost",
+    "description": "FolderHost is a self-hosted private cloud in a single lightweight binary. Share files, collaborate on code, and manage users without a complex setup — a Nextcloud alternative built for people who want something simple and fast.",
+    "tags": [
+      "File Sharing",
+      "Cloud Storage",
+      "Self-Hosted"
     ]
   },
   {
@@ -2953,6 +3333,19 @@
     ]
   },
   {
+    "slug": "frappe-hr",
+    "logo": "logo.png",
+    "name": "Frappe HR",
+    "description": "Frappe HR is an open-source HR and payroll software built on the Frappe framework and ERPNext. It covers the full employee lifecycle, from onboarding, attendance, leave and shift management to expense claims, performance appraisals, recruitment and payroll with salary structures and taxation. It includes a mobile-friendly PWA for employees to check in, apply for leave and submit expense claims.",
+    "tags": [
+      "HR",
+      "Payroll",
+      "Human Resources",
+      "ERP",
+      "Frappe"
+    ]
+  },
+  {
     "slug": "frappe-lms",
     "logo": "logo.png",
     "name": "Frappe LMS",
@@ -3058,6 +3451,18 @@
     ]
   },
   {
+    "slug": "ghostboard",
+    "logo": "logo.png",
+    "name": "Ghostboard",
+    "description": "Ghostboard is a minimal shared scratchpad — open a board URL and anyone else with that URL can type alongside you in real time, no account needed. Everything is held in memory only and clears automatically a few minutes after everyone disconnects, so there's nothing to back up and nothing to lose track of. It has no login of its own, so this template protects it with HTTP Basic Auth instead.",
+    "tags": [
+      "Collaboration",
+      "Notes",
+      "Self-Hosted",
+      "Real-Time"
+    ]
+  },
+  {
     "slug": "ghostfolio",
     "logo": "logo.png",
     "name": "Ghostfolio",
@@ -3115,6 +3520,31 @@
     "description": "Github Desktop is an open-source, Electron-based application that simplifies the way you interact with GitHub. Written in TypeScript and using React, this app provides a user-friendly interface for managing your GitHub repositories. It allows you to access your GitHub account, manage your repositories, make changes, and track updates, all from the convenience of your desktop. The app is accessible via http://yourhost:3000/ or https://yourhost:3001/. It supports multiple architectures and can be easily deployed using Docker. Please note that this app requires specific environment variables and run configurations for optimal functionality.",
     "tags": [
       "Developer Tools"
+    ]
+  },
+  {
+    "slug": "gitlab-ce",
+    "logo": "logo.png",
+    "name": "GitLab CE",
+    "description": "GitLab Community Edition is a complete DevOps platform combining Git repository hosting, CI/CD pipelines, issue tracking, container registry, and more in a single self-hosted application. This template runs the official Omnibus GitLab CE image, which bundles GitLab, Postgres, Redis, and all dependencies into one container.",
+    "tags": [
+      "Git",
+      "DevOps",
+      "CI/CD",
+      "Developer Tools",
+      "Open Source"
+    ]
+  },
+  {
+    "slug": "gitsave",
+    "logo": "logo.svg",
+    "name": "GitSave",
+    "description": "GitSave is a self-hosted and open-source application that backs up your Git repositories on a schedule. It supports GitHub, GitLab and other Git platforms, lets you choose how many backups to keep, and can back up to a local volume or an SMB share. GitSave includes an easy to use and responsive web interface for managing schedules, pausing or resuming backups, and viewing backup history.",
+    "tags": [
+      "Backup",
+      "Git",
+      "Developer Tools",
+      "Self-Hosted"
     ]
   },
   {
@@ -3271,6 +3701,19 @@
     ]
   },
   {
+    "slug": "gomft",
+    "logo": "logo.svg",
+    "name": "GoMFT",
+    "description": "GoMFT is an open-source Go-based Managed File Transfer platform with a built-in web UI. It lets you define transfer configurations, schedule jobs with cron expressions, monitor transfer history, and manage users and roles — all from the browser. It uses rclone under the hood, giving it support for dozens of storage backends including S3, SFTP, Google Drive, Azure Blob, local paths, and more.",
+    "tags": [
+      "File Transfer",
+      "Automation",
+      "MFT",
+      "Storage",
+      "Self-hosted"
+    ]
+  },
+  {
     "slug": "gonic",
     "logo": "logo.png",
     "name": "Gonic",
@@ -3417,6 +3860,28 @@
     ]
   },
   {
+    "slug": "grovs",
+    "logo": "logo.svg",
+    "name": "Grovs Community",
+    "description": "Self-hosted deep linking, attribution and analytics for mobile and web apps.",
+    "tags": [
+      "Analytics",
+      "Developer Tools"
+    ]
+  },
+  {
+    "slug": "habittrove",
+    "logo": "logo.png",
+    "name": "HabitTrove",
+    "description": "HabitTrove is a self-hosted habit and chore tracker that pays out virtual coins for completed habits, which can then be redeemed against a wishlist you define. It supports multiple household members with their own PINs, tracks streaks and completion history, and stores everything in flat JSON files rather than a database, so there is nothing extra to provision.",
+    "tags": [
+      "Habit Tracker",
+      "Productivity",
+      "Self-Hosted",
+      "Household"
+    ]
+  },
+  {
     "slug": "habridge",
     "logo": "logo.png",
     "name": "Habridge",
@@ -3466,6 +3931,18 @@
       "Media",
       "HandBrake",
       "Encoding",
+      "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "haptic",
+    "logo": "logo.svg",
+    "name": "Haptic",
+    "description": "Haptic is a local-first, privacy-focused, open-source markdown note-taking app built with Svelte and PGlite. All notes are stored directly in your browser's IndexedDB — no account, no cloud sync, and no server-side database required. It features an inline Markdown editor with live preview, a file-tree sidebar, daily notes, a task tracker, and full-text search with regex support. The Docker image is a tiny (~72 MB) nginx container that serves the static web app; data lives entirely in the client.",
+    "tags": [
+      "Note Taking",
+      "Productivity",
+      "Markdown",
       "Self-Hosted"
     ]
   },
@@ -3566,6 +4043,19 @@
     ]
   },
   {
+    "slug": "hermes-agent",
+    "logo": "logo.png",
+    "name": "Hermes Agent",
+    "description": "Hermes Agent is an autonomous AI agent by Nous Research that runs persistently on your server, remembers what it learns, executes shell commands, manages files, browses the web, schedules cron tasks, and integrates with Telegram, Discord, Slack, and WhatsApp. It supports 200+ models through OpenRouter and direct integrations with Anthropic, OpenAI, Google, and DeepSeek. The built-in web dashboard provides a browser-based UI for managing configurations, API keys, MCP servers, and chat sessions. All sessions, memory, skills, and configuration are stored in a persistent volume so the agent grows more capable over time.",
+    "tags": [
+      "AI",
+      "Automation",
+      "Self-Hosted",
+      "Developer Tools",
+      "Productivity"
+    ]
+  },
+  {
     "slug": "heyform",
     "logo": "logo.png",
     "name": "HeyForm",
@@ -3590,6 +4080,17 @@
     "tags": [
       "Productivity",
       "Bookmarks"
+    ]
+  },
+  {
+    "slug": "hollo",
+    "logo": "logo.svg",
+    "name": "Hollo",
+    "description": "Hollo is federated, single-user microblogging software that speaks ActivityPub, so it interoperates with Mastodon, Misskey, and the rest of the fediverse. It's headless by design — you post and read through any Mastodon-compatible client app, while Hollo handles federation, storage, and moderation on the server.",
+    "tags": [
+      "Fediverse",
+      "Social Network",
+      "Self-Hosted"
     ]
   },
   {
@@ -3708,7 +4209,7 @@
     "slug": "huly",
     "logo": "logo.png",
     "name": "Huly",
-    "description": "Huly is an all-in-one project management platform and self-hosted alternative to Linear, Jira, Slack, Notion, and Motion. It combines issue tracking, CRM, HRM, ATS (Applicant Tracking), chat, documents, and team collaboration in a single platform. Built on a robust framework for business applications, Huly offers real-time document collaboration with Y.js CRDT, full-text search via Elasticsearch, S3-compatible file storage with MinIO, and event-driven architecture with Redpanda (Kafka). Requires 2+ vCPUs and 8+ GB RAM minimum.",
+    "description": "Huly is an all-in-one project management platform and self-hosted alternative to Linear, Jira, Slack, Notion, and Motion. It combines issue tracking, CRM, HRM, ATS (Applicant Tracking), chat, documents, and team collaboration in a single platform. Built on a robust framework for business applications, Huly offers real-time document collaboration with Y.js CRDT, full-text search via Elasticsearch, S3-compatible file storage with SeaweedFS, and event-driven architecture with Redpanda (Kafka). Requires 2+ vCPUs and 8+ GB RAM minimum.",
     "tags": [
       "Project Management",
       "CRM",
@@ -3864,6 +4365,30 @@
       "Analytics",
       "IoT",
       "Database"
+    ]
+  },
+  {
+    "slug": "instatic",
+    "logo": "logo.svg",
+    "name": "Instatic",
+    "description": "Instatic is a self-hosted CMS with an integrated visual canvas editor. Design pages, reusable components, and content models in one Bun server backed by SQLite, then publish plain semantic HTML and compact CSS with no builder runtime shipped to visitors.",
+    "tags": [
+      "CMS",
+      "Website Builder",
+      "Self-Hosted",
+      "No-Code"
+    ]
+  },
+  {
+    "slug": "intelowl",
+    "logo": "logo.png",
+    "name": "IntelOwl",
+    "description": "IntelOwl is an open-source threat intelligence platform for managing indicators of compromise. It integrates dozens of OSINT analyzers (VirusTotal, AbuseIPDB, MISP, YARA, and many more) behind a single REST API and web dashboard, letting you scan observables and files and pivot across the results.",
+    "tags": [
+      "Security",
+      "Threat Intelligence",
+      "OSINT",
+      "Self-Hosted"
     ]
   },
   {
@@ -4029,6 +4554,17 @@
     ]
   },
   {
+    "slug": "jetlog",
+    "logo": "logo.svg",
+    "name": "Jetlog",
+    "description": "Jetlog is a self-hostable personal flight tracker and viewer. It provides a world map view of all your flights, detailed statistics, and a clean responsive interface for adding, editing, and deleting flight records. It supports secure authentication with multiple users, data import from MyFlightRadar24 and custom CSV files, and data export to CSV or iCal. Jetlog optionally integrates with external APIs for automatic flight data fetching from a flight number.",
+    "tags": [
+      "Travel",
+      "Productivity",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "jirafeau",
     "logo": "logo.svg",
     "name": "Jirafeau",
@@ -4036,6 +4572,18 @@
     "tags": [
       "File Management",
       "Data Science"
+    ]
+  },
+  {
+    "slug": "jitsi-meet",
+    "logo": "logo.svg",
+    "name": "Jitsi Meet",
+    "description": "Jitsi Meet is an open-source video conferencing platform that runs entirely in the browser, with no account or download needed to join a meeting. It offers HD audio and video, screen sharing, chat, raised hands, breakout rooms, lobbies, meeting passwords and end-to-end encryption, and has mobile apps for Android and iOS. This template runs the Jitsi web interface, the Prosody XMPP server, the Jicofo conference focus and the Jitsi Videobridge as separate App Services.",
+    "tags": [
+      "Video Conferencing",
+      "Communication",
+      "Collaboration",
+      "Meetings"
     ]
   },
   {
@@ -4241,6 +4789,17 @@
     ]
   },
   {
+    "slug": "kestra",
+    "logo": "logo.svg",
+    "name": "Kestra",
+    "description": "Kestra is an open-source, event-driven orchestration platform to build, run and govern data, infrastructure and AI workflows. Workflows are defined declaratively in YAML, from the built-in code editor or the no-code UI, and can be version-controlled with Git. Kestra runs scripts in any language (Python, SQL, Shell, Node.js, R, Go...), ships with a large catalog of plugins for databases, clouds, message brokers and AI providers, and triggers workflows on a schedule, from webhooks or from real-time events such as Kafka messages or new files in S3. This template deploys Kestra in standalone mode with a PostgreSQL backend.",
+    "tags": [
+      "Automation",
+      "Developer Tools",
+      "Data"
+    ]
+  },
+  {
     "slug": "keycloak",
     "logo": "logo.png",
     "name": "Keycloak",
@@ -4335,6 +4894,18 @@
       "Meal Planning",
       "Family",
       "Web Interface"
+    ]
+  },
+  {
+    "slug": "kitsu",
+    "logo": "logo.png",
+    "name": "Kitsu",
+    "description": "Kitsu is a production tracker for animation and VFX studios, built by CGWire. Organize projects, shots, and assets, track task progress across your pipeline, and manage preview files, all from one collaborative dashboard. This template deploys Kitsu's real production architecture — the Zou API, its event stream, and the frontend behind an Nginx gateway, backed by Postgres and Redis — built from CGWire's own reference Dockerfile rather than the all-in-one image CGWire's own docs say is for testing only.",
+    "tags": [
+      "Production Tracking",
+      "Animation",
+      "VFX",
+      "Self-Hosted"
     ]
   },
   {
@@ -4562,6 +5133,30 @@
     ]
   },
   {
+    "slug": "legejo",
+    "logo": "logo.png",
+    "name": "Legejo",
+    "description": "Legejo is a self-hosted library for your EPUB books. Upload books and they get their covers and details and land on shelves you arrange. Read them in the browser with highlights, notes and read-aloud, sync books, reading positions and highlights with a Kobo, connect reading apps such as KOReader or Thorium over OPDS, and keep KOReader's place in step. Several people can share one Legejo, each with a library of their own, and shelves of free books can be federated over ActivityPub and followed from Mastodon or another Legejo. Legejo also reads PDFs and comics in the browser, and keeps audiobooks. It runs on SQLite in a single container, so no database service is needed.",
+    "tags": [
+      "eBook Management",
+      "Digital Library",
+      "Reading",
+      "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "lemmy",
+    "logo": "logo.png",
+    "name": "Lemmy",
+    "description": "Lemmy is a federated (ActivityPub) link aggregator and discussion platform, similar to Reddit. This template runs the full stack - the Lemmy backend, the official web UI, Postgres, pictrs for image hosting, and an nginx gateway that routes API/federation traffic to the backend and everything else to the UI, matching Lemmy's official deployment architecture.",
+    "tags": [
+      "Social",
+      "Federated",
+      "Community",
+      "Open Source"
+    ]
+  },
+  {
     "slug": "lenpaste",
     "logo": null,
     "name": "Lenpaste",
@@ -4588,6 +5183,16 @@
       "Chat Interface",
       "Self-Hosted",
       "Enterprise"
+    ]
+  },
+  {
+    "slug": "libredb-studio",
+    "logo": "logo.svg",
+    "name": "LibreDB Studio",
+    "description": "LibreDB Studio is the modern, AI-powered open-source SQL IDE. It lets you connect to and query PostgreSQL, MySQL, Oracle, SQL Server, SQLite, libSQL, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Elasticsearch, OpenSearch, Cassandra, Trino, Druid, Prometheus and Apache Kafka directly from your browser, with an optional AI assistant to help write and explain queries. It ships as a single container, stores its data in a local SQLite file by default, and creates an initial admin and user account on first start.",
+    "tags": [
+      "Databases",
+      "Developer Tools"
     ]
   },
   {
@@ -4970,6 +5575,18 @@
     ]
   },
   {
+    "slug": "lute-v3",
+    "logo": "logo.png",
+    "name": "Lute v3",
+    "description": "Lute (Learning Using Texts) is a free, open-source web application for learning foreign languages through reading. Import or paste texts in any language, click unknown words to look them up, save definitions and translations, and watch your comprehension grow as the app tracks each term's learning status. It ships with built-in support for many European languages as well as optional parsers for Japanese (MeCab) and Mandarin. All data is stored in a local SQLite database — no account, no cloud, no subscription required.",
+    "tags": [
+      "Education",
+      "Language Learning",
+      "Self-Hosted",
+      "Productivity"
+    ]
+  },
+  {
     "slug": "lychee",
     "logo": null,
     "name": "Lychee",
@@ -5029,6 +5646,17 @@
     ]
   },
   {
+    "slug": "mailflow",
+    "logo": "logo.png",
+    "name": "MailFlow",
+    "description": "MailFlow is a self-hosted, unified webmail client that connects to your existing IMAP/SMTP accounts and brings them together into one clean, fast inbox — with theming, unified search, and a modern compose experience.",
+    "tags": [
+      "Email",
+      "Productivity",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "mailhog",
     "logo": "logo.png",
     "name": "Mailhog",
@@ -5060,6 +5688,17 @@
     ]
   },
   {
+    "slug": "manifest",
+    "logo": "logo.svg",
+    "name": "Manifest",
+    "description": "Manifest is an open-source model router for AI agents and apps. Connect OpenAI-compatible clients to one endpoint, route requests across your own provider API keys, subscriptions, local models, and custom providers, and keep usage data in your own infrastructure.",
+    "tags": [
+      "AI",
+      "Developer Tools",
+      "Databases"
+    ]
+  },
+  {
     "slug": "manticore-search",
     "logo": null,
     "name": "Manticore Search",
@@ -5072,6 +5711,18 @@
       "Open Source",
       "High Performance",
       "Scalable"
+    ]
+  },
+  {
+    "slug": "many-notes",
+    "logo": "logo.png",
+    "name": "Many Notes",
+    "description": "Many Notes is a Markdown note-taking web application designed for simplicity. Create or import vaults and organize your thoughts right away. It uses a database to power features like search, links, backlinks and tags, but your files are also saved to the filesystem as plain Markdown, giving you full control over your vault structure. Supports multiple users, multiple vaults per user, vault collaboration, an advanced Markdown editor with automatic saving, PDF export, and OAuth login.",
+    "tags": [
+      "Notes",
+      "Productivity",
+      "Markdown",
+      "Self-Hosted"
     ]
   },
   {
@@ -5296,6 +5947,18 @@
     ]
   },
   {
+    "slug": "meme-search",
+    "logo": "logo.svg",
+    "name": "Meme Search",
+    "description": "Meme Search is a self-hosted app for indexing and searching your local meme collection with natural language instead of scrolling through a camera roll. Every image gets an AI-generated description, embedded into PostgreSQL with pgvector, and made searchable by meaning rather than filename. Image descriptions can be generated locally with a bundled vision model or offloaded to any OpenAI-compatible API.",
+    "tags": [
+      "Media",
+      "Search",
+      "AI",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "memgraph",
     "logo": "logo.png",
     "name": "Memgraph",
@@ -5404,6 +6067,19 @@
     ]
   },
   {
+    "slug": "mini-qr",
+    "logo": "logo.svg",
+    "name": "MiniQR",
+    "description": "MiniQR is a lightweight, self-hostable QR code generator built with Vue 3 and Vite. It lets you create fully customised QR codes — changing dot shapes, colours, corner styles, embedded logos, and decorative frames — and export them as PNG or SVG. Presets, batch export, and a clean single-page interface make it practical for both personal and branded use.",
+    "tags": [
+      "QR Code",
+      "Generator",
+      "Utilities",
+      "Self-hosted",
+      "Productivity"
+    ]
+  },
+  {
     "slug": "miniflux",
     "logo": "logo.png",
     "name": "Miniflux",
@@ -5435,6 +6111,19 @@
       "Real-time",
       "Privacy",
       "Security"
+    ]
+  },
+  {
+    "slug": "mmp",
+    "logo": "logo.png",
+    "name": "MMP",
+    "description": "Maker Management Platform (MMP) is an open-source self-hosted system for organising and managing 3D printing and maker projects. It provides a web UI with a visual library of STL and 3MF files, automatically renders 3D model thumbnails, manages project collections with linked assets (models, slices, images, and documents), and integrates with Klipper and OctoPrint to send slices directly to your printer. Projects can be imported from Thingiverse via the MMP Companion browser extension. The stack is two containers — a Go backend agent and a React frontend — with all state stored in local volumes.",
+    "tags": [
+      "3D Printing",
+      "Maker",
+      "Self-Hosted",
+      "Productivity",
+      "File Management"
     ]
   },
   {
@@ -5486,6 +6175,19 @@
     ]
   },
   {
+    "slug": "moodist",
+    "logo": "logo.svg",
+    "name": "Moodist",
+    "description": "Moodist is a free, open-source ambient sound mixer for focus and calm. Choose from 84 carefully curated sounds — rain, forests, coffee shops, cities, and more — and layer them into a personalised soundscape. It runs entirely in the browser with no account required, making it an ideal productivity companion for deep work, meditation, or sleep.",
+    "tags": [
+      "Productivity",
+      "Ambient Sound",
+      "Focus",
+      "Wellness",
+      "Self-hosted"
+    ]
+  },
+  {
     "slug": "moodle",
     "logo": "logo.png",
     "name": "Moodle",
@@ -5515,6 +6217,18 @@
       "Groq",
       "Redis",
       "Next.js"
+    ]
+  },
+  {
+    "slug": "mosquitto",
+    "logo": "logo.svg",
+    "name": "Mosquitto",
+    "description": "Eclipse Mosquitto is a lightweight open-source message broker that implements the MQTT protocol versions 5.0, 3.1.1 and 3.1. It is used to connect IoT devices, sensors, home automation systems and backend services through a simple publish and subscribe model, and is small enough to run on anything from a Raspberry Pi to a large server. This template runs Mosquitto with password authentication, persistent message storage, a plain MQTT port and MQTT over secure WebSockets on the app domain.",
+    "tags": [
+      "IoT",
+      "MQTT",
+      "Message Broker",
+      "Home Automation"
     ]
   },
   {
@@ -5549,6 +6263,18 @@
       "Music",
       "Discord",
       "Bot"
+    ]
+  },
+  {
+    "slug": "mydrive",
+    "logo": "logo.png",
+    "name": "MyDrive",
+    "description": "MyDrive is a self-hosted, open source cloud file storage server similar to Google Drive. Upload, organize, and browse files and folders from the browser, preview images and videos inline, and share files or folders with others through generated links. Files can optionally be encrypted at rest with a key only you hold. This template stores uploaded files on a persistent volume and uses MongoDB for metadata, matching the official Docker Compose setup.",
+    "tags": [
+      "File Storage",
+      "Cloud Storage",
+      "Self-Hosted",
+      "Privacy"
     ]
   },
   {
@@ -5763,6 +6489,17 @@
     ]
   },
   {
+    "slug": "nitter",
+    "logo": "logo.png",
+    "name": "Nitter",
+    "description": "Nitter is a free and open source alternative front-end for Twitter/X, focused on privacy and performance. It renders timelines, profiles, and search results without JavaScript, ads, or tracking, and is on average around 15 times lighter than Twitter, often loading pages 2-4x faster.",
+    "tags": [
+      "Social Network",
+      "Privacy",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "nocobase",
     "logo": "logo.png",
     "name": "Nocobase",
@@ -5817,6 +6554,19 @@
     "description": "Node-RED is a unique programming tool designed for creating event-driven applications in a low-code environment. It allows you to connect hardware devices, APIs, and online services in innovative ways. The app features a browser-based editor that simplifies the process of creating flows using a wide array of nodes available in the palette. These flows can be deployed to its runtime with just a single click. Node-RED also allows you to create JavaScript functions within the editor using a rich text editor and save useful functions, templates, or flows for future use. Built on Node.js, Node-RED is lightweight and can run on low-cost hardware like Raspberry Pi or in the cloud. It also supports the import and export of flows in JSON format for easy sharing.",
     "tags": [
       "Developer Tools"
+    ]
+  },
+  {
+    "slug": "notifuse",
+    "logo": "logo.png",
+    "name": "Notifuse",
+    "description": "Notifuse is a self-hosted email marketing and automation platform with a visual MJML email builder, broadcast campaigns, contact segmentation, transactional API, and built-in cookieless web analytics. Connect your own SMTP or provider (Amazon SES, Mailgun, Postmark, SendGrid, SparkPost, Mailjet) and keep contacts, events and analytics in a database you control.",
+    "tags": [
+      "Email Marketing",
+      "Newsletter",
+      "Transactional Email",
+      "Automation",
+      "Analytics"
     ]
   },
   {
@@ -5975,6 +6725,19 @@
     "tags": []
   },
   {
+    "slug": "omniroute",
+    "logo": "logo.png",
+    "name": "OmniRoute",
+    "description": "OmniRoute is an MIT-licensed, OpenAI-compatible AI gateway that gives you one endpoint for hundreds of providers and models. It auto-routes and falls back across your subscriptions and API keys (Subscription → API Key → Cheap → Free tiers), so coding tools like Claude Code, Cursor, Codex, and Cline keep working even when a provider hits a rate limit or quota. It ships a dashboard for managing providers, keys, and subscription OAuth logins, with live usage analytics, token-compression, and circuit breakers to avoid dead keys. It is not a LiteLLM replacement - LiteLLM is a YAML/model_list config layer, while OmniRoute is a dashboard plus subscription OAuth with automatic multi-tier fallback.",
+    "tags": [
+      "AI Gateway",
+      "LLM Proxy",
+      "OpenAI Compatible",
+      "Self-Hosted",
+      "Open Source"
+    ]
+  },
+  {
     "slug": "omnitools",
     "logo": "logo.png",
     "name": "Omni Tools",
@@ -6067,6 +6830,20 @@
     ]
   },
   {
+    "slug": "openbao",
+    "logo": "logo.png",
+    "name": "OpenBao",
+    "description": "OpenBao is an open-source, community-driven secrets manager and fork of HashiCorp Vault, stewarded by the Linux Foundation's OpenSSF. It manages, stores, and distributes sensitive data — secrets, certificates, and encryption keys — with fine-grained access control, dynamic secret generation, data encryption as a service, and a full audit log. This template deploys OpenBao in server mode with file-based storage and the built-in web UI enabled.",
+    "tags": [
+      "Security",
+      "Secrets Management",
+      "Vault",
+      "Encryption",
+      "PKI",
+      "Self-hosted"
+    ]
+  },
+  {
     "slug": "openblocks",
     "logo": "logo.png",
     "name": "Openblocks",
@@ -6098,6 +6875,19 @@
       "Discord",
       "WebSocket",
       "Automation"
+    ]
+  },
+  {
+    "slug": "opencloud",
+    "logo": "logo.svg",
+    "name": "OpenCloud",
+    "description": "OpenCloud is an open-source, GDPR-compliant platform for self-hosted file management, sharing, and collaboration. Built with a Go backend, it provides a full cloud-storage experience with WebDAV access, Spaces (team folders), fine-grained sharing controls, file versioning, and activity tracking. An embedded LibreGraph Connect OIDC identity provider handles authentication with no external database required — all user accounts and data are stored on the filesystem. Optional integrations include Collabora Online for real-time document editing and a bundled Radicale server for CalDAV/CardDAV.",
+    "tags": [
+      "Storage",
+      "File Sharing",
+      "Collaboration",
+      "WebDAV",
+      "Self-Hosted"
     ]
   },
   {
@@ -6136,6 +6926,15 @@
     ]
   },
   {
+    "slug": "openlmnp",
+    "logo": "logo.png",
+    "name": "OpenLMNP",
+    "description": "OpenLMNP is a self-hosted accounting application for French furnished rentals taxed under the LMNP regime (Location Meublée Non Professionnelle). It computes the depreciation schedules that make the \"régime réel\" worth choosing (building components, furniture, renovation works), keeps the books of each fiscal year, and produces what the tax office expects at the end of it — the 2031/2033 forms as a PDF and a compliant FEC ledger export. It also imports Airbnb payout CSV files, tracks loans and their deductible interest, and compares the \"régime réel\" against the flat-rate micro-BIC before you commit to either. Everything runs on SQLite inside your own volumes, and no accounting, personal or tax data ever leaves the server.",
+    "tags": [
+      "Finance"
+    ]
+  },
+  {
     "slug": "openpanel",
     "logo": "logo.png",
     "name": "OpenPanel",
@@ -6159,12 +6958,71 @@
     ]
   },
   {
+    "slug": "openqr",
+    "logo": "logo.svg",
+    "name": "openqr",
+    "description": "OpenQR is a free, open-source (AGPL-3.0) QR code generator that runs entirely in the browser, with full styling (colors, gradients, dot and corner shapes, logo embedding, frames) and export to PNG, JPEG, WebP, SVG and PDF, with no sign-up, no watermark and no tracking. The container serves the generator with no database and no environment variables. Dynamic (editable) codes, scan analytics and the REST API/MCP server are the hosted openqr.uk service and are not part of this self-hosted deployment.",
+    "tags": [
+      "Open Source",
+      "Productivity",
+      "Developer Tools",
+      "Privacy"
+    ]
+  },
+  {
+    "slug": "openreader-slim",
+    "logo": "logo.svg",
+    "name": "OpenReader (Slim)",
+    "description": "OpenReader is an open-source, self-host-friendly text-to-speech document reader built with Next.js. It supports EPUB, PDF, TXT, MD, and DOCX with multilingual, synchronized read-along playback. Features include layout-aware PDF parsing with PP-DocLayoutV3 (ONNX), word-by-word highlighting via ONNX Whisper alignment, segment-based read-along with cached audio, multi-provider TTS support (self-hosted and cloud), audiobook export in m4b/mp3, and flexible storage backends. The slim variant bundles the Kokoro-FastAPI CPU TTS engine for fully local text-to-speech without external API keys.",
+    "tags": [
+      "Documents",
+      "Text-to-Speech",
+      "AI",
+      "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "openseo",
+    "logo": "logo.png",
+    "name": "OpenSEO",
+    "description": "OpenSEO is an open source SEO platform and self-hostable alternative to Ahrefs and Semrush. It covers keyword research, domain overviews, backlinks, rank tracking, site audits, and AI visibility, powered by pay-as-you-go DataForSEO data instead of a monthly subscription, plus an MCP server so AI agents can run SEO research for you.",
+    "tags": [
+      "SEO",
+      "Marketing",
+      "Analytics",
+      "AI"
+    ]
+  },
+  {
     "slug": "openspeedtest",
     "logo": "logo.png",
     "name": "OpenSpeedTest",
     "description": "OpenSpeedTest is a powerful and accurate online bandwidth test application that works on any web browser without the need for Flash or Java. It is designed to replicate your real-world connection speed and is capable of testing any connection, from 1 Kbps to 1 Gbps+. The application uses the latest technology to automatically detect your stable download and upload speed from our servers. It also provides a guide on how to increase your internet speed and get more out of your connection. You can create your own network speed test without any client-side software or plugin. The application can also be embedded to your website or application, allowing your users to test their internet speed without leaving your page. It is also available as a standalone application for home or small office LAN and can be used for large-scale deployments as a self-hosted/on-premise network speed test.",
     "tags": [
       "Network Tools"
+    ]
+  },
+  {
+    "slug": "opentodo",
+    "logo": "logo.svg",
+    "name": "OpenTodo",
+    "description": "OpenTodo is an open-source, self-hosted, local-first task manager. It works offline, syncs every device through one small container with SQLite, and replaces subscription task apps with a server you own.",
+    "tags": [
+      "Productivity",
+      "Task Management",
+      "To-Do List",
+      "Self-Hosted"
+    ]
+  },
+  {
+    "slug": "opentogethertube",
+    "logo": "logo.svg",
+    "name": "OpenTogetherTube",
+    "description": "OpenTogetherTube lets you watch videos with friends in perfectly synchronized playback, with an optional voting system and no sign-up required to join a room. The open-source spiritual successor to TogetherTube.",
+    "tags": [
+      "Media",
+      "Video",
+      "Self-Hosted"
     ]
   },
   {
@@ -6204,6 +7062,17 @@
     ]
   },
   {
+    "slug": "operately",
+    "logo": "logo.png",
+    "name": "Operately",
+    "description": "Operately is an open-source company operating system for managing goals, projects, and work reviews. It gives every team a shared work map of goals and projects, with structured check-ins and reviews instead of status meetings.",
+    "tags": [
+      "Project Management",
+      "Productivity",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "opnform",
     "logo": "logo.png",
     "name": "OpnForm",
@@ -6224,6 +7093,17 @@
       "Human Resource Management",
       "Open Source",
       "Employee Management"
+    ]
+  },
+  {
+    "slug": "orbit",
+    "logo": "logo.png",
+    "name": "Orbit by Noveum",
+    "description": "Free, open-source task management for people and AI agents. Issues, projects, sprints, docs and files with realtime collaboration and an OAuth MCP endpoint.",
+    "tags": [
+      "Productivity",
+      "Collaboration",
+      "Project Management"
     ]
   },
   {
@@ -6248,6 +7128,18 @@
       "Self-Hosted",
       "Workflow Automation",
       "SLA Management"
+    ]
+  },
+  {
+    "slug": "ots",
+    "logo": "logo.png",
+    "name": "Ots",
+    "description": "Ots (One-Time-Secret) lets you share a password or other sensitive text through a link that can only be opened once — the secret is deleted the moment it's viewed. It's fully open by design (anyone with the link can read it, that's the whole point), so it has no login of its own.",
+    "tags": [
+      "Secret Sharing",
+      "Privacy",
+      "Self-Hosted",
+      "Developer Tools"
     ]
   },
   {
@@ -6339,7 +7231,7 @@
     "slug": "paaster",
     "logo": "logo.svg",
     "name": "Paaster",
-    "description": "Paaster is a secure and user-friendly pastebin application with end-to-end encryption. Content is encrypted locally in your browser—the key never reaches the server. Features paste history, delete-after-view, file drag & drop, and API. Supports MinIO, S3, R2, and other S3-compatible storage.",
+    "description": "Paaster is a secure and user-friendly pastebin application with end-to-end encryption. Content is encrypted locally in your browser—the key never reaches the server. Features paste history, delete-after-view, file drag & drop, and API. Supports S3, R2, and other S3-compatible storage.",
     "tags": [
       "Pastebin",
       "Privacy",
@@ -6485,6 +7377,18 @@
       "Security",
       "Password Sharing",
       "Privacy"
+    ]
+  },
+  {
+    "slug": "pasta",
+    "logo": "logo.png",
+    "name": "Pasta",
+    "description": "PASTA (Plex Audio and Subtitle Track Automation) is a browser-based tool that connects directly to your Plex media server and lets you bulk-change audio and subtitle tracks across an entire TV series, a single season, or individual episodes. It solves the frustration of having to manually set preferred audio/subtitle tracks on every episode after adding a new show. The app runs entirely client-side — no backend processing, no user data sent to third-party servers. Users authenticate against their own Plex server using a Plex token or OAuth.",
+    "tags": [
+      "Media",
+      "Plex",
+      "Automation",
+      "Self-Hosted"
     ]
   },
   {
@@ -6759,6 +7663,17 @@
     ]
   },
   {
+    "slug": "pingvin-share-x",
+    "logo": "logo.svg",
+    "name": "Pingvin Share X",
+    "description": "Pingvin Share X is a community-maintained fork of Pingvin Share, a secure and easy-to-use self-hosted file sharing platform. It lets you share files with a single link, set expiration dates, password protection, and download limits, without ever giving your data to a third party. The platform supports registration, reverse shares, S3-compatible storage, LDAP and OAuth/OIDC authentication, SMTP email notifications, ClamAV virus scanning, and a fully configurable, themeable web interface.",
+    "tags": [
+      "File Management",
+      "Privacy",
+      "Security"
+    ]
+  },
+  {
     "slug": "piwigo",
     "logo": "logo.png",
     "name": "piwigo",
@@ -6873,6 +7788,18 @@
     ]
   },
   {
+    "slug": "poenskelisten",
+    "logo": "logo.png",
+    "name": "Pønskelisten",
+    "description": "Pønskelisten is a self-hosted, collaborative wishlist app for creating and sharing gift ideas with friends and family without ruining the surprise. Wishes can be claimed anonymously — other members see an item is taken, but the list owner never finds out who claimed it. Wishlists are organized into groups so the same list can be shared with multiple people, and the first registered user automatically becomes the admin. This template runs Pønskelisten with its built-in SQLite database, so there is nothing extra to provision.",
+    "tags": [
+      "Wishlist",
+      "Gift Planning",
+      "Collaboration",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "portainer",
     "logo": "logo.svg",
     "name": "Portainer",
@@ -6927,6 +7854,19 @@
       "Mail Server",
       "Security",
       "Productivity"
+    ]
+  },
+  {
+    "slug": "posteria",
+    "logo": "logo.png",
+    "name": "Posteria",
+    "description": "Posteria is a self-hosted, web-based media poster management system. It lets you organise and store custom artwork for your movies, TV shows, seasons, and collections. Posters can be uploaded from local files or URLs, pulled automatically from TMDB, TVDB, and Fanart.tv, or synced directly from your Plex server — with scheduled auto-imports and a full-screen poster wall for browsing your library.",
+    "tags": [
+      "Media",
+      "Plex",
+      "Posters",
+      "Media Management",
+      "Self-hosted"
     ]
   },
   {
@@ -7117,6 +8057,32 @@
       "Game Server Management",
       "Open Source",
       "Easy to Use"
+    ]
+  },
+  {
+    "slug": "puppetflow",
+    "logo": "logo.png",
+    "name": "Puppetflow",
+    "description": "Puppetflow is a self-hosted browser automation platform for writing, running, scheduling, and monitoring JavaScript workflows. It provides a visual flow builder, live browser streaming, human validation steps, reusable snippets, run history, artifacts, a REST API, and a remote MCP server.",
+    "tags": [
+      "Automation",
+      "Browser",
+      "Workflows",
+      "JavaScript",
+      "MCP",
+      "Self-hosted"
+    ]
+  },
+  {
+    "slug": "pwgen",
+    "logo": "logo.png",
+    "name": "Pwgen",
+    "description": "Pwgen is a simple, self-hosted web application for generating secure passwords and passphrases with customisable options. Users can generate random passwords with configurable length and character sets (uppercase, digits, special characters, homoglyph exclusion) or word-based passphrases with choices of separator, capitalisation, and word count. All generated passwords are optionally cross-checked against the haveibeenpwned database to confirm they have not appeared in known data breaches. The app is a single container with no database and supports a PWA install for offline use.",
+    "tags": [
+      "Security",
+      "Password Manager",
+      "Utilities",
+      "Self-Hosted"
     ]
   },
   {
@@ -7599,6 +8565,18 @@
     ]
   },
   {
+    "slug": "saleor",
+    "logo": "logo.png",
+    "name": "Saleor",
+    "description": "Saleor is a headless, GraphQL-first open-source e-commerce platform. It separates the storefront from the backend entirely, giving you a full product, order, and customer API plus an admin Dashboard, so you can build any frontend on top of it.",
+    "tags": [
+      "E-Commerce",
+      "GraphQL",
+      "Headless",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "saltcorn",
     "logo": "logo.png",
     "name": "Saltcorn",
@@ -7919,6 +8897,17 @@
     ]
   },
   {
+    "slug": "skysend",
+    "logo": "logo.png",
+    "name": "SkySend",
+    "description": "SkySend is a self-hosted, end-to-end encrypted file and note sharing tool. Share files, text snippets, passwords, code, or SSH keys through links with configurable expiry times, download limits, and optional password protection.",
+    "tags": [
+      "File Sharing",
+      "Privacy",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "slash",
     "logo": "logo.svg",
     "name": "Slash",
@@ -8048,6 +9037,18 @@
     ]
   },
   {
+    "slug": "solidping",
+    "logo": "logo.png",
+    "name": "SolidPing",
+    "description": "SolidPing monitors HTTP(S) endpoints, TCP/UDP ports, DNS records, SSL certificates, ICMP ping, and databases, plus scriptable browser and JavaScript checks. Alerts over email, Slack, Discord, Telegram, WhatsApp and webhooks, with escalation policies and maintenance windows. Public status pages, multi-user organizations, Uptime Kuma import. Single Go binary, SQLite by default.",
+    "tags": [
+      "Monitoring",
+      "Self-hosted",
+      "Uptime",
+      "Status Page"
+    ]
+  },
+  {
     "slug": "solr",
     "logo": "logo.png",
     "name": "Apache Solr",
@@ -8108,6 +9109,18 @@
       "Analytics",
       "Self-Hosted",
       "Plex"
+    ]
+  },
+  {
+    "slug": "sosse",
+    "logo": "logo.svg",
+    "name": "Sosse",
+    "description": "Sosse is an open-source search engine and web crawler built on Python and Django, with Selenium support for crawling JavaScript-heavy sites. It indexes and searches web pages, documents, and private intranets, and can archive pages for offline browsing, all under your own control.",
+    "tags": [
+      "Search Engine",
+      "Web Crawler",
+      "Self-Hosted",
+      "Developer Tools"
     ]
   },
   {
@@ -8226,6 +9239,18 @@
       "Headless CMS",
       "API-Driven",
       "Content Management"
+    ]
+  },
+  {
+    "slug": "squirrelserversmanager",
+    "logo": "logo.svg",
+    "name": "Squirrel Servers Manager",
+    "description": "Squirrel Servers Manager (SSM) is a user-friendly, UI/UX-focused server and configuration management tool. It lets you connect to remote servers over SSH, manage Docker containers and Compose stacks, execute Ansible playbooks, and monitor server health — all from a single web interface. SSM includes a built-in Prometheus instance for metrics collection, a Redis cache, and a MongoDB database for persistent storage. The architecture is a multi-service deployment consisting of an Nginx proxy, a Node.js API server, a React client, and supporting services.",
+    "tags": [
+      "Server Management",
+      "DevOps",
+      "Monitoring",
+      "Self-Hosted"
     ]
   },
   {
@@ -8361,6 +9386,21 @@
       "Music",
       "Streaming",
       "Server"
+    ]
+  },
+  {
+    "slug": "suggestarr",
+    "logo": "logo.png",
+    "name": "SuggestArr",
+    "description": "SuggestArr is a self-hosted media automation tool that monitors recently watched content from Jellyfin, Plex, or Emby, discovers similar movies and TV shows via the TMDb API, and automatically submits download requests to Jellyseerr or Overseerr. It runs on a configurable cron schedule, supports AI-powered recommendations through any OpenAI-compatible LLM (Ollama, OpenRouter, etc.), and provides a web UI for managing services, schedules, users, and real-time logs. All data is persisted to a single SQLite database stored in the config volume — no external database is required.",
+    "tags": [
+      "Media",
+      "Automation",
+      "Recommendation",
+      "Jellyfin",
+      "Plex",
+      "Servarr",
+      "Self-Hosted"
     ]
   },
   {
@@ -8594,6 +9634,17 @@
     ]
   },
   {
+    "slug": "theonefile-verse",
+    "logo": "logo.png",
+    "name": "TheOneFile_Verse",
+    "description": "TheOneFile_Verse is the real-time collaborative wrapper around The One File — a single-file visual planning tool for network diagrams, smart homes, mind maps, and infrastructure. This edition adds multi-user rooms, live status monitoring, and 10,000+ icons on top of the offline-first single-file editor.",
+    "tags": [
+      "Diagramming",
+      "Collaboration",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "thingsboard",
     "logo": "logo.png",
     "name": "Thingsboard",
@@ -8603,6 +9654,18 @@
       "Device Management",
       "Data Visualization",
       "Automation"
+    ]
+  },
+  {
+    "slug": "thrifty",
+    "logo": "logo.png",
+    "name": "Thrifty",
+    "description": "Thrifty is a simple self-hosted budgeting and expense tracker for households. Track spending across multiple users without accounts or passwords — the app itself has no login system of any kind, so this template puts a Caddy proxy in front of the UI and API and protects it with HTTP Basic Auth instead.",
+    "tags": [
+      "Budgeting",
+      "Personal Finance",
+      "Self-Hosted",
+      "Household"
     ]
   },
   {
@@ -8721,6 +9784,18 @@
     ]
   },
   {
+    "slug": "tradetally",
+    "logo": "logo.png",
+    "name": "TradeTally",
+    "description": "TradeTally is an advanced trade tracking and analytics platform for active traders — a self-hosted alternative to TraderVue with broker auto-sync, behavioral analytics, a trading journal, and public trade sharing.",
+    "tags": [
+      "Finance",
+      "Trading",
+      "Analytics",
+      "Self-Hosted"
+    ]
+  },
+  {
     "slug": "traduora",
     "logo": "logo.png",
     "name": "Traduora",
@@ -8755,6 +9830,17 @@
       "Self-Hosted",
       "Productivity",
       "Project Management"
+    ]
+  },
+  {
+    "slug": "trailarr",
+    "logo": "logo.png",
+    "name": "Trailarr",
+    "description": "Trailarr is a self-hosted application to automatically download and manage trailers for your media libraries. It integrates with Radarr and Sonarr to discover your movie and TV collections, detects existing trailers to skip duplicates, and saves new trailers next to your media using Plex-compatible naming conventions that also work with Emby and Jellyfin. Custom profiles let you control trailer quality, format, and processing options, while a built-in web UI lets you browse your library and manage trailers directly. Trailarr supports multiple Radarr, Sonarr, and Plex instances and handles video processing via yt-dlp and FFmpeg.",
+    "tags": [
+      "Media",
+      "Automation",
+      "Self-Hosted"
     ]
   },
   {
@@ -8915,6 +10001,17 @@
       "Redis",
       "Open Source",
       "Self-hosted"
+    ]
+  },
+  {
+    "slug": "tymeslot",
+    "logo": "logo.png",
+    "name": "Tymeslot",
+    "description": "Tymeslot is an open-source meeting scheduling platform built with Elixir/Phoenix LiveView — a self-hosted alternative to Calendly with booking pages, availability rules, and calendar integrations.",
+    "tags": [
+      "Scheduling",
+      "Productivity",
+      "Self-Hosted"
     ]
   },
   {
@@ -9109,7 +10206,7 @@
     "slug": "usesend",
     "logo": "logo.png",
     "name": "Usesend",
-    "description": "Usesend is a self-hosted email marketing and transactional email platform that gives you complete control over your email infrastructure. It provides a modern, user-friendly interface for creating, sending, and tracking email campaigns, newsletters, and transactional emails. Usesend features advanced segmentation, email automation, template management, analytics, and subscriber management. Built with Next.js and powered by PostgreSQL, Redis, and MinIO for reliable storage, it offers enterprise-grade features without vendor lock-in or usage-based pricing. Usesend supports GitHub OAuth for authentication and includes API rate limiting and SMTP configuration for sending emails. Perfect for businesses and developers who want full ownership of their email marketing infrastructure.",
+    "description": "Usesend is a self-hosted email marketing and transactional email platform that gives you complete control over your email infrastructure. It provides a modern, user-friendly interface for creating, sending, and tracking email campaigns, newsletters, and transactional emails. Usesend features advanced segmentation, email automation, template management, analytics, and subscriber management. Built with Next.js and powered by PostgreSQL, Redis, and RustFS for reliable storage, it offers enterprise-grade features without vendor lock-in or usage-based pricing. Usesend supports GitHub OAuth for authentication and includes API rate limiting and SMTP configuration for sending emails. Perfect for businesses and developers who want full ownership of their email marketing infrastructure.",
     "tags": [
       "Email Marketing",
       "Newsletter",
@@ -9225,6 +10322,20 @@
     "tags": [
       "Developer Tools",
       "Code Hosting"
+    ]
+  },
+  {
+    "slug": "wacrm",
+    "logo": "logo.svg",
+    "name": "wacrm",
+    "description": "wacrm is an open-source, self-hosted CRM built on the official WhatsApp Business API. It gives a team a shared inbox for one WhatsApp number, contacts with tags and custom fields, Kanban sales pipelines linked to conversations, Meta-approved broadcast campaigns, and a no-code automation builder. A bring-your-own-key AI assistant can draft replies or answer from a knowledge base, and a public REST API plus an MCP server let you build on top of it. All data lives in your own Supabase project, so there is no per-seat fee and no vendor lock-in.",
+    "tags": [
+      "CRM",
+      "WhatsApp",
+      "Messaging",
+      "Customer Support",
+      "Self-Hosted",
+      "Sales"
     ]
   },
   {
@@ -9389,6 +10500,18 @@
     ]
   },
   {
+    "slug": "webhook-site",
+    "logo": "logo.png",
+    "name": "webhook.site",
+    "description": "webhook.site gives you a unique, random URL that collects every HTTP request sent to it (headers, body, query string) and displays them instantly, so you can inspect webhooks, HTTP clients, emails and API requests without writing any code. It's a self-hostable version of the popular webhook.site testing tool.",
+    "tags": [
+      "Webhooks",
+      "API Testing",
+      "Developer Tools",
+      "Open Source"
+    ]
+  },
+  {
     "slug": "weblate",
     "logo": "logo.png",
     "name": "Weblate",
@@ -9545,6 +10668,17 @@
     ]
   },
   {
+    "slug": "workout-tracker",
+    "logo": "logo.png",
+    "name": "Workout Tracker",
+    "description": "Workout Tracker is a self-hosted fitness tracking app geared towards running and other GPX-based activities. Upload workouts, view them on a map with route segments and elevation, track statistics and personal records, and keep a heatmap of everywhere you've been.",
+    "tags": [
+      "Fitness",
+      "Self-Hosted",
+      "Tracking"
+    ]
+  },
+  {
     "slug": "wp-autoflow",
     "logo": "logo.svg",
     "name": "WP AutoFlow",
@@ -9665,6 +10799,21 @@
       "Data Science",
       "ERP",
       "CRM"
+    ]
+  },
+  {
+    "slug": "yourdrive",
+    "logo": "logo.png",
+    "name": "yourdrive",
+    "description": "yourdrive is a self-hosted file manager that works like Google Drive, on your own object storage. Upload, organize into folders, preview, search, share and restore files from Trash, with a Media timeline for every photo and video. Files stay in your own bucket on AWS S3, Azure Blob, Cloudflare R2, Wasabi or any S3-compatible server. It also works as a network drive over WebDAV, and supports single sign-on (OIDC) and two-step sign-in. Free for up to 3 users; a Team license covers up to 25 users and adds shared folders, shared link passwords and expiry, upload requests and storage limits per user.",
+    "tags": [
+      "File Manager",
+      "Cloud Storage",
+      "File Sharing",
+      "Photos",
+      "S3",
+      "WebDAV",
+      "Google Drive Alternative"
     ]
   },
   {
