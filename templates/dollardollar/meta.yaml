@@ -1,0 +1,36 @@
+name: DollarDollar
+description: DollarDollar (FinPal) is a self-hosted, open-source personal
+  finance management platform. It provides multi-currency expense tracking,
+  flexible bill-splitting, budget management with notifications, investment
+  portfolio tracking, SimpleFin account synchronisation, and OIDC authentication
+  — all with complete data privacy because your financial data never leaves your
+  own server.
+instructions: After deployment, open your service URL, register your account,
+  and start adding expenses and categories. To disable public sign-ups once set
+  up, set DISABLE_SIGNUPS=True and redeploy.
+changeLog:
+  - date: 2026-06-24
+    description: Initial release (v4.4)
+links:
+  - label: GitHub
+    url: https://github.com/harung1993/dollardollar
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: dollardollar
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: harung43/dollardollar:v4.4
+tags:
+  - Finance
+  - Expense Tracking
+  - Budgeting
+  - Self-hosted
+  - Personal Finance

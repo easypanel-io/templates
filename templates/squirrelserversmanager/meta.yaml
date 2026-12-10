@@ -1,0 +1,55 @@
+name: Squirrel Servers Manager
+description: Squirrel Servers Manager (SSM) is a user-friendly, UI/UX-focused
+  server and configuration management tool. It lets you connect to remote
+  servers over SSH, manage Docker containers and Compose stacks, execute Ansible
+  playbooks, and monitor server health — all from a single web interface. SSM
+  includes a built-in Prometheus instance for metrics collection, a Redis cache,
+  and a MongoDB database for persistent storage. The architecture is a
+  multi-service deployment consisting of an Nginx proxy, a Node.js API server, a
+  React client, and supporting services.
+instructions: After deployment, open the web UI. The default admin account is
+  created on first access. Connect your remote servers using SSH credentials in
+  the Devices section. Use the Playbooks section to run Ansible tasks and the
+  Containers section to manage Docker workloads on connected servers.
+changeLog:
+  - date: 2026-06-29
+    description: first release
+links:
+  - label: Website
+    url: https://squirrelserversmanager.io
+  - label: Github
+    url: https://github.com/SquirrelCorporation/SquirrelServersManager
+schema:
+  type: object
+  required:
+    - appServiceName
+    - proxyServiceImage
+    - serverServiceImage
+    - clientServiceImage
+    - prometheusServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: squirrelserversmanager
+    proxyServiceImage:
+      type: string
+      title: Proxy Service Image
+      default: ghcr.io/squirrelcorporation/squirrelserversmanager-proxy:v0.5.2
+    serverServiceImage:
+      type: string
+      title: Server Service Image
+      default: ghcr.io/squirrelcorporation/squirrelserversmanager-server:v0.5.2
+    clientServiceImage:
+      type: string
+      title: Client Service Image
+      default: ghcr.io/squirrelcorporation/squirrelserversmanager-client:v0.5.2
+    prometheusServiceImage:
+      type: string
+      title: Prometheus Service Image
+      default: ghcr.io/squirrelcorporation/squirrelserversmanager-prometheus:v0.5.2
+tags:
+  - Server Management
+  - DevOps
+  - Monitoring
+  - Self-Hosted

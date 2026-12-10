@@ -1,0 +1,43 @@
+name: Instatic
+description: Instatic is a self-hosted CMS with an integrated visual canvas
+  editor. Design pages, reusable components, and content models in one Bun
+  server backed by SQLite, then publish plain semantic HTML and compact CSS with
+  no builder runtime shipped to visitors.
+instructions: Open the app URL and the first visit walks you through creating
+  your site and owner account — there is no separate signup page, so do this
+  before sharing the URL with anyone else. Everything (database, uploads, and
+  published output) is stored on the persistent volume, so back it up if the
+  site matters.
+changeLog:
+  - date: 2026-07-20
+    description: first release
+  - date: 2026-11-06
+    description: Version bumped to 0.0.21
+links:
+  - label: Website
+    url: https://instatic.com
+  - label: GitHub
+    url: https://github.com/corebunch/instatic
+  - label: Documentation
+    url: https://github.com/corebunch/instatic/tree/main/docs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: instatic
+    appServiceImage:
+      type: string
+      title: App Service Image
+      description: The published image only targets linux/amd64. On an arm64 host you
+        will need to build the image from source instead.
+      default: ghcr.io/corebunch/instatic:0.0.21
+tags:
+  - CMS
+  - Website Builder
+  - Self-Hosted
+  - No-Code

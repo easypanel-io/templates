@@ -1,0 +1,41 @@
+name: Frappe HR
+description: Frappe HR is an open-source HR and payroll software built on the
+  Frappe framework and ERPNext. It covers the full employee lifecycle, from
+  onboarding, attendance, leave and shift management to expense claims,
+  performance appraisals, recruitment and payroll with salary structures and
+  taxation. It includes a mobile-friendly PWA for employees to check in, apply
+  for leave and submit expense claims.
+instructions: The first start creates the site and takes a few minutes. Open
+  /login and sign in as Administrator with the ADMIN_PASSWORD from the backend
+  service environment, then complete the setup wizard. The employee app at /hrms
+  only works for users linked to an employee record.
+changeLog:
+  - date: 2026-11-11
+    description: First release
+links:
+  - label: Website
+    url: https://frappe.io/hr
+  - label: Documentation
+    url: https://docs.frappe.io/hr
+  - label: Github
+    url: https://github.com/frappe/hrms
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: frappe-hr
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/frappe/hrms:v15.64.8
+tags:
+  - HR
+  - Payroll
+  - Human Resources
+  - ERP
+  - Frappe

@@ -1,13 +1,11 @@
 name: Squidex
-description:
-  Squidex is an open-source, headless CMS designed for seamless content
-  management across multiple platforms. It provides a real-time GraphQL API,
-  fine-grained permissions, and a flexible workflow for content collaboration.
-  Squidex supports event sourcing and integrates well with modern applications,
-  ensuring a structured and efficient content distribution.
-instructions:
-  If you do not choose any identity provider, you can register a user when you
-  go to the browser.
+description: Squidex is an open-source, headless CMS designed for seamless
+  content management across multiple platforms. It provides a real-time GraphQL
+  API, fine-grained permissions, and a flexible workflow for content
+  collaboration. Squidex supports event sourcing and integrates well with modern
+  applications, ensuring a structured and efficient content distribution.
+instructions: If you do not choose any identity provider, you can register a
+  user when you go to the browser.
 changeLog:
   - date: 2025-01-29
     description: Template Release
@@ -15,14 +13,13 @@ changeLog:
     description: Version bumped to 7.21.0
   - date: 2026-05-07
     description: Version bumped to 7.23.0
+  - date: 2026-11-09
+    description: Version bumped to 7.24.0
 links:
   - label: Documentation
     url: https://docs.squidex.io/
   - label: Github
     url: https://github.com/Squidex/squidex
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -36,7 +33,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: squidex/squidex:7.23.0
+      default: squidex/squidex:7.24.0
     adminEmailAddress:
       type: string
       title: Admin Email Address
@@ -66,29 +63,6 @@ schema:
     microsoftClientSecret:
       type: string
       title: Microsoft Client Secret
-benefits:
-  - title: Headless CMS
-    description:
-      Squidex provides a robust headless content management system with a
-      flexible API-first approach.
-  - title: Real-Time Collaboration
-    description:
-      Enable teams to collaborate with real-time content updates and workflows.
-  - title: Multi-Platform Support
-    description: Deliver content seamlessly across web, mobile, and IoT devices.
-features:
-  - title: GraphQL & REST API
-    description:
-      Easily fetch content using Squidex's powerful GraphQL or REST API.
-  - title: Version Control & History
-    description:
-      Track content changes with built-in version control and rollback options.
-  - title: Permissions & Roles
-    description:
-      Define granular user roles and permissions for secure content management.
-  - title: Event Sourcing
-    description:
-      Benefit from a scalable event-driven architecture for data consistency.
 
 tags:
   - Headless CMS
