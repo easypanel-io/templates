@@ -1,21 +1,20 @@
 name: Typebot
-description:
-  Typebot is an innovative app designed to revolutionize the way you collect
-  information. It allows you to build advanced chatbots visually, using powerful
-  blocks to create unique chat experiences. You can embed these chatbots
-  anywhere on your web or mobile apps and start collecting results instantly.
-  Typebot is designed to replace your old school forms with chatbots, leading to
-  an increase in customer satisfaction, retention, and a threefold increase in
-  your conversion rate compared to traditional forms. With Typebot, you can
-  easily drag and drop blocks to create your app, and even add custom code for
-  your specific needs. It also offers native integration blocks and instructions
-  on how to embed the chatbot on various platforms. One of the main advantages
-  of Typebot is its real-time data collection feature, ensuring that you won't
-  lose any valuable data. It also offers many more powerful features such as
-  hidden fields, team collaboration, linking to sub chatbots, custom code,
-  custom domains, and folder management. Typebot is loved by teams and creators
-  from all around the world for its intelligent features and drag-and-drop
-  simplicity.
+description: Typebot is an innovative app designed to revolutionize the way you
+  collect information. It allows you to build advanced chatbots visually, using
+  powerful blocks to create unique chat experiences. You can embed these
+  chatbots anywhere on your web or mobile apps and start collecting results
+  instantly. Typebot is designed to replace your old school forms with chatbots,
+  leading to an increase in customer satisfaction, retention, and a threefold
+  increase in your conversion rate compared to traditional forms. With Typebot,
+  you can easily drag and drop blocks to create your app, and even add custom
+  code for your specific needs. It also offers native integration blocks and
+  instructions on how to embed the chatbot on various platforms. One of the main
+  advantages of Typebot is its real-time data collection feature, ensuring that
+  you won't lose any valuable data. It also offers many more powerful features
+  such as hidden fields, team collaboration, linking to sub chatbots, custom
+  code, custom domains, and folder management. Typebot is loved by teams and
+  creators from all around the world for its intelligent features and
+  drag-and-drop simplicity.
 instructions: Please configure at least one OAuth provider for authentication.
 changeLog:
   - date: 2023-02-27
@@ -34,6 +33,8 @@ changeLog:
     description: Version bumped to 3.14.2
   - date: 2026-02-24
     description: Version bumped to 3.15.2
+  - date: 2026-11-10
+    description: Version bumped to 3.19.1
 links:
   - label: Website
     url: https://typebot.io
@@ -41,15 +42,6 @@ links:
     url: https://docs.typebot.io/
   - label: Github
     url: https://github.com/baptisteArno/typebot.io/
-contributors:
-  - name: Supernova3339
-    url: https://github.com/Supernova3339
-  - name: Berk Sümbül
-    url: https://berksmbl.com
-  - name: Alan Frigo
-    url: https://github.com/alanfrigo
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -65,11 +57,11 @@ schema:
     builderServiceImage:
       type: string
       title: Builder Service Image
-      default: baptistearno/typebot-builder:3.15.2
+      default: baptistearno/typebot-builder:3.19.1
     viewerServiceImage:
       type: string
       title: Viewer Service Image
-      default: baptistearno/typebot-viewer:3.15.2
+      default: baptistearno/typebot-viewer:3.19.1
     adminEmail:
       type: string
       title: Admin Email
@@ -95,44 +87,6 @@ schema:
       title: Google OAuth Client Secret (Optional)
       default: ""
       description: Google OAuth Client Secret for authentication
-benefits:
-  - title: Build advanced chatbots visually
-    description:
-      Typebot gives you powerful blocks to create unique chat experiences. Embed
-      them anywhere on your web/mobile apps and start collecting results like
-      magic.
-  - title: Replace your old school forms with chatbots
-    description:
-      Typebot is a better way to ask for information. It leads to an increase in
-      customer satisfaction and retention and multiply by 3 your conversion rate
-      compared to classical forms.
-features:
-  - title: Easy building experience
-    description:
-      All you have to do is drag and drop blocks to create your app. Even if you
-      have custom needs, you can always add custom code.
-  - title: Embed it in a click
-    description:
-      Embedding your typebot in your applications is a walk in the park. Typebot
-      gives you several step-by-step platform-specific instructions. Your
-      typebot will always feel 'native'.
-  - title: Integrate with any platform
-    description:
-      Typebot offers several native integrations blocks as well as instructions
-      on how to embed typebot on particular platforms.
-  - title: Collect results in real-time
-    description:
-      One of the main advantages of a chat application is that you collect the
-      user's responses on each question. You won't lose any valuable data.
-  - title: And many more features
-    description:
-      Typebot makes form building easy and comes with powerful features like
-      hidden fields, team collaboration, link to sub typebots, custom code,
-      custom domain, and folder management.
-  - title: OAuth Authentication
-    description:
-      Support for multiple OAuth providers including GitHub and Google for
-      secure user authentication and easy login management.
 tags:
   - Chat
   - Forms

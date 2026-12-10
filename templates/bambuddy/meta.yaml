@@ -23,6 +23,8 @@ instructions: >-
 changeLog:
   - date: "2026-06-01"
     description: Initial template release for BamBuddy v0.2.4.4
+  - date: 2026-11-06
+    description: Version bumped to 1.3.0
 
 links:
   - label: Website
@@ -31,10 +33,6 @@ links:
     url: https://github.com/maziggy/bambuddy
   - label: Documentation
     url: https://github.com/maziggy/bambuddy/wiki
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -49,52 +47,12 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/maziggy/bambuddy:0.2.4.4
+      default: ghcr.io/maziggy/bambuddy:1.3.0
     timezone:
       type: string
       title: Timezone
       default: UTC
       description: Container timezone (e.g. Europe/Berlin, America/New_York)
-
-benefits:
-  - title: Cloud-Free Printer Control
-    description:
-      Manage your Bambu Lab printers entirely on your local network with no
-      cloud dependency, using Bambu Lab's Developer Mode API.
-  - title: Full Print Lifecycle Management
-    description:
-      Archive every print with a 3D preview, re-print with AMS filament
-      remapping, edit timelapses, and track spool usage and costs.
-  - title: Advanced Automation
-    description:
-      Schedule prints, dispatch jobs across multiple printers, auto power-off
-      via smart plugs, and receive HMS error alerts and notifications.
-  - title: Server-Side Slicing
-    description:
-      Slice STL and 3MF files directly in BamBuddy without needing the
-      OrcaSlicer desktop app on every machine.
-
-features:
-  - title: Real-Time Monitoring
-    description:
-      Live printer status, live camera streams, build plate detection, and HMS
-      error alerts for all connected printers.
-  - title: Print Archive & 3D Preview
-    description:
-      Every completed print is archived with a Three.js 3D preview, timelapse
-      video, and full metadata for easy reference and re-printing.
-  - title: Spool & Inventory Tracking
-    description:
-      Track filament spools with usage analytics, remaining weight estimates,
-      and per-print cost accounting.
-  - title: Multi-Printer Dispatch
-    description:
-      Queue and dispatch print jobs across multiple printers with AMS filament
-      mapping and scheduling support.
-  - title: SQLite or PostgreSQL
-    description:
-      Ships with SQLite for zero-config deployments; optionally connect an
-      external PostgreSQL database for larger setups.
 
 tags:
   - 3D Printing

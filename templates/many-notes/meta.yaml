@@ -1,9 +1,8 @@
 name: Many Notes
-description:
-  Many Notes is a Markdown note-taking web application designed for simplicity.
-  Create or import vaults and organize your thoughts right away. It uses a
-  database to power features like search, links, backlinks and tags, but your
-  files are also saved to the filesystem as plain Markdown, giving you full
+description: Many Notes is a Markdown note-taking web application designed for
+  simplicity. Create or import vaults and organize your thoughts right away. It
+  uses a database to power features like search, links, backlinks and tags, but
+  your files are also saved to the filesystem as plain Markdown, giving you full
   control over your vault structure. Supports multiple users, multiple vaults
   per user, vault collaboration, an advanced Markdown editor with automatic
   saving, PDF export, and OAuth login.
@@ -16,6 +15,8 @@ instructions: >-
 changeLog:
   - date: 2026-07-30
     description: first release
+  - date: 2026-11-09
+    description: Version bumped to 0.18
 links:
   - label: Website
     url: https://many-notes.com
@@ -23,9 +24,6 @@ links:
     url: https://github.com/brufdev/many-notes
   - label: Documentation
     url: https://github.com/brufdev/many-notes/blob/main/docs
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -39,24 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: brufdev/many-notes:0.16
-benefits:
-  - title: Files You Own
-    description:
-      Notes are saved as plain Markdown files, not locked in a database
-  - title: Multiple Vaults
-    description: Organize notes into as many separate vaults as you need
-  - title: Self-Hosted
-    description: Keep every note on your own server, with no cloud dependency
-features:
-  - title: Advanced Markdown Editor
-    description: Fast writing with automatic saving, no save button required
-  - title: Links, Backlinks and Tags
-    description: Connect related notes and navigate between them instantly
-  - title: Fast Search
-    description: Typo-tolerant full-text search across every vault
-  - title: Vault Collaboration
-    description: Invite other users to access and edit shared vaults
+      default: brufdev/many-notes:0.18
 tags:
   - Notes
   - Productivity
