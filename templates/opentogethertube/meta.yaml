@@ -1,0 +1,41 @@
+name: OpenTogetherTube
+description: OpenTogetherTube lets you watch videos with friends in perfectly
+  synchronized playback, with an optional voting system and no sign-up required
+  to join a room. The open-source spiritual successor to TogetherTube.
+instructions: >-
+  Open your domain and click "Create Room" to start watching together — no
+  account is required for viewers. Set a YouTube API key below if you want to
+  add YouTube videos to the queue; without one, other supported sources (direct
+  video links, Vimeo, and more) still work.
+changeLog:
+  - date: 2026-09-02
+    description: first release
+links:
+  - label: Website
+    url: https://opentogethertube.com
+  - label: GitHub
+    url: https://github.com/dyc3/opentogethertube
+  - label: Documentation
+    url: https://github.com/dyc3/opentogethertube/blob/master/docs/how-to-deploy.md
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: opentogethertube
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: dyc3/opentogethertube:v0.15.0
+    youtubeApiKey:
+      type: string
+      title: YouTube API Key
+      description: Optional. Required to queue YouTube videos.
+tags:
+  - Media
+  - Video
+  - Self-Hosted

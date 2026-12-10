@@ -1,9 +1,8 @@
 name: AzuraCast
-description:
-  AzuraCast is a free, open-source web radio management suite. Built for radio
-  station managers and DJs, it provides everything you need to start and manage
-  a successful web radio station, from playlist automation to live streaming
-  capabilities, listener statistics, and more.
+description: AzuraCast is a free, open-source web radio management suite. Built
+  for radio station managers and DJs, it provides everything you need to start
+  and manage a successful web radio station, from playlist automation to live
+  streaming capabilities, listener statistics, and more.
 
 instructions: null
 
@@ -13,17 +12,15 @@ changeLog:
   - date: 2024-12-24
     description: Updated version to 0.23.2
   - date: 2026-04-29
-    description: Updated version to 0.23.6  
+    description: Updated version to 0.23.6
+  - date: 2026-11-06
+    description: Version bumped to 0.24.0
 
 links:
   - label: Documentation
     url: https://docs.azuracast.com/
   - label: Github
     url: https://github.com/AzuraCast/AzuraCast
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -39,38 +36,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/azuracast/azuracast:0.23.6
+      default: ghcr.io/azuracast/azuracast:0.24.0
     appServicePort:
       type: string
       title: App Service Port
       default: "2022"
-
-benefits:
-  - title: Complete Radio Management
-    description:
-      Everything you need to run a web radio station in one comprehensive
-      package.
-  - title: Web-Based Interface
-    description:
-      Manage your station from anywhere with an intuitive web-based dashboard.
-  - title: Advanced Features
-    description:
-      Includes playlist automation, live streaming, statistics, and more.
-
-features:
-  - title: Playlist Management
-    description: Create and manage playlists with smart rotation and scheduling.
-  - title: Live Streaming
-    description:
-      Support for live DJs with seamless transitions between automated and live
-      content.
-  - title: Statistics & Analytics
-    description:
-      Detailed listener statistics and analytics to track your station's
-      performance.
-  - title: Multi-Station Support
-    description:
-      Host multiple radio stations from a single AzuraCast installation.
 
 tags:
   - Radio
