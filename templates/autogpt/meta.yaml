@@ -1,0 +1,55 @@
+name: AutoGPT
+description: AutoGPT gives you a team of AI experts for research, content, sales
+  and operations, coordinated by Otto, your head of AI. This template runs the
+  official single-container image, which bundles the web app, APIs and workers
+  with PostgreSQL, RabbitMQ, Valkey and FalkorDB.
+instructions: The first start runs database migrations and takes several
+  minutes; don't stop or redeploy the service during that time. Only the admin
+  email set below can sign up, and AutoGPT does not verify it, so sign up with
+  it as soon as AutoGPT opens. Then run `autogpt-admin promote <your email>` in
+  the service's console, and sign out and back in to get the administrator role.
+  To close signup, set AUTH_ALLOW_NEW_ACCOUNTS=false in the Environment tab and
+  deploy again. AutoGPT uses about 9 GB of memory once running. Chat needs an
+  OpenRouter API key and memory also needs an OpenAI API key; the documentation
+  covers other providers.
+changeLog:
+  - date: 2026-12-03
+    description: First release
+links:
+  - label: Website
+    url: https://agpt.co
+  - label: Documentation
+    url: https://agpt.co/docs/platform/self-hosting/single-container
+  - label: Github
+    url: https://github.com/Significant-Gravitas/AutoGPT
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - adminEmail
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: autogpt
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: significantgravitas/autogpt:v0.12.2
+    adminEmail:
+      type: string
+      title: Admin Email
+      description: Only this email address can sign up.
+    openrouterApiKey:
+      type: string
+      title: OpenRouter API Key
+      description: Optional. Used for chat and memory extraction.
+    openaiApiKey:
+      type: string
+      title: OpenAI API Key
+      description: Optional. Used for memory embeddings.
+tags:
+  - AI
+  - Automation
+  - Productivity
