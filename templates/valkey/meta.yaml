@@ -1,0 +1,47 @@
+name: Valkey
+description: Valkey is an open source, high-performance key/value datastore. It
+  started as a fork of Redis and is backed by the Linux Foundation under the BSD
+  license. It works with existing Redis clients and can be used as a cache, a
+  message queue or a primary database.
+
+instructions: Other services in the same project can connect on port 6379, using
+  the project name and service name joined by an underscore as the host (for
+  example myproject_valkey). The password is the VALKEY_PASSWORD value in the
+  service's Environment tab. To open a shell, run `valkey-cli -a
+  "$VALKEY_PASSWORD"` in the service console. The port is not exposed to the
+  internet by default.
+
+changeLog:
+  - date: 2026-12-03
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://valkey.io/
+  - label: Documentation
+    url: https://valkey.io/docs/
+  - label: Docker Hub
+    url: https://hub.docker.com/r/valkey/valkey
+  - label: Github
+    url: https://github.com/valkey-io/valkey
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: valkey
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: valkey/valkey:9.2.1
+
+tags:
+  - Database
+  - Cache
+  - Key-Value Store
+  - In-Memory
