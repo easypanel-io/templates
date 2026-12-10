@@ -1,17 +1,15 @@
 name: Shelf
-description:
-  Shelf.nu is an open-source asset management platform designed to help
-  organizations track and manage their physical assets efficiently. It provides
-  features for asset tracking, inventory management, check-in/check-out
+description: Shelf.nu is an open-source asset management platform designed to
+  help organizations track and manage their physical assets efficiently. It
+  provides features for asset tracking, inventory management, check-in/check-out
   functionality, and reporting. The platform includes location tracking with
   maps, user management, and email notifications for asset-related activities.
 
-instructions:
-  Shelf.nu requires a Supabase project for file storage and authentication.
-  Before deploying, create a free project at supabase.com, then copy your
-  Project URL, anon public key, and service role key from Project Settings >
-  API. The app will refuse to start if any of the three Supabase fields are left
-  blank.
+instructions: Shelf.nu requires a Supabase project for file storage and
+  authentication. Before deploying, create a free project at supabase.com, then
+  copy your Project URL, anon public key, and service role key from Project
+  Settings > API. The app will refuse to start if any of the three Supabase
+  fields are left blank.
 
 changeLog:
   - date: 2025-06-17
@@ -19,9 +17,8 @@ changeLog:
   - date: 2026-02-24
     description: Version bumped to main-e54458e
   - date: 2026-06-01
-    description:
-      Fix DATABASE_URL (wrong pgbouncer port), make Supabase fields required,
-      bump image to 1.20.2
+    description: Fix DATABASE_URL (wrong pgbouncer port), make Supabase fields
+      required, bump image to 1.20.2
 links:
   - label: Documentation
     url: https://docs.shelf.nu/
@@ -29,10 +26,6 @@ links:
     url: https://github.com/shelf-nu/shelf.nu
   - label: Website
     url: https://www.shelf.nu
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 
 schema:
   type: object
@@ -66,8 +59,7 @@ schema:
       type: string
       title: Supabase URL
       default: ""
-      description:
-        Your Supabase instance URL (e.g., https://yourproject.supabase.co)
+      description: Your Supabase instance URL (e.g., https://yourproject.supabase.co)
     maptilerToken:
       type: string
       title: MapTiler Token
@@ -87,49 +79,12 @@ schema:
       type: string
       title: SMTP From Address
       default: ""
-      description:
-        Email address to use as sender (e.g., "Support"
-        <support@yourdomain.com>)
+      description: Email address to use as sender (e.g., "Support" <support@yourdomain.com>)
     smtpPassword:
       type: string
       title: SMTP Password
       default: ""
       description: SMTP password for email authentication
-
-benefits:
-  - title: Asset Management
-    description:
-      Comprehensive asset tracking and management system with check-in/check-out
-      functionality.
-  - title: Location Tracking
-    description:
-      Built-in mapping and location tracking features for physical asset
-      management.
-  - title: User Management
-    description:
-      Multi-user support with role-based access control and team collaboration
-      features.
-  - title: Email Notifications
-    description:
-      Automated email notifications for asset activities and important updates.
-
-features:
-  - title: Asset Tracking
-    description:
-      Track physical assets with detailed information, photos, and status
-      updates.
-  - title: Check-in/Check-out
-    description:
-      Manage asset assignments and returns with automated tracking and
-      notifications.
-  - title: Reporting
-    description:
-      Generate reports on asset utilization, location history, and inventory
-      status.
-  - title: Integration Ready
-    description:
-      Built-in Supabase integration for authentication and additional cloud
-      services.
 
 tags:
   - Asset Management
