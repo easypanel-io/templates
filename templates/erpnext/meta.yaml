@@ -1,16 +1,14 @@
 name: ERPNext
-description:
-  ERPNext is an open-source ERP built on the Frappe framework. It runs the core
-  operations of a business in one system, including accounting, invoicing,
-  purchasing, sales, inventory, manufacturing, projects, CRM and assets, with
-  reports, workflows and role based permissions that can be customized without
-  writing code.
+description: ERPNext is an open-source ERP built on the Frappe framework. It
+  runs the core operations of a business in one system, including accounting,
+  invoicing, purchasing, sales, inventory, manufacturing, projects, CRM and
+  assets, with reports, workflows and role based permissions that can be
+  customized without writing code.
 
-instructions:
-  The first start creates the site and takes a few minutes, so wait until the
-  backend service logs stop. Then open /login and sign in as Administrator with
-  the ADMIN_PASSWORD from the backend service environment, and complete the
-  setup wizard to create your company.
+instructions: The first start creates the site and takes a few minutes, so wait
+  until the backend service logs stop. Then open /login and sign in as
+  Administrator with the ADMIN_PASSWORD from the backend service environment,
+  and complete the setup wizard to create your company.
 
 changeLog:
   - date: 2026-12-07
@@ -23,10 +21,6 @@ links:
     url: https://docs.frappe.io/erpnext
   - label: Github
     url: https://github.com/frappe/erpnext
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 
 schema:
   type: object
@@ -42,36 +36,6 @@ schema:
       type: string
       title: App Service Image
       default: frappe/erpnext:v16.62.0
-
-benefits:
-  - title: One System for the Business
-    description:
-      Accounts, stock, sales, buying and manufacturing share the same data, so
-      there is nothing to sync between tools.
-  - title: Customizable
-    description:
-      Add custom fields, forms, print formats and workflows from the browser.
-  - title: Open Source
-    description:
-      Self-host ERPNext under the GPLv3 license with no per-user fees.
-
-features:
-  - title: Accounting
-    description:
-      General ledger, invoicing, payments, taxes, budgets and financial
-      statements for multiple companies and currencies.
-  - title: Inventory
-    description:
-      Warehouses, batches, serial numbers, stock valuation and reorder levels.
-  - title: Sales and Purchasing
-    description:
-      Quotations, sales and purchase orders, delivery notes and supplier
-      management.
-  - title: Manufacturing
-    description:
-      Bills of materials, work orders, production planning and job cards.
-  - title: Projects and CRM
-    description: Tasks, timesheets, leads, opportunities and customer records.
 
 tags:
   - ERP
