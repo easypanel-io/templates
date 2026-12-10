@@ -1,14 +1,12 @@
 name: InsForge
-description:
-  InsForge is an open-source backend platform built for AI coding agents. It
-  gives an agent everything a full-stack app needs behind one API, including a
-  Postgres database with a REST layer, authentication, file storage, edge
-  functions, realtime and an AI model gateway, and exposes it through an MCP
-  server so tools like Claude Code, Cursor and Codex can create tables, deploy
-  functions and wire up auth on their own.
+description: InsForge is an open-source backend platform built for AI coding
+  agents. It gives an agent everything a full-stack app needs behind one API,
+  including a Postgres database with a REST layer, authentication, file storage,
+  edge functions, realtime and an AI model gateway, and exposes it through an
+  MCP server so tools like Claude Code, Cursor and Codex can create tables,
+  deploy functions and wire up auth on their own.
 
-instructions:
-  Open the domain and sign in with the username admin and the
+instructions: Open the domain and sign in with the username admin and the
   ROOT_ADMIN_PASSWORD from the app service environment. The first start runs the
   database migrations, so give it a minute. The ACCESS_API_KEY and
   ACCESS_ANON_KEY in the same environment are the keys for the CLI, SDKs and the
@@ -27,10 +25,6 @@ links:
   - label: Github
     url: https://github.com/InsForge/InsForge
 
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
-
 schema:
   type: object
   required:
@@ -45,32 +39,6 @@ schema:
       type: string
       title: App Service Image
       default: ghcr.io/insforge/insforge-oss:v2.3.5
-
-benefits:
-  - title: Backend for Agents
-    description:
-      Coding agents can set up the database, auth and storage of an app through
-      the MCP server instead of you doing it by hand.
-  - title: Postgres Underneath
-    description:
-      Your data sits in a regular Postgres database with row level security, so
-      you can query it directly at any time.
-  - title: Self-Hosted
-    description: Run it on your own server under the Apache 2.0 license.
-
-features:
-  - title: Database and REST API
-    description: Postgres with an auto-generated REST API through PostgREST.
-  - title: Authentication
-    description:
-      Email and password sign-in plus OAuth with Google, GitHub, Discord,
-      Microsoft and others.
-  - title: Storage
-    description: File buckets on a local volume or any S3 compatible service.
-  - title: Edge Functions
-    description: Serverless functions that run on a Deno runtime.
-  - title: AI Gateway
-    description: One API for chat and image models from several providers.
 
 tags:
   - Backend
