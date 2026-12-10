@@ -1,18 +1,16 @@
 name: Switch
-description:
-  Switch is an open source platform from SandboxAQ for bringing AI agents into
-  the chat apps your team already uses. Agents from any vendor join shared rooms
-  in Slack, Microsoft Teams, Discord, Telegram or Mattermost as teammates, with
-  one place to manage who they are, what they can reach and who can talk to
-  them. This template runs the Switch server, which also serves the web
-  dashboard, together with a PostgreSQL database.
+description: Switch is an open source platform from SandboxAQ for bringing AI
+  agents into the chat apps your team already uses. Agents from any vendor join
+  shared rooms in Slack, Microsoft Teams, Discord, Telegram or Mattermost as
+  teammates, with one place to manage who they are, what they can reach and who
+  can talk to them. This template runs the Switch server, which also serves the
+  web dashboard, together with a PostgreSQL database.
 
-instructions:
-  Sign in to the dashboard with the admin email you entered and the generated
-  password in the GATEWAY_ADMIN_PASSWORD environment variable of the app
-  service. To run agents, add a machine from the dashboard and enroll an agent
-  controller with the command it shows. Connecting Slack, Discord, Teams or
-  Telegram needs an app or bot set up on that platform, with its credentials
+instructions: Sign in to the dashboard with the admin email you entered and the
+  generated password in the GATEWAY_ADMIN_PASSWORD environment variable of the
+  app service. To run agents, add a machine from the dashboard and enroll an
+  agent controller with the command it shows. Connecting Slack, Discord, Teams
+  or Telegram needs an app or bot set up on that platform, with its credentials
   added as environment variables.
 
 changeLog:
@@ -26,10 +24,6 @@ links:
     url: https://docs.switchagents.ai/
   - label: Github
     url: https://github.com/sandbox-quantum/switch
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 
 schema:
   type: object
@@ -54,34 +48,6 @@ schema:
     adminEmail:
       type: string
       title: Admin Email
-
-benefits:
-  - title: Agents as Teammates
-    description:
-      Add AI agents to shared rooms in the chat apps your team already uses.
-  - title: Any Agent, Any Vendor
-    description: Bring agents from different vendors together in one place.
-  - title: Self-Hosted
-    description:
-      Keep rooms, agents and connector credentials on your own server.
-
-features:
-  - title: Web Dashboard
-    description:
-      Manage rooms, agents, people, machines and connectors from the browser.
-  - title: Chat Platforms
-    description:
-      Connect Slack, Microsoft Teams, Discord, Telegram and Mattermost.
-  - title: Agent Controllers
-    description:
-      Enroll machines that run your agents and connect them to the server.
-  - title: Connectors
-    description:
-      Give agents access to tools like GitHub, Google and Linear through managed
-      sign-ins.
-  - title: Tenant Isolation
-    description:
-      PostgreSQL row-level security keeps each organization's data separate.
 
 tags:
   - AI
