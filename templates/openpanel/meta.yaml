@@ -1,14 +1,13 @@
 name: OpenPanel
-description:
-  OpenPanel is a powerful open-source product analytics platform that helps you
-  track and analyze user behavior. Built with modern technologies, it provides
-  real-time insights, custom event tracking, and intuitive dashboards. Features
-  include user segmentation, funnel analysis, retention metrics, and
+description: OpenPanel is a powerful open-source product analytics platform that
+  helps you track and analyze user behavior. Built with modern technologies, it
+  provides real-time insights, custom event tracking, and intuitive dashboards.
+  Features include user segmentation, funnel analysis, retention metrics, and
   comprehensive reporting capabilities. Self-hosted solution that gives you full
   control over your data while maintaining privacy and security.
-instructions:
-  You have to provide the domain name in order to access the OpenPanel dashboard
-  successfully and use the Caddy service to access the OpenPanel.
+instructions: You have to provide the domain name in order to access the
+  OpenPanel dashboard successfully and use the Caddy service to access the
+  OpenPanel.
 changeLog:
   - date: 2025-05-30
     description: First release
@@ -17,9 +16,6 @@ links:
     url: https://openpanel.dev/
   - label: GitHub
     url: https://github.com/Openpanel-dev/openpanel
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -38,8 +34,7 @@ schema:
     appDomain:
       type: string
       title: Application Domain
-      description:
-        "This is essential for the OpenPanel dashboard to work. e.g:
+      description: "This is essential for the OpenPanel dashboard to work. e.g:
         example.com, without https:// or http://"
     apiServiceImage:
       type: string
@@ -69,24 +64,6 @@ schema:
       type: string
       title: Resend API Key (for email delivery)
       default: ""
-benefits:
-  - title: Self-Hosted Analytics
-    description: Full control over your analytics data with self-hosting.
-  - title: Comprehensive Tracking
-    description: Track user behavior and product usage in detail.
-  - title: Privacy-Focused
-    description: Ensure user privacy with your own analytics infrastructure.
-features:
-  - title: User Analytics
-    description: Track and analyze user behavior across your applications.
-  - title: Event Tracking
-    description: Log and process custom events from your products.
-  - title: Interactive Dashboard
-    description: Visualize data with customizable dashboards and reports.
-  - title: Geo-Location Analytics
-    description: Track user activity by geographic location.
-  - title: Real-time Processing
-    description: Process analytics data in real-time with distributed workers.
 tags:
   - Analytics
   - Self-Hosted
