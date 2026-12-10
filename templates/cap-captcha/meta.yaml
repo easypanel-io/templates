@@ -1,11 +1,11 @@
 name: Cap Captcha
-description:
-  Cap is a lightweight, open-source CAPTCHA alternative to reCAPTCHA, hCaptcha
-  and Cloudflare Turnstile. It uses proof-of-work and instrumentation challenges
-  instead of visual puzzles, so users are verified in the background without
-  picking out crosswalks or storefronts. The widget is about 250x smaller than
-  hCaptcha, sends zero telemetry, and this standalone server includes an admin
-  dashboard for managing site keys and viewing challenge analytics.
+description: Cap is a lightweight, open-source CAPTCHA alternative to reCAPTCHA,
+  hCaptcha and Cloudflare Turnstile. It uses proof-of-work and instrumentation
+  challenges instead of visual puzzles, so users are verified in the background
+  without picking out crosswalks or storefronts. The widget is about 250x
+  smaller than hCaptcha, sends zero telemetry, and this standalone server
+  includes an admin dashboard for managing site keys and viewing challenge
+  analytics.
 instructions: >-
   Open the dashboard at your assigned domain and log in with the admin key you
   set below (auto-generated if left blank — find it in the service environment
@@ -15,6 +15,8 @@ instructions: >-
 changeLog:
   - date: 2026-07-27
     description: first release
+  - date: 2026-11-06
+    description: Version bumped to 3.1.17
 links:
   - label: Website
     url: https://trycap.dev
@@ -22,9 +24,6 @@ links:
     url: https://github.com/tiagozip/cap
   - label: Documentation
     url: https://trycap.dev/guide
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -38,30 +37,12 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: tiago2/cap:3.1.8
+      default: tiago2/cap:3.1.17
     adminKey:
       type: string
       title: Admin Key
-      description:
-        "Password for the admin dashboard. Auto-generated if left blank — find
-        it in the service environment variables after deployment."
-benefits:
-  - title: Lightweight Widget
-    description: About 250x smaller than hCaptcha, loading in milliseconds
-  - title: Privacy-First
-    description: No visual puzzles, no tracking, zero telemetry sent anywhere
-  - title: Self-Hosted
-    description: Run your own CAPTCHA infrastructure instead of a third party
-features:
-  - title: Proof-of-Work Challenges
-    description:
-      Verifies users invisibly instead of asking them to solve puzzles
-  - title: Admin Dashboard
-    description: Manage site keys and view challenge analytics from a browser
-  - title: Fully Customizable
-    description: Change colors, size, position and icons with CSS variables
-  - title: Drop-In Replacement
-    description: Swap out reCAPTCHA, hCaptcha or Turnstile with minimal changes
+      description: "Password for the admin dashboard. Auto-generated if left blank —
+        find it in the service environment variables after deployment."
 tags:
   - Security
   - Captcha
