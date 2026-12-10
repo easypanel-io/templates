@@ -1,0 +1,51 @@
+name: Dify (App Service)
+description: Dify is an open-source platform for building and running LLM
+  applications. It combines a visual workflow and chatflow builder, a RAG
+  pipeline for knowledge bases, agents with tools, a plugin marketplace for
+  model providers and tools, and observability for every run, all behind a web
+  console and a backend-as-a-service API. This template runs every Dify
+  component as its own App Service, so each part can be inspected, scaled and
+  restarted on its own.
+instructions: The first start pulls several images and runs the database
+  migrations, so it can take a few minutes. Open the app domain, create the
+  admin account on the install page, then add a model provider from the plugin
+  marketplace under Settings. The dify service is a proxy in front of the web,
+  API, websocket and plugin services, so a custom domain only needs to be added
+  there. When a custom domain is used, also update FILES_URL, TRIGGER_URL,
+  ENDPOINT_URL_TEMPLATE and NEXT_PUBLIC_SOCKET_URL on the services that set
+  them.
+changeLog:
+  - date: 2026-11-13
+    description: First release
+links:
+  - label: Website
+    url: https://dify.ai
+  - label: Documentation
+    url: https://docs.dify.ai
+  - label: Github
+    url: https://github.com/langgenius/dify
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - webServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: dify
+    appServiceImage:
+      type: string
+      title: API Service Image
+      default: langgenius/dify-api:1.19.0
+    webServiceImage:
+      type: string
+      title: Web Service Image
+      default: langgenius/dify-web:1.19.0
+tags:
+  - AI
+  - LLM
+  - Automation
+  - Developer Tools
+  - Workflow
