@@ -3,7 +3,7 @@ description: BrowserBox is remote browser isolation you host yourself. It runs a
   real Chromium browser on your own server and streams it to your team or into
   your product, with audio, document viewing and devtools. It is commercial
   software, so this template needs your own BrowserBox license key. Get a 7-day
-  paid evaluation at https://browserbox.io/go/cat-easypanel?to=evaluate. Plan
+  paid evaluation at https://browserbox.io/go/cat-easypanel?to=truenas. Plan
   for at least 4 GB RAM and four hostnames that all point at this server.
 instructions: Set your license key and accept the license terms before
   deploying. After deploy, read the generated login link with docker exec into
@@ -16,7 +16,7 @@ changeLog:
     description: first release
 links:
   - label: Website
-    url: https://browserbox.io/go/cat-easypanel?to=evaluate
+    url: https://browserbox.io/go/cat-easypanel?to=truenas
   - label: Documentation
     url: https://github.com/BrowserBox/BrowserBox#readme
   - label: Github
@@ -40,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/browserbox/browserbox:21.1.1
+      default: ghcr.io/browserbox/browserbox:21.1.2
     licenseKey:
       type: string
       title: BrowserBox License Key
