@@ -1,0 +1,43 @@
+name: Nightingale
+description:
+  Open-source alerting for your existing stack. Connect Prometheus, Loki,
+  Elasticsearch or SQL databases to evaluate rules, group related events and
+  route notifications to the right team. This single-node installation includes
+  SQLite and an embedded time-series database.
+instructions: |
+  Open the HTTPS domain with the HTTP Basic Auth username admin and the generated
+  password in the service's Basic Auth settings. Then sign in to Nightingale as
+  root with the initial password root.2020 and change it immediately in your profile.
+  Keep the proxy protection in place until you have changed the password.
+
+  Run one replica. Back up the data volume before upgrading. For larger deployments
+  see the documentation on external databases and metrics storage.
+changeLog:
+  - date: 2026-12-12
+    description: Initial release with Nightingale 9.4.0
+links:
+  - label: Website
+    url: https://n9e.io/
+  - label: Documentation
+    url: https://n9e.io/docs/
+  - label: GitHub
+    url: https://github.com/ccfos/nightingale
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: nightingale
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: flashcatcloud/nightingale:9.4.0
+tags:
+  - Monitoring
+  - Alerting
+  - Metrics
+  - Self-Hosted
