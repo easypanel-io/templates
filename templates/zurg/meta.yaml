@@ -11,6 +11,8 @@ instructions: Enter your Real-Debrid API token from
   config.yml mount (username zurg, a generated password), where the other
   settings can be changed too.
 changeLog:
+  - date: 2026-12-12
+    description: Update zurg to v1.0.2.
   - date: 2026-12-09
     description: first release
 links:
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/debridmediamanager/zurg-public:v1.0.1
+      default: ghcr.io/debridmediamanager/zurg-public:v1.0.2
     realDebridToken:
       type: string
       title: Real-Debrid API Token
