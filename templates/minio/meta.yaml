@@ -1,17 +1,33 @@
 name: Minio
-description: Minio is an open-source, self-hosted object storage solution
-  designed to empower users with efficient data storage and management
-  capabilities. Prioritizing control and privacy, Minio enables individuals and
-  organizations to build their private cloud infrastructure. With its
-  user-friendly interface and robust features, Minio allows seamless storage and
-  retrieval of large amounts of data while offering secure access controls.
-instructions: null
+description:
+  Minio is an open-source, self-hosted object storage solution designed to
+  empower users with efficient data storage and management capabilities.
+  Prioritizing control and privacy, Minio enables individuals and organizations
+  to build their private cloud infrastructure. With its user-friendly interface
+  and robust features, Minio allows seamless storage and retrieval of large
+  amounts of data while offering secure access controls.
+instructions: >-
+  MinIO no longer publishes the minio/minio image on Docker Hub, so this
+  template uses the official MinIO AIStor image from quay.io. AIStor needs a
+  license for S3 operations: without one the server starts in offline mode,
+  where only the Console and the Admin API work. Get a free AIStor license
+  (single node) from https://www.min.io/pricing and paste the license key into
+  the License field, or install it later from the Console. The S3 API is served
+  on the primary domain and the Console on the console- domain. Log in with the
+  username and password you set here.
 changeLog:
   - date: 2024-01-03
     description: first release
+  - date: 2026-12-14
+    description:
+      switch to the MinIO AIStor image on quay.io (minio/minio was removed from
+      Docker Hub), add an optional license field, and use the primary domain for
+      MINIO_SERVER_URL
 links:
+  - label: Website
+    url: https://www.min.io/
   - label: Documentation
-    url: https://min.io/docs/minio/linux/index.html
+    url: https://docs.min.io/aistor/
   - label: Github
     url: https://github.com/minio/minio
 schema:
@@ -29,7 +45,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: minio/minio:latest
+      default: quay.io/minio/aistor/minio:RELEASE.2026-09-19T17-05-25Z
     username:
       type: string
       title: Username
@@ -38,3 +54,10 @@ schema:
       type: string
       title: Password
       default: password
+    license:
+      type: string
+      title: License (Optional)
+      default: ""
+      description:
+        MinIO AIStor license key (the contents of minio.license). Leave empty to
+        install it later from the Console.
