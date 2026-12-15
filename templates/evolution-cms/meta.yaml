@@ -8,15 +8,17 @@ description: Evolution CMS is an open-source PHP content management system and
 instructions: |
   The first deployment builds the PHP image and installs the CMS, which takes a few minutes. The manager is at /manager/. The login and the generated password are in the EVO_ADMIN and EVO_ADMIN_PASSWORD environment variables of the app service.
 
-  Updating the core: back up the database and the volumes of the app service first. Then change EVO_VERSION in the environment of the app service to a release (3.5.10), a branch (3.5.x) or a tag (nightly-3.5.x) and deploy. The update runs before the site starts, and the deployment log says how it went. A failed or interrupted update can leave the code or the database partly updated, and this template does not undo that: restore the backup, set EVO_VERSION back and deploy. A failed migration may go unreported, so afterwards run `php artisan migrate:status` from core/ in the service console. A branch name is applied once: to follow a branch further, run `php artisan make:site update` from core/ in the service console.
+  Updating the core: back up the database and the volumes of the app service first. Then change EVO_VERSION in the environment of the app service to a release (3.5.12), a branch (3.5.x) or a tag (nightly-3.5.x) and deploy. The update runs before the site starts, and the deployment log says how it went. The default, latest, picks the newest stable release for a new site and does not update it afterwards: set a release to update. A failed or interrupted update can leave the code or the database partly updated, and this template does not undo that: restore the backup, set EVO_VERSION back and deploy. A failed migration may go unreported, so afterwards run `php artisan migrate:status` from core/ in the service console. A branch name is applied once: to follow a branch further, run `php artisan make:site update` from core/ in the service console.
 
   A site with packages in core/custom/composer.json may refuse an update that would change them, which includes any package installed from a branch. Set EVO_UPDATE_OPTIONS=--update-custom-packages to accept the changes it lists.
 
   Updating plugins: use the manager as usual. Plugin files live on the plugins, snippets, modules, tvs and custom volumes. A core update replaces only the plugins bundled with the CMS and leaves the others alone.
 
-  Updating PHP: change the version in the FROM line of the Dockerfile in the service source and deploy. The image holds no CMS code.
+  Versions: a new site is built with the newest releases of the PHP, web server and database branches in this template. Later releases do not arrive by themselves.
 
-  Security updates of the web server: a plain deploy reuses the built image, so fixes arrive only when the Dockerfile in the service source changes. Everything is at the end of that file, and the deployment log prints the versions in use. Set SECURITY_UPDATES to a new value and deploy for the current fixes of the system, which is how Apache is updated. Set NGINX_VERSION to a version of nginx.org/packages and deploy for nginx. Change the version in the FROM line and deploy for FrankenPHP. A value that does not exist fails the build and the site keeps running.
+  Updating PHP: set a full version in the FROM line of the Dockerfile in the service source and deploy. The image holds no CMS code.
+
+  Security updates of the web server: a plain deploy reuses the built image, so fixes arrive only when the Dockerfile in the service source changes. Everything is at the end of that file, and the deployment log prints the versions in use. Set SECURITY_UPDATES to a new value and deploy for the current fixes of the system, which is how Apache and nginx are updated. Set a full version in the FROM line and deploy for FrankenPHP. A value that does not exist fails the build and the site keeps running.
 
   The installer: by default the site is installed from the console, the web server refuses /install/, and an update the manager leaves in install/ is finished from the console and the folder removed. With the Installer option set to Browser, or EVO_WEB_INSTALLER=on and a deploy, /install/ asks for the user install and the password in EVO_INSTALL_KEY. On the installer pages use the DB_USERNAME, DB_PASSWORD and DB_DATABASE values with the host database, or the database name evolution for SQLite. Other values do not work: DB_* wins at run time. A stuck installer session is released by a deploy. The folder is removed a minute after the install ends, whatever its last page says. Set EVO_WEB_INSTALLER=off and deploy when the site is ready.
 
@@ -56,13 +58,13 @@ schema:
     evolutionVersion:
       type: string
       title: Evolution CMS Version
-      description: A release, a branch or a tag of evolution-cms/evolution
-      default: 3.5.10
+      description: latest for the newest stable release at the time of the install, or a release, a branch or a tag of evolution-cms/evolution
+      default: latest
     phpVersion:
       type: string
       title: PHP Version
-      description: A full version supported by this CMS version
-      default: 8.4.28
+      description: A branch for its newest release, or a full version, supported by this CMS version
+      default: "8.4"
     webServer:
       type: string
       title: Web Server

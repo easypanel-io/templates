@@ -23,13 +23,12 @@ const drives: [name: string, path: string][] = [
   ["backup", "assets/backup"],
 ];
 
-// What an administrator bumps for security fixes. The base images stay pinned, so a
-// plain deploy rebuilds nothing: these lines are the switch, kept last in the Dockerfile
-// so that changing one repeats only the last layer.
-const nginxVersion = "1.30.6";
-const frankenphpVersion = "1.13.6";
-const securityUpdates = "2026-11-04";
-const composerImage = "composer:2.11.1";
+// Branches, not full versions: a new site is built with their newest releases. A plain
+// deploy reuses the built image, and SECURITY_UPDATES is the switch that renews it, kept
+// last in the Dockerfile so that changing it repeats only the last layer.
+const frankenphpVersion = "1";
+const securityUpdates = "2026-12-15";
+const composerImage = "composer:2";
 
 const refreshNote = `# Set to any new value and deploy to install the current security fixes of the system.
 ARG SECURITY_UPDATES=${securityUpdates}`;
@@ -56,15 +55,13 @@ RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 
 const nginxDockerfile = (php: string) => `${coreDockerfile(
   `php:${php}-fpm`
-)}# A version of nginx.org/packages, set it and deploy. A wrong one fails the build and the site keeps running.
-ARG NGINX_VERSION=${nginxVersion}
-${refreshNote}
+)}${refreshNote}
 RUN . /etc/os-release \\
     && curl -fsSL https://nginx.org/keys/nginx_signing.key -o /usr/share/keyrings/nginx.asc \\
     && echo "deb [signed-by=/usr/share/keyrings/nginx.asc] https://nginx.org/packages/debian $VERSION_CODENAME nginx" \\
         > /etc/apt/sources.list.d/nginx.list \\
     && apt-get update && apt-get upgrade -y \\
-    && apt-get install -y --no-install-recommends --allow-downgrades "nginx=$NGINX_VERSION-1~$VERSION_CODENAME" \\
+    && apt-get install -y --no-install-recommends nginx \\
     && rm -f /etc/nginx/conf.d/default.conf \\
     && sed -i 's/^user .*/user www-data;/' /etc/nginx/nginx.conf \\
     && ln -sf /dev/stdout /var/log/nginx/access.log \\
@@ -180,8 +177,15 @@ RedirectMatch 404 "(?i)^/\.well-known/.*\.(php\d?|phtml|phar|inc)(/|$)"
 # .htaccess, which ends rewriting for /.well-known/ in the releases before this rule.
 <LocationMatch "^/\.well-known/oauth-">
     ForceType application/json
-    FallbackResource /index.php
 </LocationMatch>
+# A virtual host of its own, loaded before the stock one, which takes no rewrite rules from outside.
+<VirtualHost *:80>
+    DocumentRoot /var/www/html
+    CustomLog /var/log/apache2/access.log combined
+    RewriteEngine On
+    RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} !-f
+    RewriteRule "^/(\.well-known/oauth-.*)$" "/index.php?q=$1" [PT,L,QSA]
+</VirtualHost>
 `;
 
 const caddyfile = String.raw`{
@@ -452,13 +456,26 @@ remember_site() {
 }
 
 # What the site runs now: a manager or console update may have moved it past EVO_VERSION.
+# The release 3.5.12 calls itself 3.5.11, which was never published and cannot be downloaded.
 running_ref() {
-    php -r '$v = include $argv[1]; echo $v["ref"] ?? $v["version"];' "$APP/core/factory/version.php"
+    php -r '$v = include $argv[1]; $r = $v["ref"] ?? $v["version"]; echo $r === "3.5.11" ? "3.5.12" : $r;' "$APP/core/factory/version.php"
+}
+
+# EVO_VERSION=latest is the newest stable release at the time of the install or of the change
+# to latest. A restart or a deploy does not update a site that already has it.
+wanted_ref() {
+    [ "$EVO_VERSION" = latest ] || { echo "$EVO_VERSION"; return 0; }
+    url=$(curl -fsSL --retry 5 -o /dev/null -w '%{url_effective}' "https://github.com/$EVO_REPOSITORY/releases/latest") || return 1
+    case "$url" in
+        */releases/tag/*) basename "$url" ;;
+        *) return 1 ;;
+    esac
 }
 
 install_site() {
-    log "installing $EVO_VERSION on $DB_TYPE"
-    lay_release "$EVO_VERSION"
+    ref=$(wanted_ref)
+    log "installing $ref on $DB_TYPE"
+    lay_release "$ref"
     wait_for_database
     if [ "$DB_TYPE" = sqlite ]; then
         connection="--database=${sqliteDatabase}"
@@ -495,7 +512,10 @@ rebuild_core() {
 # no underscore in a host, no slash in a name. DB_* still wins at run time, so both must
 # lead to the same place.
 prepare_web_install() {
-    [ -f "$APP/index.php" ] || lay_release "$EVO_VERSION"
+    if [ ! -f "$APP/index.php" ]; then
+        ref=$(wanted_ref)
+        lay_release "$ref"
+    fi
     rm -f "$APP/install.session.php"
     if [ "$DB_TYPE" = sqlite ]; then
         ln -sfn sqlite/evolution.sqlite "$APP/core/database/evolution.sqlite"
@@ -526,9 +546,10 @@ finish_update() {
 
 apply_version() {
     [ "$EVO_VERSION" = "$(cat "$STATE/version")" ] && return 0
-    log "updating to $EVO_VERSION"
     wait_for_database
-    if as_web "cd '$APP/core' && php artisan make:site update \\"\\$EVO_VERSION\\" $EVO_UPDATE_OPTIONS < /dev/null"; then
+    ref=$(wanted_ref) || ref=
+    log "updating to $EVO_VERSION $ref"
+    if [ -n "$ref" ] && as_web "cd '$APP/core' && php artisan make:site update '$ref' $EVO_UPDATE_OPTIONS < /dev/null"; then
         remember_site
     else
         log "the update to $EVO_VERSION failed, see above; serving the site as it is"
@@ -699,7 +720,7 @@ export function generate(input: Input): Output {
       type: input.databaseType as "mysql" | "postgres",
       data: {
         serviceName: databaseServiceName,
-        image: input.databaseType === "mysql" ? "mysql:9.7" : "postgres:17.6",
+        image: input.databaseType === "mysql" ? "mysql:9.7" : "postgres:17",
         databaseName: "evolution",
         user: "evolution",
         password: databasePassword,
