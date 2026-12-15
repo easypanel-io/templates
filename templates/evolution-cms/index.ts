@@ -120,7 +120,16 @@ server {
 
     include /etc/nginx/evo-installer.conf;
 
-    location ^~ /.well-known/ { allow all; }
+    # Static files, but OAuth discovery documents come from the CMS when there is no such file.
+    location ^~ /.well-known/ {
+        location /.well-known/oauth- {
+            types { }
+            default_type application/json;
+            try_files $uri @rewrite;
+        }
+        location ~ (^/\.well-known/(.*/)?\.|\.(php\d?|phtml|phar|inc)$) { return 404; }
+        location ~* \.(sql|sqlite|db|log|bak|old|orig|save|swp|swo|tpl|ini|env|dist|example|yml|yaml|lock|tar)(\.(gz|bz2|xz|zip|tgz))?$ { return 404; }
+    }
     location ~ (^|/)\. { return 404; }
     location ~ ^/(core|views|vendor|tmp)(/|$) { return 404; }
     location ~* ^/assets/cache/images/.+\.(jpe?g|png|gif|webp|avif|bmp|ico|wbmp)$ { expires max; }
@@ -165,6 +174,14 @@ RedirectMatch 404 "^/assets/(?!cache/images/.+\.(?i:jpe?g|png|gif|webp|avif|bmp|
 RedirectMatch 404 "^/(composer\.(json|lock)|phpstan\.neon|publiccode\.yml|AGENTS\.md|README\.md|ht\.access|ng\.inx|config\.php(\.example)?)$"
 RedirectMatch 404 "(?i)\.(sql|sqlite|db|log|bak|old|orig|save|swp|swo|tpl|inc|ini|env|dist|example|yml|yaml|lock|tar)(\.(gz|bz2|xz|zip|tgz))?$"
 RedirectMatch 404 "(?i)^/assets/.*\.php(/|$)"
+RedirectMatch 404 "(?i)^/\.well-known/.*\.(php\d?|phtml|phar|inc)(/|$)"
+
+# OAuth discovery documents come from the CMS when there is no such file. Here and not in
+# .htaccess, which ends rewriting for /.well-known/ in the releases before this rule.
+<LocationMatch "^/\.well-known/oauth-">
+    ForceType application/json
+    FallbackResource /index.php
+</LocationMatch>
 `;
 
 const caddyfile = String.raw`{
@@ -189,6 +206,15 @@ const caddyfile = String.raw`{
             not path /.well-known/*
         }
         respond @dotfiles 404
+        # /.well-known/ is public, but not PHP or dotfiles below it.
+        @wellKnownPrivate path_regexp wellKnownPrivate (?i)^/\.well-known/(.*/)?(\.|[^/]*\.(php\d?|phtml|phar|inc)(/|$))
+        respond @wellKnownPrivate 404
+        # OAuth discovery documents: a file is JSON, without one the CMS answers.
+        @oauthDocument {
+            path /.well-known/oauth-*
+            file
+        }
+        header @oauthDocument Content-Type application/json
         @fragments path_regexp fragments (?i)\.(sql|sqlite|db|log|bak|old|orig|save|swp|swo|tpl|inc|ini|env|dist|example|yml|yaml|lock|tar)(\.(gz|bz2|xz|zip|tgz))?$
         respond @fragments 404
         @assetScripts path_regexp assetScripts (?i)^/assets/.*\.php(?:/|$)
