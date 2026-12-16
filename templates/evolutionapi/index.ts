@@ -1,3 +1,4 @@
+import { randomBytes } from "crypto";
 import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
@@ -5,6 +6,7 @@ export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
   const redisPassword = randomPassword();
+  const apiKey = randomBytes(16).toString("hex");
 
   services.push({
     type: "app",
@@ -170,7 +172,7 @@ export function generate(input: Input): Output {
         `S3_ENDPOINT=s3.domain.com`,
         `S3_REGION=eu-west-3`,
         `S3_USE_SSL=true`,
-        `AUTHENTICATION_API_KEY=429683C4C977415CAAFCCE10F7D57E11`,
+        `AUTHENTICATION_API_KEY=${apiKey}`,
         `AUTHENTICATION_EXPOSE_IN_FETCH_INSTANCES=true`,
         `LANGUAGE=en`,
         `PROXY_HOST=`,
