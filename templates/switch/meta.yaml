@@ -1,0 +1,55 @@
+name: Switch
+description: Switch is an open source platform from SandboxAQ for bringing AI
+  agents into the chat apps your team already uses. Agents from any vendor join
+  shared rooms in Slack, Microsoft Teams, Discord, Telegram or Mattermost as
+  teammates, with one place to manage who they are, what they can reach and who
+  can talk to them. This template runs the Switch server, which also serves the
+  web dashboard, together with a PostgreSQL database.
+
+instructions: Sign in to the dashboard with the admin email you entered and the
+  generated password in the GATEWAY_ADMIN_PASSWORD environment variable of the
+  app service. To run agents, add a machine from the dashboard and enroll an
+  agent controller with the command it shows. Connecting Slack, Discord, Teams
+  or Telegram needs an app or bot set up on that platform, with its credentials
+  added as environment variables.
+
+changeLog:
+  - date: 2026-12-10
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://www.switchagents.ai/
+  - label: Documentation
+    url: https://docs.switchagents.ai/
+  - label: Github
+    url: https://github.com/sandbox-quantum/switch
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+    - adminEmail
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: switch
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/sandbox-quantum/switch-core:0.33.3
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: switch-db
+    adminEmail:
+      type: string
+      title: Admin Email
+
+tags:
+  - AI
+  - Agents
+  - Collaboration
