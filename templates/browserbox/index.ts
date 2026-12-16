@@ -4,37 +4,38 @@ import { Input } from "./meta";
 export function generate(input: Input): Output {
   const services: Services = [];
 
+  // Compose type with a git source. Docker's default seccomp profile blocks
+  // the system calls Chromium's own sandbox needs, so the browser never starts
+  // under it. The compose file in BrowserBox/portainer-templates loads a narrow
+  // profile that sits beside it (chrome-seccomp.json). Chromium's sandbox
+  // stays on. No SYS_ADMIN and no privileged mode.
+  // The ref is a branch of that repository that only changes for this template.
   services.push({
-    type: "app",
+    type: "compose",
     data: {
       serviceName: input.appServiceName,
+      source: {
+        type: "git",
+        repo: "https://github.com/BrowserBox/portainer-templates.git",
+        ref: "easypanel-v1",
+        rootPath: "/stacks/browserbox-easypanel",
+        composeFile: "docker-compose.yml",
+      },
+      createDotEnv: true,
       env: [
         `LICENSE_KEY=${input.licenseKey}`,
         `BBX_TEST_AGREEMENT=${input.acceptAgreement}`,
-        `PORT=8080`,
-        `BBX_SERVICE_HOSTS={"main":"$(EASYPANEL_DOMAIN)","audio":"audio-$(EASYPANEL_DOMAIN)","docs":"docs-$(EASYPANEL_DOMAIN)","devtools":"devtools-$(EASYPANEL_DOMAIN)"}`,
+        `BBX_HOST_MAIN=$(EASYPANEL_DOMAIN)`,
+        `BBX_HOST_AUDIO=a-$(EASYPANEL_DOMAIN)`,
+        `BBX_HOST_DOCS=d-$(EASYPANEL_DOMAIN)`,
+        `BBX_HOST_DEVTOOLS=t-$(EASYPANEL_DOMAIN)`,
       ].join("\n"),
-      source: {
-        type: "image",
-        image: input.appServiceImage,
-      },
       domains: [
-        { host: "$(EASYPANEL_DOMAIN)", port: 8080 },
-        { host: "audio-$(EASYPANEL_DOMAIN)", port: 8080 },
-        { host: "docs-$(EASYPANEL_DOMAIN)", port: 8080 },
-        { host: "devtools-$(EASYPANEL_DOMAIN)", port: 8080 },
+        { host: "$(EASYPANEL_DOMAIN)", port: 8080, service: "browserbox" },
+        { host: "a-$(EASYPANEL_DOMAIN)", port: 8080, service: "browserbox" },
+        { host: "d-$(EASYPANEL_DOMAIN)", port: 8080, service: "browserbox" },
+        { host: "t-$(EASYPANEL_DOMAIN)", port: 8080, service: "browserbox" },
       ],
-      mounts: [
-        {
-          type: "volume",
-          name: "home",
-          mountPath: "/home/bbuser",
-        },
-        { type: "bind", hostPath: "/dev/shm", mountPath: "/dev/shm" },
-      ],
-      deploy: {
-        capAdd: ["SYS_NICE"],
-      },
     },
   });
 
