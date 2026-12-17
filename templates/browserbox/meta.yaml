@@ -1,0 +1,63 @@
+name: BrowserBox
+description:
+  BrowserBox is remote browser isolation you host yourself. It runs a real
+  Chromium browser on your own server and streams it to your team or into your
+  product, with audio, document viewing and devtools. It is commercial software,
+  so this template needs your own BrowserBox license key. Get a 7-day paid
+  evaluation at https://browserbox.io/go/cat-easypanel?to=truenas. Plan for at
+  least 4 GB RAM and four hostnames that all point at this server.
+instructions:
+  Set your license key and accept the license terms before deploying. After
+  creating the service, open its Source tab and click Save, then Deploy.
+  Easypanel fetches the compose file when the source is saved. The first deploy
+  pulls the image and takes a few minutes. After deploy, open the Domains tab to
+  see the main address and read the login link from the service console with cat
+  /home/bbuser/.config/dosaygo/bbpro/login.link. BrowserBox needs four host
+  names (main, audio, docs, devtools); this template creates all four from the
+  Easypanel domain (a-, d- and t- prefixes for the last three). The service runs
+  from a compose file in https://github.com/BrowserBox/portainer-templates
+  (stacks/browserbox-easypanel) with a narrow Chromium seccomp profile beside
+  it.
+changeLog:
+  - date: 2026-12-16
+    description: first release
+links:
+  - label: Website
+    url: https://browserbox.io/go/cat-easypanel?to=truenas
+  - label: Documentation
+    url: https://github.com/BrowserBox/BrowserBox#readme
+  - label: Github
+    url: https://github.com/BrowserBox/BrowserBox
+schema:
+  type: object
+  required:
+    - projectName
+    - appServiceName
+    - licenseKey
+    - acceptAgreement
+  properties:
+    projectName:
+      type: string
+      title: Project Name
+      description: Name of the Easypanel project to create
+    appServiceName:
+      type: string
+      title: App Service Name
+      description: Name of the service inside the project
+      default: bbx
+    licenseKey:
+      type: string
+      title: BrowserBox License Key
+      description: Your own license key, not included with this template
+    acceptAgreement:
+      type: string
+      title: Accept License Terms (type true)
+      description:
+        Type true to accept the terms at https://dosaygo.com/terms.txt and the
+        BrowserBox license at
+        https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+      default: "false"
+tags:
+  - Browser
+  - Security
+  - Remote Browser
