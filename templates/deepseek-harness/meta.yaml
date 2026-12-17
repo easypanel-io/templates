@@ -27,12 +27,8 @@ links:
     url: https://deepseek.com/harness
   - label: Documentation
     url: https://deepseek-harness.github.io/deepseek-harness/
-  - label: Github
+  - label: GitHub
     url: https://github.com/deepseek-ai/deepseek-harness
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 
 schema:
   type: object
@@ -53,36 +49,6 @@ schema:
       type: string
       title: DeepSeek Harness Version
       default: 0.2.2-rc.5
-
-benefits:
-  - title: Agent in the Browser
-    description:
-      Chat with an AI agent that works on files and runs commands on your own
-      server.
-  - title: Everything Is a Plugin
-    description:
-      Tools, presets, skills and model providers are plugins you can add or
-      replace.
-  - title: Open Source
-    description: Released under the MIT license by DeepSeek AI.
-
-features:
-  - title: Web Interface
-    description:
-      Chat, session history, model settings and agent presets in the browser.
-  - title: Workspace Tools
-    description:
-      The agent reads, writes and edits files and runs a persistent shell in the
-      workspace.
-  - title: Plugins and MCP
-    description:
-      Extend the agent with community plugins, skills and MCP servers.
-  - title: Model Choice
-    description: Use DeepSeek or other model providers with your own API key.
-  - title: Token Sign-In
-    description:
-      A launch token signs in your browser, which then keeps a signed session
-      cookie.
 
 tags:
   - AI
