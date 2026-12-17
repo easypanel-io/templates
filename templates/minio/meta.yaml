@@ -1,42 +1,35 @@
 name: Minio
-description:
-  Minio is an open-source, self-hosted object storage solution designed to
-  empower users with efficient data storage and management capabilities.
-  Prioritizing control and privacy, Minio enables individuals and organizations
-  to build their private cloud infrastructure. With its user-friendly interface
-  and robust features, Minio allows seamless storage and retrieval of large
-  amounts of data while offering secure access controls.
-instructions: >-
-  MinIO no longer publishes the minio/minio image on Docker Hub, so this
-  template uses the official MinIO AIStor image from quay.io. AIStor needs a
-  license for S3 operations: without one the server starts in offline mode,
-  where only the Console and the Admin API work. Get a free AIStor license
-  (single node) from https://www.min.io/pricing and paste the license key into
-  the License field, or install it later from the Console. The S3 API is served
-  on the primary domain and the Console on the console- domain. Log in with the
-  username and password you set here.
+description: Minio is an open-source, self-hosted object storage solution
+  designed to empower users with efficient data storage and management
+  capabilities. Prioritizing control and privacy, Minio enables individuals and
+  organizations to build their private cloud infrastructure. With its
+  user-friendly interface and robust features, Minio allows seamless storage and
+  retrieval of large amounts of data while offering secure access controls.
+instructions: MinIO no longer publishes official container images, so this
+  template uses pgsty/minio, a maintained community build of the MinIO server
+  that keeps the web console. The S3 API is served on the main domain and the
+  console on the console- domain. Log in with the username you chose and the
+  MINIO_ROOT_PASSWORD from the service's Environment tab.
 changeLog:
   - date: 2024-01-03
     description: first release
-  - date: 2026-12-14
-    description:
-      switch to the MinIO AIStor image on quay.io (minio/minio was removed from
-      Docker Hub), add an optional license field, and use the primary domain for
-      MINIO_SERVER_URL
+  - date: 2026-12-17
+    description: Switched to the pgsty/minio community image (minio/minio was
+      removed from Docker Hub), pinned the version, generated the root password
+      and made the S3 API the primary domain.
 links:
-  - label: Website
-    url: https://www.min.io/
   - label: Documentation
-    url: https://docs.min.io/aistor/
-  - label: Github
+    url: https://min.io/docs/minio/linux/index.html
+  - label: GitHub
     url: https://github.com/minio/minio
+  - label: Image Source
+    url: https://github.com/pgsty/minio
 schema:
   type: object
   required:
     - appServiceName
     - appServiceImage
     - username
-    - password
   properties:
     appServiceName:
       type: string
@@ -45,19 +38,8 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: quay.io/minio/aistor/minio:latest
+      default: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
     username:
       type: string
       title: Username
       default: admin
-    password:
-      type: string
-      title: Password
-      default: password
-    license:
-      type: string
-      title: License (Optional)
-      default: ""
-      description:
-        MinIO AIStor license key (the contents of minio.license). Leave empty to
-        install it later from the Console.
