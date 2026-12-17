@@ -13,9 +13,13 @@ instructions: After deployment, open the Web UI and go to Settings → Model to
   endpoint (e.g. https://api.openai.com/v1 for OpenAI) and the LLM API Key to
   your key. For Telegram bot support, go to Settings → Telegram and follow the
   setup wizard. All state (database, vector memory, wiki, skills) persists in
-  the mounted volume, so it survives restarts and image upgrades.
+  the mounted volume, so it survives restarts and image upgrades. If you leave
+  the Web UI password empty, a random one is generated. You can find it as
+  CASTOR_PASSWORD in the service's Environment tab.
 
 changeLog:
+  - date: 2026-12-17
+    description: Always set a Web UI password (generated if left empty)
   - date: 2026-07-28
     description: Rebrand to Castor, image v0.25.0, correct env vars + data volume
   - date: 2026-05-13
@@ -23,10 +27,10 @@ changeLog:
 
 links:
   - label: Website
-    url: https://github.com/deepfounder-ai/castor
+    url: https://qwe-qwe.deepfounder.ai/
   - label: Documentation
     url: https://github.com/deepfounder-ai/castor/blob/main/README.md
-  - label: Github
+  - label: GitHub
     url: https://github.com/deepfounder-ai/castor
   - label: Community
     url: https://t.me/castor_ai
@@ -59,7 +63,7 @@ schema:
       default: ""
     webPassword:
       type: string
-      title: Web UI Password (optional)
+      title: Web UI Password (generated if empty)
       default: ""
 
 tags:
