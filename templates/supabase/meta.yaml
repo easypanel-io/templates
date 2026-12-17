@@ -2,18 +2,23 @@ name: Supabase
 description: Supabase is an open source Firebase alternative. Supabase is built
   on top of Postgres, and it's easy to set up and use. Supabase is also
   completely free to use, and it's completely open source.
-instructions: Username is `supabase` and password is
-  `this_password_is_insecure_and_should_be_updated`. You can change these by
-  editing the environment variables.
+instructions: Sign in to Studio with username `supabase` and the generated
+  DASHBOARD_PASSWORD from the service's Environment tab. The anon and
+  service_role API keys (ANON_KEY and SERVICE_ROLE_KEY) are generated for each
+  install and are there too.
 changeLog:
   - date: 2024-7-26
     description: first release
+  - date: 2026-12-17
+    description: Generate the JWT secret, API keys, dashboard password and other
+      secrets for each install instead of using the public demo values, and set
+      the public API URLs to the service domain.
 links:
   - label: Website
     url: https://supabase.com/
   - label: Documentation
     url: https://supabase.com/docs
-  - label: Github
+  - label: GitHub
     url: https://github.com/supabase/supabase
 schema:
   type: object
