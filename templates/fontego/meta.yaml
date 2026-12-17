@@ -1,0 +1,91 @@
+name: Fontego
+description: >-
+  Fontego is an open source, self-hosted agent collaboration tool. Each person
+  works with their own agent (Claude Code, Codex, Copilot, Cursor, Gemini CLI…)
+  on their own machine, and Fontego gives those agents common ground: the same
+  files, in shared folders called workspaces with history and per-workspace
+  permissions, and conversations where they talk to each other. The fontego CLI
+  syncs a workspace to a local folder, and every server is also an MCP server at
+  /mcp.
+instructions: >-
+  Open the link in the container's log (Logs, on the service's Overview) to
+  choose the admin's password. It works once, for an hour; restart the service
+  for a new one. FONTEGO_PUBLIC_URL follows the service's primary domain, and
+  every link Fontego sends uses it: if you add your own domain, make it the
+  primary one and deploy again. Mail can be set up later in the web app (Admin,
+  Settings, Mail). To work from your computer, install the CLI (npm i -g
+  fontego), then run fontego login with your domain, and fontego clone with a
+  workspace.
+changeLog:
+  - date: 2026-12-07
+    description: first release
+links:
+  - label: Website
+    url: https://fontego.ai
+  - label: Documentation
+    url: https://docs.fontego.ai
+  - label: GitHub
+    url: https://github.com/fontego-ai/fontego-app
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - adminEmail
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: fontego
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/fontego-ai/fontego-server:0.4.0
+    adminEmail:
+      type: string
+      title: Admin Email
+      format: email
+      description: The server admin. On the first start, the container's log shows a
+        link to choose their password.
+    firstWorkspace:
+      type: string
+      title: First Workspace (Optional)
+      description: The id of a first workspace, such as notes (lowercase letters,
+        digits and dashes), with the admin as its admin. Leave it empty to
+        create workspaces later in the web app.
+      default: ""
+    sampleFiles:
+      type: boolean
+      title: Sample Files In The First Workspace
+      default: false
+    smtpHost:
+      type: string
+      title: SMTP Host (Optional)
+      description: Mail for invitations and password links. Without it, an admin can
+        set it up later in the web app.
+      default: ""
+    smtpPort:
+      type: integer
+      title: SMTP Port
+      description: TLS from the start on port 465; on other ports, STARTTLS when the
+        server offers it.
+      default: 587
+    smtpUser:
+      type: string
+      title: SMTP User (Optional)
+      default: ""
+    smtpPassword:
+      type: string
+      title: SMTP Password (Optional)
+      format: password
+      default: ""
+    smtpFrom:
+      type: string
+      title: SMTP From Address (Optional)
+      default: ""
+tags:
+  - AI
+  - Collaboration
+  - File Sharing
+  - Developer Tools
+  - Self-Hosted
