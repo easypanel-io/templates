@@ -1,17 +1,18 @@
-import { Output, Services } from "~templates-utils";
+import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
+  const rootPassword = randomPassword();
 
   services.push({
     type: "app",
     data: {
       serviceName: input.appServiceName,
       env: [
-        "MINIO_SERVER_URL=https://$(EASYPANEL_DOMAIN)",
+        "MINIO_SERVER_URL=https://$(PRIMARY_DOMAIN)",
         `MINIO_ROOT_USER=${input.username}`,
-        `MINIO_ROOT_PASSWORD=${input.password}`,
+        `MINIO_ROOT_PASSWORD=${rootPassword}`,
       ].join("\n"),
       source: {
         type: "image",
@@ -25,13 +26,15 @@ export function generate(input: Input): Output {
         },
       ],
       domains: [
-        {
-          host: "console-$(EASYPANEL_DOMAIN)",
-          port: 9001,
-        },
+        // The first domain becomes the primary domain, so the S3 API comes
+        // first and MINIO_SERVER_URL follows it via $(PRIMARY_DOMAIN).
         {
           host: "$(EASYPANEL_DOMAIN)",
           port: 9000,
+        },
+        {
+          host: "console-$(EASYPANEL_DOMAIN)",
+          port: 9001,
         },
       ],
       deploy: {

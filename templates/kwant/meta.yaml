@@ -1,0 +1,50 @@
+name: kwant
+description:
+  kwant is an open-source (AGPL-3.0), self-hosted team of AI bots in one Rust
+  binary with SQLite and the web app built in. Bots hand work to each other with
+  @mentions, run routines on a schedule or from a webhook, and ask for approval
+  before risky steps. It works with your own AI accounts (Claude, Codex, Grok
+  CLI or API keys) or local models, and everything lives in one data volume.
+instructions: >-
+  Open the app at your assigned domain. The sign-in token was generated for you:
+  open this service's Environment tab in Easypanel and copy the value of
+  KWNT_API_TOKEN into the sign-in screen. Then add an AI provider (an API key,
+  or an Ollama address) in Settings so your bots can answer. Everything kwant
+  stores (chats, bots, routines, settings) is in the /data volume.
+changeLog:
+  - date: 2026-12-13
+    description: First Release
+links:
+  - label: Website
+    url: https://kwant.si
+  - label: Documentation
+    url: https://kwant.si/docs/install
+  - label: Github
+    url: https://github.com/alexsergivan/kwant
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: kwant
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/alexsergivan/kwnt:0.12.9
+    signInToken:
+      type: string
+      title: Sign-in Token
+      description:
+        The token you type on the sign-in screen (16 characters or more).
+        Auto-generated if left blank; find it in the service environment
+        variables after deployment.
+tags:
+  - AI
+  - Self-Hosted
+  - Automation
+  - Agent
+  - Assistant

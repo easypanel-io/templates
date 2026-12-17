@@ -1,8 +1,7 @@
 name: Redis Insight
-description:
-  Redis Insight is an ideal tool for developers who build with any Redis
-  deployments and who want to optimize their development process. Redis Insight
-  lets you visually browse and interact with data, take advantage of the
+description: Redis Insight is an ideal tool for developers who build with any
+  Redis deployments and who want to optimize their development process. Redis
+  Insight lets you visually browse and interact with data, take advantage of the
   advanced command line interface and diagnostic tools, and so much more.
 instructions: null
 changeLog:
@@ -18,9 +17,6 @@ links:
     url: https://hub.docker.com/r/redis/redisinsight
   - label: Configuration
     url: https://redis.io/docs/latest/operate/redisinsight/configuration
-contributors:
-  - name: Leonardo Gomide
-    url: https://github.com/leogomide
 
 schema:
   type: object
@@ -36,41 +32,6 @@ schema:
       type: string
       title: App Service Image
       default: redis/redisinsight:3.8.0
-
-benefits:
-  - title: Visual Data Exploration
-    description:
-      Easily browse, query, and manage Redis data structures through an
-      intuitive graphical interface.
-  - title: Faster Development
-    description:
-      Debug, test, and optimize Redis queries and workflows more efficiently
-      with built-in tools.
-  - title: Enhanced Productivity
-    description:
-      Gain insights into memory usage, performance, and data patterns to build
-      scalable applications.
-
-features:
-  - title: Visual Browser
-    description:
-      Navigate and manage keys, streams, hashes, sets, and other Redis data
-      types interactively.
-  - title: Advanced CLI
-    description:
-      Run Redis commands with autocomplete, syntax highlighting, and history
-      support.
-  - title: Performance Insights
-    description:
-      Analyze memory usage, latency, and command performance for optimization.
-  - title: Data Visualization
-    description:
-      View data trends, charts, and statistics directly from your Redis
-      instance.
-  - title: Multi-Deployment Support
-    description:
-      Connect to multiple Redis servers, including standalone, clustered, and
-      cloud-managed instances.
 
 tags:
   - Redis

@@ -1,9 +1,11 @@
+import { randomBytes } from "crypto";
 import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
+  const appKey = `base64:${randomBytes(32).toString("base64")}`;
   const vhostTemplate = `
 server {
     listen 80 default_server;
@@ -49,7 +51,7 @@ server {
         `APP_DEBUG=0`,
         `APP_URL=https://$(PROJECT_NAME)-${input.appServiceName}-nginx.$(EASYPANEL_HOST)`,
         `ASSET_URL=https://$(PROJECT_NAME)-${input.appServiceName}-nginx.$(EASYPANEL_HOST)`,
-        `APP_KEY=base64:VPtYClO6I4SyH6t79V1fWp9FDrX7WOCK2k+eJbHnTr8=`,
+        `APP_KEY=${appKey}`,
         `DB_TYPE=mysql`,
         `DB_STRICT=false`,
         `DB_HOST=$(PROJECT_NAME)_${input.appServiceName}-mysql`,
@@ -58,7 +60,6 @@ server {
         `DB_PASSWORD=${databasePassword}`,
         `QUEUE_CONNECTION=database`,
         `APP_CIPHER=aes-256-cbc`,
-        `APP_DEBUG=true`,
         `REQUIRE_HTTPS=false`,
         `PHANTOMJS_PDF_GENERATION=false`,
         `PDF_GENERATOR=snappdf`,

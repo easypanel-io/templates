@@ -1,5 +1,9 @@
 name: Didacta
-description: Didacta is a fair-code, self-hosted learning platform (LMS). It ships multi-tenant isolation enforced at the database level (PostgreSQL RLS), a public course catalog with checkout, enrollment and invitation flows, gamification, certificates, reporting and a module marketplace. The API and the web app run in a single container behind one domain.
+description: Didacta is a fair-code, self-hosted learning platform (LMS). It
+  ships multi-tenant isolation enforced at the database level (PostgreSQL RLS),
+  a public course catalog with checkout, enrollment and invitation flows,
+  gamification, certificates, reporting and a module marketplace. The API and
+  the web app run in a single container behind one domain.
 instructions: |
   The first account is created through a one-time setup link. After the deploy
   finishes, open:
@@ -25,9 +29,6 @@ links:
     url: https://docs.didacta.io
   - label: Github
     url: https://github.com/va360labs/didacta-io
-contributors:
-  - name: VA360 Labs
-    url: https://github.com/va360labs
 schema:
   type: object
   required:

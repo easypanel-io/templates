@@ -1,0 +1,41 @@
+name: Docling
+description: Docling parses and converts documents (PDF, DOCX, PPTX, HTML,
+  images and more) into structured formats like Markdown and JSON, with advanced
+  PDF understanding (layout, tables, reading order, formulas and code blocks).
+  This template runs Docling Serve, a FastAPI service that exposes Docling's
+  conversion pipeline over a REST API, with an optional web UI for trying
+  conversions interactively.
+instructions: Open `/ui` on your domain for the web UI, or call the REST API
+  directly (interactive docs at `/docs`). The API is protected by the generated
+  DOCLING_SERVE_API_KEY in the Environment tab. Send it in the `X-Api-Key`
+  header, or paste it into the Authentication field in the web UI.
+changeLog:
+  - date: "2026-10-20"
+    description: Initial release
+links:
+  - label: Website
+    url: https://docling-project.github.io/docling/
+  - label: Documentation
+    url: https://github.com/docling-project/docling-serve/blob/main/docs/configuration.md
+  - label: GitHub
+    url: https://github.com/docling-project/docling-serve
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: docling
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/docling-project/docling-serve-cpu:v1.30.0
+tags:
+  - Document Processing
+  - PDF
+  - AI
+  - Developer Tools
+  - Open Source

@@ -1,0 +1,59 @@
+name: Mosquitto
+description: Eclipse Mosquitto is a lightweight open-source message broker that
+  implements the MQTT protocol versions 5.0, 3.1.1 and 3.1. It is used to
+  connect IoT devices, sensors, home automation systems and backend services
+  through a simple publish and subscribe model, and is small enough to run on
+  anything from a Raspberry Pi to a large server. This template runs Mosquitto
+  with password authentication, persistent message storage, a plain MQTT port
+  and MQTT over secure WebSockets on the app domain.
+instructions: The username is set in the template form and the password is
+  generated on deploy. Both are in the MOSQUITTO_USERNAME and MOSQUITTO_PASSWORD
+  environment variables of the service, and changing them takes effect on the
+  next deploy. Browsers, dashboards and devices that support it can connect over
+  secure WebSockets at wss://your-domain on port 443. Plain MQTT is not
+  published by default because it sends the password unencrypted. Turn on
+  Publish Plain MQTT Port only for devices that can't use WebSockets, ideally on
+  a private network, and make sure that port is open in the server firewall.
+changeLog:
+  - date: 2026-11-17
+    description: First release
+links:
+  - label: Website
+    url: https://mosquitto.org
+  - label: Documentation
+    url: https://mosquitto.org/documentation/
+  - label: Github
+    url: https://github.com/eclipse-mosquitto/mosquitto
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - username
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: mosquitto
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: eclipse-mosquitto:2.1.2-alpine
+    username:
+      type: string
+      title: MQTT Username
+      default: mosquitto
+    publishMqttPort:
+      type: boolean
+      title: Publish Plain MQTT Port
+      description: Unencrypted MQTT for devices that can't use WebSockets.
+      default: false
+    mqttPort:
+      type: integer
+      title: MQTT Port on Host
+      default: 1883
+tags:
+  - IoT
+  - MQTT
+  - Message Broker
+  - Home Automation

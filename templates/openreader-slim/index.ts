@@ -9,8 +9,8 @@ import { Input } from "./meta";
 export function generate(input: Input): Output {
   const services: Services = [];
   const authSecret = randomString(32);
-  const minioRootUser = randomString(16);
-  const minioRootPassword = randomPassword();
+  const s3AccessKey = randomString(16);
+  const s3SecretKey = randomPassword();
 
   const runtimeSeedJson = JSON.stringify({
     version: 1,
@@ -42,8 +42,8 @@ export function generate(input: Input): Output {
         `S3_ENDPOINT=http://$(PROJECT_NAME)_${input.appServiceName}-s3:9000`,
         `S3_BUCKET=openreader-documents`,
         `S3_REGION=us-east-1`,
-        `S3_ACCESS_KEY_ID=${minioRootUser}`,
-        `S3_SECRET_ACCESS_KEY=${minioRootPassword}`,
+        `S3_ACCESS_KEY_ID=${s3AccessKey}`,
+        `S3_SECRET_ACCESS_KEY=${s3SecretKey}`,
         `S3_FORCE_PATH_STYLE=true`,
         `RUNTIME_SEED_JSON=${runtimeSeedJson}`,
       ].join("\n"),
@@ -89,14 +89,15 @@ export function generate(input: Input): Output {
       serviceName: `${input.appServiceName}-s3`,
       source: {
         type: "image",
-        image: input.s3ServiceImage,
+        image: "chrislusf/seaweedfs:4.48",
       },
       env: [
-        `MINIO_ROOT_USER=${minioRootUser}`,
-        `MINIO_ROOT_PASSWORD=${minioRootPassword}`,
+        `AWS_ACCESS_KEY_ID=${s3AccessKey}`,
+        `AWS_SECRET_ACCESS_KEY=${s3SecretKey}`,
       ].join("\n"),
       deploy: {
-        command: "server /data --console-address :9001",
+        command:
+          "/entrypoint.sh mini -dir=/data -s3.port=9000 -bucket=openreader-documents -master.telemetry=false -admin.ui=false",
       },
       mounts: [
         {

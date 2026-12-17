@@ -1,0 +1,40 @@
+name: SolidPing
+description: SolidPing monitors HTTP(S) endpoints, TCP/UDP ports, DNS records,
+  SSL certificates, ICMP ping, and databases, plus scriptable browser and
+  JavaScript checks. Alerts over email, Slack, Discord, Telegram, WhatsApp and
+  webhooks, with escalation policies and maintenance windows. Public status
+  pages, multi-user organizations, Uptime Kuma import. Single Go binary, SQLite
+  by default.
+instructions: >-
+  Log in with admin@solidping.io / solidpass. You are asked to change the
+  password on first login. Data is stored in SQLite under /data. The template
+  adds the NET_RAW capability so ICMP ping checks work.
+changeLog:
+  - date: 2026-10-06
+    description: first release
+links:
+  - label: Website
+    url: https://www.solidping.io
+  - label: Documentation
+    url: https://docs.solidping.io
+  - label: Github
+    url: https://github.com/fclairamb/solidping
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: solidping
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: fclairamb/solidping:0.38.0
+tags:
+  - Monitoring
+  - Self-hosted
+  - Uptime
+  - Status Page

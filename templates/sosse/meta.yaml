@@ -1,0 +1,39 @@
+name: Sosse
+description: Sosse is an open-source search engine and web crawler built on
+  Python and Django, with Selenium support for crawling JavaScript-heavy sites.
+  It indexes and searches web pages, documents, and private intranets, and can
+  archive pages for offline browsing, all under your own control.
+instructions: |
+  After deploy, open the app and sign in as admin with the ADMIN_PASSWORD from
+  the Environment tab. The password is only set when the admin user is first
+  created, so change it from the admin panel afterwards rather than in the
+  environment.
+  Add crawl policies and starting URLs under Admin > Crawl policies to begin
+  indexing.
+changeLog:
+  - date: 2026-10-19
+    description: First Release
+links:
+  - label: GitHub
+    url: https://github.com/biolds/sosse
+  - label: Documentation
+    url: https://sosse.readthedocs.io
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: sosse
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: biolds/sosse:1.14.2
+tags:
+  - Search Engine
+  - Web Crawler
+  - Self-Hosted
+  - Developer Tools

@@ -1,0 +1,36 @@
+name: Downtify
+description: Downtify is a self-hosted music downloader — paste a Spotify link
+  and get a perfectly tagged audio file. It resolves track metadata from
+  Spotify's public pages, finds the best match on YouTube Music, and downloads
+  it with embedded album art and metadata. No Spotify API key or account needed.
+instructions: >-
+  Open your domain, paste a Spotify track, album, or playlist link (or use
+  free-text search), and download. Downloaded files land on the "downloads"
+  volume with album art and metadata embedded; app settings and the playlist
+  monitor database live on the "data" volume.
+changeLog:
+  - date: 2026-09-04
+    description: first release
+links:
+  - label: GitHub
+    url: https://github.com/henriquesebastiao/downtify
+  - label: Documentation
+    url: https://github.com/henriquesebastiao/downtify#readme
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: downtify
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: henriquesebastiao/downtify:2.10.1
+tags:
+  - Music
+  - Media
+  - Self-Hosted
