@@ -18,6 +18,9 @@ changeLog:
   - date: "2026-04-01"
     description: "Initial release"
 
+  - date: 2026-12-17
+    description: Removed the unused MinIO image field (storage runs on
+      SeaweedFS).
 links:
   - label: "Website"
     url: "https://rxresu.me/"
@@ -33,7 +36,6 @@ schema:
   required:
     - appServiceName
     - appServiceImage
-    - minioServiceImage
   properties:
     appServiceName:
       type: string
@@ -44,11 +46,6 @@ schema:
       title: "App Service Image"
       default: "amruthpillai/reactive-resume:v4.4.5"
       description: "Image for the app service"
-    minioServiceImage:
-      type: string
-      title: "MinIO Service Image"
-      default: "minio/minio:RELEASE.2025-09-07T16-13-09Z"
-      description: "Image for the internal MinIO storage service"
     disableSignups:
       type: boolean
       title: "Disable Public Signups"
@@ -59,7 +56,6 @@ schema:
       title: "Disable Email Authentication"
       default: false
       description: "Disable email/password authentication (OAuth only)"
-
 tags:
   - "Resume Builder"
   - "CV"

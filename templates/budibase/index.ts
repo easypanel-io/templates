@@ -11,8 +11,8 @@ export function generate(input: Input): Output {
 
   const apiEncryptionKey = randomString(32);
   const jwtSecret = randomString(32);
-  const minioRootUser = "budibase";
-  const minioRootPassword = "password";
+  const minioRootUser = randomString(16);
+  const minioRootPassword = randomPassword();
   const couchDbPassword = randomPassword();
   const couchDbUser = "budibase";
   const redisPassword = randomPassword();
@@ -54,13 +54,12 @@ export function generate(input: Input): Output {
     data: {
       serviceName: `${input.appServiceName}-minio`,
       env: [
-        `MINIO_ROOT_USER=${minioRootUser}`,
-        `MINIO_ROOT_PASSWORD=${minioRootPassword}`,
-        `MINIO_BROWSER=on`,
+        `AWS_ACCESS_KEY_ID=${minioRootUser}`,
+        `AWS_SECRET_ACCESS_KEY=${minioRootPassword}`,
       ].join("\n"),
       source: {
         type: "image",
-        image: "quay.io/minio/minio:latest",
+        image: "chrislusf/seaweedfs:4.48",
       },
       mounts: [
         {
@@ -69,18 +68,9 @@ export function generate(input: Input): Output {
           mountPath: "/data",
         },
       ],
-      domains: [
-        {
-          host: "console-$(EASYPANEL_DOMAIN)",
-          port: 9001,
-        },
-        {
-          host: "$(EASYPANEL_DOMAIN)",
-          port: 9000,
-        },
-      ],
       deploy: {
-        command: `minio server /data --console-address ":9001"`,
+        command:
+          "/entrypoint.sh mini -dir=/data -s3.port=9000 -master.telemetry=false -admin.ui=false",
       },
     },
   });
@@ -161,7 +151,7 @@ export function generate(input: Input): Output {
       ].join("\n"),
       source: {
         type: "image",
-        image: "budibase/proxy",
+        image: "budibase/proxy:v3.45.0",
       },
       domains: [
         {

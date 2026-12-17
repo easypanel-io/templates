@@ -5,7 +5,8 @@ description: Unsend is a self-hosted, alternative email-sending platform that
   emails (such as newsletters and product updates), and handle subscriptions
   seamlessly. Future updates aim to support additional communication channels,
   including SMS, push notifications, and WhatsApp.
-instructions: You can use Minio for S3 Compatibility and provide AWS like credentials for it.
+instructions: Unsend has been renamed to useSend. For new installs, use the useSend
+  template instead.
 changeLog:
   - date: 2025-03-17
     description: First Release (v1.4.0)
@@ -13,6 +14,9 @@ changeLog:
     description: Version bumped to v1.5.4
   - date: 2025-12-29
     description: Version bumped to v1.5.5
+  - date: 2026-12-17
+    description: Removed the unused, publicly exposed MinIO service (its image
+      was removed from Docker Hub).
 links:
   - label: Documentation
     url: https://unsend.dev/
@@ -28,9 +32,6 @@ schema:
     - defaultRegion
     - githubId
     - githubSecret
-    - minioRootUsername
-    - minioRootPassword
-    - minioImage
   properties:
     appServiceName:
       type: string
@@ -60,21 +61,6 @@ schema:
       type: string
       title: Github Secret
       description: This is the GitHub Secret associated with your GitHub account.
-    minioImage:
-      type: string
-      title: Minio Image
-      default: minio/minio:RELEASE.2025-02-28T09-55-16Z
-      description: This is the Minio image to be used for storing email attachments and
-    minioRootUsername:
-      type: string
-      title: Minio Root Username
-      default: admin
-      description: This is the Minio root username for accessing the Minio storage.
-    minioRootPassword:
-      type: string
-      title: Minio Root Password
-      default: admin
-      description: This is the Minio root password for accessing the Minio storage.
 tags:
   - Email
   - Self-Hosted
