@@ -16,7 +16,7 @@ links:
     url: https://rowflare.com/
   - label: Documentation
     url: https://rowflare.com/docs/self-hosting/
-  - label: Github
+  - label: GitHub
     url: https://github.com/rowflare/rowflare
 schema:
   type: object
@@ -31,7 +31,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: rowflare/rowflare:sha-d7a4683
+      default: rowflare/rowflare:0.1.0
 tags:
   - No-Code
   - Databases
