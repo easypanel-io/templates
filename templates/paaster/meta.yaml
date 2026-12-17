@@ -15,6 +15,9 @@ changeLog:
     description: Version bumped to 3.2.0
   - date: 2026-11-09
     description: Version bumped to 3.6.2
+  - date: 2026-12-17
+    description: Removed the unused MinIO image field (storage runs on
+      SeaweedFS).
 links:
   - label: GitHub
     url: https://github.com/WardPearce/paaster
@@ -28,7 +31,6 @@ schema:
     - appServiceName
     - appServiceImage
     - mongoImage
-    - minioImage
   properties:
     appServiceName:
       type: string
@@ -42,10 +44,6 @@ schema:
       type: string
       title: MongoDB Image
       default: mongo:8.3.1
-    minioImage:
-      type: string
-      title: MinIO Image
-      default: quay.io/minio/minio:RELEASE.2025-09-07T16-13-09Z
 tags:
   - Pastebin
   - Privacy

@@ -67,41 +67,5 @@ export function generate(input: Input): Output {
     },
   });
 
-  services.push({
-    type: "app",
-    data: {
-      serviceName: `${input.appServiceName}-minio`,
-      env: [
-        "MINIO_SERVER_URL=https://$(EASYPANEL_DOMAIN)",
-        `MINIO_ROOT_USER=${input.minioRootUsername}`,
-        `MINIO_ROOT_PASSWORD=${input.minioRootPassword}`,
-      ].join("\n"),
-      source: {
-        type: "image",
-        image: input.minioImage,
-      },
-      mounts: [
-        {
-          type: "volume",
-          name: "data",
-          mountPath: "/data",
-        },
-      ],
-      domains: [
-        {
-          host: "console-$(EASYPANEL_DOMAIN)",
-          port: 9001,
-        },
-        {
-          host: "$(EASYPANEL_DOMAIN)",
-          port: 9000,
-        },
-      ],
-      deploy: {
-        command: `minio server /data --console-address ":9001"`,
-      },
-    },
-  });
-
   return { services };
 }

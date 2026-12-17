@@ -33,6 +33,10 @@ changeLog:
   - date: 2026-09-15
     description: Version bumped to 3.45.0; fixed MinIO image (minio/minio was
       removed from Docker Hub, moved to quay.io/minio/minio)
+  - date: 2026-12-17
+    description: Replaced MinIO with SeaweedFS (S3-compatible) since the MinIO
+      images are no longer public; generated storage credentials and pinned the
+      proxy image.
 links:
   - label: Website
     url: https://budibase.com/

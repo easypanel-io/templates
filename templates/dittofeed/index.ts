@@ -1,15 +1,11 @@
-import {
-  Output,
-  randomPassword,
-  randomString,
-  Services,
-} from "~templates-utils";
+import { randomBytes } from "crypto";
+import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
-  const secretKey = randomString(32);
+  const secretKey = randomBytes(32).toString("base64");
 
   const app_envs = [
     `BOOTSTRAP=true`,
@@ -104,42 +100,6 @@ export function generate(input: Input): Output {
           type: "volume",
           name: "clickhouse_logs",
           mountPath: "/var/log/clickhouse-server",
-        },
-      ],
-    },
-  });
-
-  services.push({
-    type: "app",
-    data: {
-      serviceName: `${input.appServiceName}-minio`,
-      env: [
-        `MINIO_SERVER_URL=https://$(EASYPANEL_DOMAIN)`,
-        `MINIO_ROOT_USER=${input.minioUser}`,
-        `MINIO_ROOT_PASSWORD=${input.minioPassword}`,
-      ].join("\n"),
-      source: {
-        type: "image",
-        image: input.minioImage,
-      },
-      deploy: {
-        command: 'minio server /data --console-address ":9001"',
-      },
-      domains: [
-        {
-          host: "console-$(EASYPANEL_DOMAIN)",
-          port: 9001,
-        },
-        {
-          host: "$(EASYPANEL_DOMAIN)",
-          port: 9000,
-        },
-      ],
-      mounts: [
-        {
-          type: "volume",
-          name: "data",
-          mountPath: "/data",
         },
       ],
     },

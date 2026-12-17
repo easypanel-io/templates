@@ -19,6 +19,9 @@ changeLog:
     description: Version bumped to 3.142
   - date: 2026-02-21
     description: Version bumped to 3.155
+  - date: 2026-12-17
+    description: Removed the unused MinIO image field (storage runs on
+      SeaweedFS).
 links:
   - label: Documentation
     url: https://langfuse.com/docs
@@ -32,7 +35,6 @@ schema:
     - appServiceImage
     - workerImage
     - clickHouseImage
-    - minioImage
     - clickHouseUser
     - clickHousePassword
     - minioUser
@@ -54,10 +56,6 @@ schema:
       type: string
       title: App Service Image
       default: clickhouse/clickhouse-server
-    minioImage:
-      type: string
-      title: App Service Image
-      default: minio/minio:latest
     clickHouseUser:
       type: string
       title: Click House User
@@ -74,7 +72,6 @@ schema:
       type: string
       title: Minio Password
       default: password
-
 tags:
   - Observability
   - Self-Hosted

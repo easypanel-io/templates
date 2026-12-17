@@ -15,6 +15,9 @@ instructions: After deployment, open the web UI at your configured domain. On
 changeLog:
   - date: 2026-06-30
     description: first release
+  - date: 2026-12-17
+    description: Replaced MinIO with SeaweedFS (S3-compatible) since the MinIO
+      images are no longer public.
 links:
   - label: Website
     url: https://openreader.richardr.dev
@@ -28,7 +31,6 @@ schema:
     - appServiceName
     - appServiceImage
     - kokoroServiceImage
-    - s3ServiceImage
   properties:
     appServiceName:
       type: string
@@ -42,10 +44,6 @@ schema:
       type: string
       title: Kokoro TTS Image
       default: ghcr.io/remsky/kokoro-fastapi-cpu:v0.2.4
-    s3ServiceImage:
-      type: string
-      title: S3 Storage Image
-      default: minio/minio:RELEASE.2025-09-07T16-13-09Z
 tags:
   - Documents
   - Text-to-Speech

@@ -1,8 +1,15 @@
-import { Output, Services } from "~templates-utils";
+import {
+  Output,
+  randomPassword,
+  randomString,
+  Services,
+} from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
+  const s3AccessKey = randomString(16);
+  const s3SecretKey = randomPassword();
 
   services.push({
     type: "app",
@@ -14,7 +21,9 @@ export function generate(input: Input): Output {
       },
       env: [
         `ETCD_ENDPOINTS=$(PROJECT_NAME)_${input.appServiceName}-etcd:2379`,
-        `MINIO_ADDRESS=$(PROJECT_NAME)_${input.appServiceName}-minio:9000`,
+        `MINIO_ADDRESS=$(PROJECT_NAME)-${input.appServiceName}-minio:9000`,
+        `MINIO_ACCESSKEYID=${s3AccessKey}`,
+        `MINIO_SECRETACCESSKEY=${s3SecretKey}`,
       ].join("\n"),
       mounts: [
         {
@@ -42,13 +51,6 @@ export function generate(input: Input): Output {
         "ETCD_AUTO_COMPACTION_RETENTION=1000",
         "ETCD_QUOTA_BACKEND_BYTES=4294967296",
       ].join("\n"),
-      ports: [
-        {
-          published: 2379,
-          target: 2379,
-          protocol: "tcp",
-        },
-      ],
       mounts: [
         {
           type: "volume",
@@ -69,22 +71,22 @@ export function generate(input: Input): Output {
       serviceName: `${input.appServiceName}-minio`,
       source: {
         type: "image",
-        image: input.minioImage,
+        image: "chrislusf/seaweedfs:4.48",
       },
       env: [
-        `MINIO_ACCESS_KEY=${input.minioAccessKey}`,
-        `MINIO_SECRET_KEY=${input.minioSecretKey}`,
+        `AWS_ACCESS_KEY_ID=${s3AccessKey}`,
+        `AWS_SECRET_ACCESS_KEY=${s3SecretKey}`,
       ].join("\n"),
-
       mounts: [
         {
           type: "volume",
           name: "minio_data",
-          mountPath: "/minio_data",
+          mountPath: "/data",
         },
       ],
       deploy: {
-        command: "minio server /minio_data",
+        command:
+          "/entrypoint.sh mini -dir=/data -s3.port=9000 -bucket=a-bucket -master.telemetry=false -admin.ui=false",
       },
     },
   });
