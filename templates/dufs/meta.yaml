@@ -1,9 +1,8 @@
 name: Dufs
-description:
-  Dufs is a distinctive file server that supports static file serving,
-  uploading, searching, access control, and WebDAV — a fast, single-binary
-  alternative to running a full cloud storage suite when you just need to browse
-  and share a directory.
+description: Dufs is a distinctive file server that supports static file
+  serving, uploading, searching, access control, and WebDAV — a fast,
+  single-binary alternative to running a full cloud storage suite when you just
+  need to browse and share a directory.
 instructions: >-
   Files placed in the "data" volume are served at your domain. Anyone can browse
   and download them, while uploads and deletes (when enabled below) need a
@@ -18,9 +17,6 @@ links:
     url: https://github.com/sigoden/dufs
   - label: Documentation
     url: https://github.com/sigoden/dufs#readme
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -63,24 +59,6 @@ schema:
       type: boolean
       title: Require Login To View
       default: false
-benefits:
-  - title: Single Static Binary
-    description: A ~6MB Rust binary with no runtime dependencies.
-  - title: Fine-Grained Access Control
-    description:
-      Per-directory read/write rules, with optional username/password
-      protection.
-  - title: WebDAV Support
-    description: Mount your served directory as a network drive over WebDAV.
-features:
-  - title: Upload & Search
-    description:
-      Optionally allow visitors to upload files and search across the served
-      directory.
-  - title: Archive Downloads
-    description: Download entire folders as a zip archive on demand.
-  - title: CORS Support
-    description: Enable CORS for use from browser-based apps.
 tags:
   - File Sharing
   - File Server

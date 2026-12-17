@@ -1,6 +1,5 @@
 name: Tymeslot
-description:
-  Tymeslot is an open-source meeting scheduling platform built with
+description: Tymeslot is an open-source meeting scheduling platform built with
   Elixir/Phoenix LiveView — a self-hosted alternative to Calendly with booking
   pages, availability rules, and calendar integrations.
 instructions: >-
@@ -22,9 +21,6 @@ links:
     url: https://github.com/Tymeslot/tymeslot
   - label: Documentation
     url: https://github.com/Tymeslot/tymeslot/blob/main/README-Docker.md
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/AhsonShaikh-Easypanel
 schema:
   type: object
   required:
@@ -50,8 +46,7 @@ schema:
     smtpHost:
       type: string
       title: SMTP Host
-      description:
-        Optional. Leave blank to catch emails in the bundled MailHog inbox
+      description: Optional. Leave blank to catch emails in the bundled MailHog inbox
         instead of sending them for real.
     smtpPort:
       type: number
@@ -60,35 +55,13 @@ schema:
     smtpUsername:
       type: string
       title: SMTP Username
-      description:
-        Required if SMTP Host is set — Tymeslot refuses to start with a blank
-        value, even against relays that don't check it.
+      description: Required if SMTP Host is set — Tymeslot refuses to start with a
+        blank value, even against relays that don't check it.
     smtpPassword:
       type: string
       title: SMTP Password
-      description:
-        Required if SMTP Host is set — Tymeslot refuses to start with a blank
-        value, even against relays that don't check it.
-benefits:
-  - title: Self-Contained
-    description:
-      PostgreSQL runs bundled in the same container — no separate database
-      service to manage.
-  - title: Calendly Alternative
-    description:
-      Booking pages, availability rules, and calendar sync without a monthly
-      subscription.
-  - title: Open Source
-    description: No seat limits, no paywalled core features.
-features:
-  - title: Availability Rules
-    description: Set working hours, buffers, and booking limits per event type.
-  - title: Calendar Integrations
-    description: Sync with external calendars to avoid double-booking.
-  - title: Data-at-Rest Encryption
-    description:
-      Stored credentials are encrypted with a dedicated key, independent of the
-      session secret.
+      description: Required if SMTP Host is set — Tymeslot refuses to start with a
+        blank value, even against relays that don't check it.
 tags:
   - Scheduling
   - Productivity

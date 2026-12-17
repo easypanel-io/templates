@@ -1,9 +1,8 @@
 name: IntelOwl
-description:
-  IntelOwl is an open-source threat intelligence platform for managing
-  indicators of compromise. It integrates dozens of OSINT analyzers (VirusTotal,
-  AbuseIPDB, MISP, YARA, and many more) behind a single REST API and web
-  dashboard, letting you scan observables and files and pivot across the
+description: IntelOwl is an open-source threat intelligence platform for
+  managing indicators of compromise. It integrates dozens of OSINT analyzers
+  (VirusTotal, AbuseIPDB, MISP, YARA, and many more) behind a single REST API
+  and web dashboard, letting you scan observables and files and pivot across the
   results.
 instructions: |
   The uwsgi service runs the database migrations when it starts, and the
@@ -27,9 +26,6 @@ links:
     url: https://github.com/intelowlproject/IntelOwl
   - label: Documentation
     url: https://intelowl.readthedocs.io
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -59,25 +55,6 @@ schema:
       type: string
       title: Cache Service Image
       default: redis:6.2.7-alpine
-benefits:
-  - title: Unified threat intelligence
-    description: Query dozens of OSINT sources and analyzers from one dashboard.
-  - title: REST API first
-    description: Automate scans and pull results programmatically.
-  - title: Open source
-    description: Free and self-hostable, maintained by The Honeynet Project.
-features:
-  - title: Analyzer and connector plugins
-    description:
-      Run observable/file analyzers and forward results to external tools like
-      MISP or OpenCTI.
-  - title: Playbooks
-    description:
-      Chain multiple analyzers together into a reusable scan workflow.
-  - title: Background job processing
-    description: Celery workers and beat scheduler handle async analysis jobs.
-  - title: Real-time job updates
-    description: Daphne/WebSocket support streams live job status to the UI.
 tags:
   - Security
   - Threat Intelligence

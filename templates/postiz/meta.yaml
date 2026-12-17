@@ -1,14 +1,12 @@
 name: Postiz
-description:
-  Postiz is a modern, self-hosted social media management platform that helps
-  you schedule, publish, and analyze content across multiple social networks. It
-  provides a unified dashboard for managing posts, tracking engagement, and
-  optimizing your social media strategy.
-instructions:
-  The first start takes a few minutes while Temporal creates its database schema
-  and Elasticsearch starts; until then Postiz may return 502 errors. At least 4
-  GB of RAM is recommended for the whole stack. You can modify the settings by
-  adding the env variables provided.
+description: Postiz is a modern, self-hosted social media management platform
+  that helps you schedule, publish, and analyze content across multiple social
+  networks. It provides a unified dashboard for managing posts, tracking
+  engagement, and optimizing your social media strategy.
+instructions: The first start takes a few minutes while Temporal creates its
+  database schema and Elasticsearch starts; until then Postiz may return 502
+  errors. At least 4 GB of RAM is recommended for the whole stack. You can
+  modify the settings by adding the env variables provided.
 changeLog:
   - date: 2025-04-28
     description: Initial release
@@ -21,10 +19,9 @@ changeLog:
   - date: 2026-05-05
     description: Version bumped to v2.21.7
   - date: 2026-11-09
-    description:
-      Version bumped to v2.25.3. Added Temporal (auto-setup, PostgreSQL 16 and
-      Elasticsearch) required since Postiz v2.12, and fixed volumes to persist
-      /uploads and /config.
+    description: Version bumped to v2.25.3. Added Temporal (auto-setup, PostgreSQL
+      16 and Elasticsearch) required since Postiz v2.12, and fixed volumes to
+      persist /uploads and /config.
 links:
   - label: Website
     url: https://postiz.com
@@ -36,9 +33,6 @@ links:
     url: https://hub.docker.com/r/postiz/postiz
   - label: Environment Variables
     url: https://github.com/gitroomhq/postiz-app/blob/main/.env.example
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
@@ -63,30 +57,6 @@ schema:
       type: string
       title: Temporal Elasticsearch Service Image
       default: elasticsearch:7.17.28
-benefits:
-  - title: Centralized Management
-    description: Manage all your social media accounts from a single dashboard
-  - title: Content Scheduling
-    description: Plan and schedule posts across multiple platforms in advance
-  - title: Analytics & Insights
-    description: Track performance and engagement metrics across all platforms
-  - title: Team Collaboration
-    description: Work together with your team on content creation and approval
-features:
-  - title: Multi-platform Support
-    description: Connect and manage accounts on major social networks
-  - title: Content Calendar
-    description: Visual calendar for planning and scheduling posts
-  - title: Media Library
-    description: Organize and manage your media assets
-  - title: Analytics Dashboard
-    description: Comprehensive analytics and reporting tools
-  - title: Content Templates
-    description: Create and save reusable content templates
-  - title: Approval Workflows
-    description: Set up custom approval processes for content
-  - title: API Access
-    description: Integrate with other tools through RESTful API
 tags:
   - Social Media
   - Content Management

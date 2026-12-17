@@ -1,17 +1,15 @@
 name: Dittofeed
-description:
-  Dittofeed is an advanced, self-hosted customer engagement platform designed to
-  streamline and enhance your marketing automation workflows. It empowers
-  businesses with real-time insights, robust data-driven personalization, and
-  multi-channel communication tools, including email, SMS, and push
-  notifications. Dittofeed offers a user-friendly interface, powerful API
-  integrations, and extensive customization options, making it ideal for
+description: Dittofeed is an advanced, self-hosted customer engagement platform
+  designed to streamline and enhance your marketing automation workflows. It
+  empowers businesses with real-time insights, robust data-driven
+  personalization, and multi-channel communication tools, including email, SMS,
+  and push notifications. Dittofeed offers a user-friendly interface, powerful
+  API integrations, and extensive customization options, making it ideal for
   organizations of all sizes. By providing a self-hosted solution, Dittofeed
   ensures data privacy and compliance while giving you full control over your
   infrastructure and customer data.
-instructions:
-  Please remove the bootstrap environment variable after the initial setup is
-  complete.
+instructions: Please remove the bootstrap environment variable after the initial
+  setup is complete.
 changeLog:
   - date: 2025-01-03
     description: Template Release
@@ -21,6 +19,9 @@ changeLog:
     description: Version bumped to v0.23.0
   - date: 2026-02-16
     description: Added Bootstrap environment variable
+  - date: 2026-12-17
+    description: Removed the unused MinIO service (its image was removed from
+      Docker Hub) and fixed the SECRET_KEY format (32 random bytes, base64).
 links:
   - label: Website
     url: https://dittofeed.com
@@ -28,25 +29,18 @@ links:
     url: https://docs.dittofeed.com/introduction
   - label: Github
     url: https://github.com/dittofeed/dittofeed
-
-contributors:
-  - name: Ahson Shaikh
-    url: https://github.com/Ahson-Shaikh
 schema:
   type: object
   required:
     - appServiceName
     - appServiceImage
     - clickHouseImage
-    - minioImage
     - temporalImage
     - temporalUiImage
     - defaultWorkspaceName
     - dittofeedPassword
     - clickHouseUser
     - clickHousePassword
-    - minioUser
-    - minioPassword
   properties:
     appServiceName:
       type: string
@@ -60,10 +54,6 @@ schema:
       type: string
       title: Clickhouse Service Image
       default: clickhouse/clickhouse-server:23.8.8.20-alpine
-    minioImage:
-      type: string
-      title: Minio Service Image
-      default: minio/minio:RELEASE.2025-07-23T15-54-02Z
     temporalImage:
       type: string
       title: Temporal Service Image
@@ -88,47 +78,6 @@ schema:
       type: string
       title: Click House Password
       default: clickhouse
-    minioUser:
-      type: string
-      title: Minio User
-      default: admin
-    minioPassword:
-      type: string
-      title: Minio Password
-      default: password
-benefits:
-  - title: Streamlined Marketing Automation
-    description:
-      Dittofeed simplifies customer engagement by providing an intuitive way to
-      manage, analyze, and optimize your marketing workflows across multiple
-      channels.
-  - title: Self-Hosted Flexibility
-    description:
-      Maintain full control over your customer data and operations with a
-      self-hosted setup that ensures privacy and compliance.
-  - title: Enhanced Customer Insights
-    description:
-      Gain valuable insights into customer behavior and engagement with detailed
-      analytics and reporting tools.
-
-features:
-  - title: Powerful API Access
-    description:
-      Seamlessly integrate Dittofeed into your existing systems using its robust
-      API for efficient data handling and personalized communications.
-  - title: Multi-Channel Communication
-    description:
-      Engage with customers through email, SMS, push notifications, and other
-      channels, all from a unified platform.
-  - title: Customizable Campaigns
-    description:
-      Tailor your marketing campaigns with dynamic content, audience
-      segmentation, and automated triggers to maximize engagement.
-  - title: Real-Time Analytics
-    description:
-      Monitor campaign performance with real-time metrics, user interactions,
-      and conversion tracking for data-driven decision-making.
-
 tags:
   - Marketing Automation
   - Self-Hosted

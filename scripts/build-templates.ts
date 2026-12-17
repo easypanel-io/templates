@@ -20,7 +20,6 @@ async function run() {
     });
 
     const logo = getLogo(`./templates/${item}/assets`);
-    const screenshots = getScreenshots(`./templates/${item}/assets`);
 
     await writeFile(
       `./templates/${item}/meta.ts`,
@@ -31,7 +30,6 @@ async function run() {
           `export const meta = ${JSON.stringify({
             ...meta,
             logo,
-            screenshots,
           })}`,
           ``,
           types,
@@ -76,11 +74,6 @@ async function generateIndex(items: string[]) {
 function getLogo(dir: string) {
   const files = glob.sync(dir + "/logo.{png,svg}");
   return files[0]?.split("/").pop() ?? null;
-}
-
-function getScreenshots(dir: string) {
-  const files = glob.sync(dir + "/screenshot*.{png,jpg,gif}");
-  return files.map((file) => file.split("/").pop());
 }
 
 function snakeCase(str: string) {
