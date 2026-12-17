@@ -5,22 +5,31 @@ description: Minio is an open-source, self-hosted object storage solution
   organizations to build their private cloud infrastructure. With its
   user-friendly interface and robust features, Minio allows seamless storage and
   retrieval of large amounts of data while offering secure access controls.
-instructions: null
+instructions: MinIO no longer publishes official container images, so this
+  template uses pgsty/minio, a maintained community build of the MinIO server
+  that keeps the web console. The S3 API is served on the main domain and the
+  console on the console- domain. Log in with the username you chose and the
+  MINIO_ROOT_PASSWORD from the service's Environment tab.
 changeLog:
   - date: 2024-01-03
     description: first release
+  - date: 2026-12-17
+    description: Switched to the pgsty/minio community image (minio/minio was
+      removed from Docker Hub), pinned the version, generated the root password
+      and made the S3 API the primary domain.
 links:
   - label: Documentation
     url: https://min.io/docs/minio/linux/index.html
-  - label: Github
+  - label: GitHub
     url: https://github.com/minio/minio
+  - label: Image Source
+    url: https://github.com/pgsty/minio
 schema:
   type: object
   required:
     - appServiceName
     - appServiceImage
     - username
-    - password
   properties:
     appServiceName:
       type: string
@@ -29,12 +38,8 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: minio/minio:latest
+      default: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
     username:
       type: string
       title: Username
       default: admin
-    password:
-      type: string
-      title: Password
-      default: password
