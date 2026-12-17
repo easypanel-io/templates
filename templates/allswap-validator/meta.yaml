@@ -1,0 +1,39 @@
+name: AllSwap Address Validator
+description: AllSwap MultiChain Address Validator is an open-source, stateless
+  HTTP and CLI verification microservice for validating cryptocurrency wallet
+  address syntax, cryptographic checksums (EIP-55, Base58Check, Bech32/Bech32m,
+  StrKey), mandatory custodial Memo / Destination Tag routing rules (XRP, XLM,
+  ATOM, TON, HBAR, EOS), and prefix/suffix vanity address-poisoning lookalike
+  detection across 46+ blockchain networks.
+instructions:
+changeLog:
+  - date: 2026-11-27
+    description: First release
+links:
+  - label: Website
+    url: https://allswap.io
+  - label: Documentation
+    url: https://allswap.io/docs
+  - label: Online Tool
+    url: https://allswap.io/tools/address-validator
+  - label: Github
+    url: https://github.com/zhangglnuo-art/multichain-memo-address-validator
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: allswap-validator
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: node:22-alpine
+tags:
+  - Security
+  - API
+  - Blockchain
+  - Open Source
