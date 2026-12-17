@@ -1,0 +1,49 @@
+name: InsForge
+description: InsForge is an open-source backend platform built for AI coding
+  agents. It gives an agent everything a full-stack app needs behind one API,
+  including a Postgres database with a REST layer, authentication, file storage,
+  edge functions, realtime and an AI model gateway, and exposes it through an
+  MCP server so tools like Claude Code, Cursor and Codex can create tables,
+  deploy functions and wire up auth on their own.
+
+instructions: Open the domain and sign in with the username admin and the
+  ROOT_ADMIN_PASSWORD from the app service environment. The first start runs the
+  database migrations, so give it a minute. The ACCESS_API_KEY and
+  ACCESS_ANON_KEY in the same environment are the keys for the CLI, SDKs and the
+  MCP server. File uploads are stored in a local volume; set the S3_* variables
+  if you want to use S3 instead.
+
+changeLog:
+  - date: 2026-12-07
+    description: Template Release
+
+links:
+  - label: Website
+    url: https://insforge.dev
+  - label: Documentation
+    url: https://docs.insforge.dev
+  - label: Github
+    url: https://github.com/InsForge/InsForge
+
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: insforge
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/insforge/insforge-oss:v2.3.5
+
+tags:
+  - Backend
+  - BaaS
+  - AI
+  - Database
+  - Postgres
+  - MCP
