@@ -16,6 +16,8 @@ instructions: After deployment, connect to TimescaleDB using your app domain on
 changeLog:
   - date: 2025-03-26
     description: Initial template release
+  - date: 2026-12-17
+    description: Version bumped to pg18
 links:
   - label: Website
     url: https://www.timescale.com/
@@ -37,7 +39,7 @@ schema:
     appServiceImage:
       type: string
       title: TimescaleDB Image
-      default: timescale/timescaledb-ha:pg17
+      default: timescale/timescaledb-ha:pg18
     dbPassword:
       type: string
       title: Database Password

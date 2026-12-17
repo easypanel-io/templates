@@ -22,6 +22,8 @@ changeLog:
     description: Update to 7.1.1-apache
   - date: 2026-11-09
     description: Version bumped to 7.2.2-apache
+  - date: 2026-12-17
+    description: Version bumped to 7.2.4-apache
 links:
   - label: Github
     url: https://github.com/mautic/mautic
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: mautic/mautic:7.2.2-apache
+      default: mautic/mautic:7.2.4-apache
     databaseServiceName:
       type: string
       title: Database Service Name

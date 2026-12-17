@@ -19,6 +19,8 @@ changeLog:
     description: Initial release (v0.31.0)
   - date: 2026-11-09
     description: Version bumped to v0.32.0
+  - date: 2026-12-17
+    description: Version bumped to v0.35.0
 links:
   - label: Website
     url: https://mini-qr-code-generator.vercel.app
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/lyqht/mini-qr:v0.32.0
+      default: ghcr.io/lyqht/mini-qr:v0.35.0
 tags:
   - QR Code
   - Generator

@@ -9,6 +9,8 @@ instructions: null
 changeLog:
   - date: 2025-06-10
     description: Template Release
+  - date: 2026-12-17
+    description: Version bumped to v5.2.0
 
 links:
   - label: Website
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: localai/localai:v2.29.0-aio-cpu
+      default: localai/localai:v5.2.0
     debugMode:
       type: boolean
       title: Debug Mode

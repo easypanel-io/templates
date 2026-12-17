@@ -16,6 +16,8 @@ instructions: Open /register right after the deployment — the first account
 changeLog:
   - date: 2026-09-14
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 2.6.0
 links:
   - label: Website
     url: https://openlmnp.fr
@@ -36,6 +38,6 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: manganate06/openlmnp:1.6.6
+      default: manganate06/openlmnp:2.6.0
 tags:
   - Finance

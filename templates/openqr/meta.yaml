@@ -13,6 +13,8 @@ instructions: Open the app URL and use the generator. Everything runs
 changeLog:
   - date: 2026-09-16
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 1.1.0
 links:
   - label: Website
     url: https://openqr.uk
@@ -31,7 +33,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/open-qr/openqr:1.0.1
+      default: ghcr.io/open-qr/openqr:1.1.0
 tags:
   - Open Source
   - Productivity

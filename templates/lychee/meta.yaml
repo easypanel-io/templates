@@ -19,6 +19,8 @@ changeLog:
     description: Version bumped to v6.10.4
   - date: 2026-11-10
     description: Version bumped to v7.13.0
+  - date: 2026-12-17
+    description: Version bumped to v7.13.1
 links:
   - label: Website
     url: https://lycheeorg.github.io/
@@ -42,7 +44,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lycheeorg/lychee:v7.13.0
+      default: lycheeorg/lychee:v7.13.1
     databaseType:
       type: string
       title: Database Type

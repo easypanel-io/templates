@@ -21,6 +21,8 @@ changeLog:
     description: Version bumped to 11.2.11-apache
   - date: 2026-11-06
     description: Version bumped to 11.4.11-apache
+  - date: 2026-12-17
+    description: Version bumped to 11.5.1-apache
 links:
   - label: Website
     url: https://www.drupal.org/
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: drupal:11.4.11-apache
+      default: drupal:11.5.1-apache
 tags:
   - Content Management
   - Website Development

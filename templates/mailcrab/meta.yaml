@@ -30,6 +30,8 @@ changeLog:
     description: Version bumped to v1.6.5
   - date: 2026-11-09
     description: Version bumped to v1.10.0
+  - date: 2026-12-17
+    description: Version bumped to v1.11.0
 links:
   - label: Github
     url: https://github.com/tweedegolf/mailcrab
@@ -46,6 +48,6 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: marlonb/mailcrab:v1.10.0
+      default: marlonb/mailcrab:v1.11.0
 tags:
   - Email

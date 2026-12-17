@@ -14,6 +14,8 @@ changeLog:
     description: Version bumped to 4.6.5
   - date: 2026-11-06
     description: Version bumped to 4.11.0
+  - date: 2026-12-17
+    description: Version bumped to 4.12.1
 
 links:
   - label: Official Website
@@ -38,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: formio/formio:4.11.0
+      default: formio/formio:4.12.1
       description: Form.io Docker image
     rootEmail:
       type: string

@@ -18,6 +18,8 @@ changeLog:
     description: Version bumped to 2.5.11
   - date: 2026-11-09
     description: Version bumped to 2.5.22
+  - date: 2026-12-17
+    description: Version bumped to 2.5.28
 links:
   - label: Documentation
     url: https://poste.io/docs
@@ -47,7 +49,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: analogic/poste.io:2.5.22
+      default: analogic/poste.io:2.5.28
     customHttpPort:
       type: string
       title: Custom HTTP Port

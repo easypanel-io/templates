@@ -16,6 +16,8 @@ changeLog:
     description: Version bumped to 4.1.1
   - date: 2026-11-09
     description: Version bumped to 4.1.4
+  - date: 2026-12-17
+    description: Version bumped to 4.1.5
 links:
   - label: Documentation
     url: https://docs.linuxserver.io/images/docker-transmission/
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/transmission:4.1.4
+      default: linuxserver/transmission:4.1.5
 tags:
   - Torrent
   - BitTorrent Client

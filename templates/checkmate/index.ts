@@ -1,3 +1,4 @@
+import { randomBytes } from "crypto";
 import {
   Output,
   randomPassword,
@@ -11,6 +12,7 @@ export function generate(input: Input): Output {
   const redisPassword = randomPassword();
   const mongoPassword = randomPassword();
   const jwtSecret = randomString(32);
+  const encryptionKey = randomBytes(32).toString("base64");
 
   services.push({
     type: "redis",
@@ -50,6 +52,7 @@ export function generate(input: Input): Output {
         `REDIS_URL=redis://default:${redisPassword}@$(PROJECT_NAME)_${input.appServiceName}-redis:6379`,
         `CLIENT_HOST=https://$(PRIMARY_DOMAIN)`,
         `JWT_SECRET=${jwtSecret}`,
+        `ENCRYPTION_KEY=${encryptionKey}`,
       ].join("\n"),
     },
   });

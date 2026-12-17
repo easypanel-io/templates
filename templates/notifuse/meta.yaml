@@ -19,6 +19,8 @@ changeLog:
   - date: 2026-09-14
     description: Bundled a MailHog inbox by default for SMTP so the app works
       out-of-the-box; added optional SMTP fields to use a real provider instead
+  - date: 2026-12-17
+    description: Version bumped to v45.1
 links:
   - label: Website
     url: https://www.notifuse.com
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: notifuse/notifuse:v40.0
+      default: notifuse/notifuse:v45.1
     smtpFromEmail:
       type: string
       title: SMTP From Email

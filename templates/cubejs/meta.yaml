@@ -27,6 +27,8 @@ changeLog:
     description: Version bumped to v1.6.39
   - date: 2026-11-06
     description: Version bumped to v1.8.20
+  - date: 2026-12-17
+    description: Version bumped to v1.8.44
 links:
   - label: Website
     url: https://cube.dev
@@ -48,7 +50,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: cubejs/cube:v1.8.20
+      default: cubejs/cube:v1.8.44
     databaseServiceName:
       type: string
       title: Database Service Name

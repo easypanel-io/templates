@@ -24,6 +24,8 @@ changeLog:
     description: Version bumped to 2.54.4
   - date: 2026-11-09
     description: Version bumped to 2.61.0
+  - date: 2026-12-17
+    description: Version bumped to 2.63.1
 links:
   - label: Website
     url: https://kuzzle.io/
@@ -45,11 +47,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: kuzzleio/kuzzle:2.61.0
+      default: kuzzleio/kuzzle:2.63.1
     elasticServiceImage:
       type: string
       title: Elastic Service Image
-      default: kuzzleio/elasticsearch:7.17.26
+      default: kuzzleio/elasticsearch:7.17.29
 tags:
   - Backend
   - IoT

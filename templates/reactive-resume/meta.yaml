@@ -17,6 +17,8 @@ instructions: Deploy the stack and open the app on your domain then create the
 changeLog:
   - date: "2026-04-01"
     description: "Initial release"
+  - date: 2026-12-17
+    description: Version bumped to v4.5.6
 
   - date: 2026-12-17
     description: Removed the unused MinIO image field (storage runs on
@@ -44,7 +46,7 @@ schema:
     appServiceImage:
       type: string
       title: "App Service Image"
-      default: "amruthpillai/reactive-resume:v4.4.5"
+      default: "amruthpillai/reactive-resume:v4.5.6"
       description: "Image for the app service"
     disableSignups:
       type: boolean

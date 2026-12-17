@@ -14,6 +14,8 @@ changeLog:
     description: Version bumped to 60704b4
   - date: 2026-04-29
     description: Version bumped to 3258673
+  - date: 2026-12-17
+    description: Version bumped to 714aa8f
 links:
   - label: Website
     url: https://file.pizza
@@ -35,11 +37,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: kern/filepizza:3258673
+      default: kern/filepizza:714aa8f
     coturnServiceImage:
       type: string
       title: COTURN Service Image
-      default: coturn/coturn:4.7
+      default: coturn/coturn:4.19
 tags:
   - File Sharing
   - Peer-to-Peer

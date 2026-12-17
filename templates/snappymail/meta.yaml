@@ -8,11 +8,16 @@ description: SnappyMail is a lightweight, fast, and self-hosted webmail client
   customizable themes. With its self-hosted nature, users maintain full control
   over their emails, ensuring privacy and security.
 
-instructions: Configure SnappyMail with your IMAP server settings for full functionality.
+instructions: Configure SnappyMail with your IMAP server settings for full
+  functionality. The admin panel is at /?admin with the user admin; the
+  password is generated on first start and saved in
+  /var/lib/snappymail/_data_/_default_/admin_password.txt.
 
 changeLog:
   - date: 2025-01-31
     description: First Release
+  - date: 2026-12-17
+    description: Version bumped to v3.3.1
 
 links:
   - label: Documentation
@@ -33,7 +38,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: djmaze/snappymail:v2.38.2
+      default: djmaze/snappymail:v3.3.1
 
 tags:
   - Email

@@ -13,6 +13,8 @@ changeLog:
     description: Bumped to 1.0.0
   - date: 2026-09-08
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 1.3.0
 links:
   - label: GitHub
     url: https://github.com/degoog-org/degoog
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/degoog-org/degoog:1.0.0
+      default: ghcr.io/degoog-org/degoog:1.3.0
     settingsPassword:
       type: string
       title: Settings Password

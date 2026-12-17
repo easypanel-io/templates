@@ -17,6 +17,8 @@ changeLog:
     description: Version bumped to main-v1.80.11.rc.1
   - date: 2026-11-09
     description: Version bumped to v1.108.3
+  - date: 2026-12-17
+    description: Version bumped to v1.114.0
 links:
   - label: Documentation
     url: https://docs.litellm.ai/docs/
@@ -35,7 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/berriai/litellm:v1.108.3
+      default: ghcr.io/berriai/litellm:v1.114.0
 
 tags:
   - Language Models

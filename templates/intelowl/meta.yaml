@@ -19,6 +19,8 @@ instructions: |
 changeLog:
   - date: "2026-10-21"
     description: First Release
+  - date: 2026-12-17
+    description: Updated Redis to 6.2.24
 links:
   - label: Website
     url: https://intelowlproject.github.io
@@ -54,7 +56,7 @@ schema:
     cacheServiceImage:
       type: string
       title: Cache Service Image
-      default: redis:6.2.7-alpine
+      default: redis:6.2.24-alpine
 tags:
   - Security
   - Threat Intelligence

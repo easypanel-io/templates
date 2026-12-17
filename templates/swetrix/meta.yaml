@@ -19,6 +19,8 @@ changeLog:
       user table)
   - date: 2026-11-09
     description: Version bumped to v5.5.3
+  - date: 2026-12-17
+    description: Version bumped to v5.5.4 (ClickHouse 26.8)
 links:
   - label: GitHub
     url: https://github.com/Swetrix/swetrix
@@ -41,15 +43,15 @@ schema:
     frontendImage:
       type: string
       title: Frontend Image
-      default: swetrix/swetrix-fe:v5.5.3
+      default: swetrix/swetrix-fe:v5.5.4
     apiImage:
       type: string
       title: API Image
-      default: swetrix/swetrix-api:v5.5.3
+      default: swetrix/swetrix-api:v5.5.4
     clickhouseImage:
       type: string
       title: ClickHouse Image
-      default: clickhouse/clickhouse-server:24.8-alpine
+      default: clickhouse/clickhouse-server:26.8-alpine
 tags:
   - Analytics
   - Privacy

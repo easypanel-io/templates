@@ -21,6 +21,8 @@ changeLog:
     description: Version bumped to 0.14.2
   - date: 2026-11-06
     description: Version bumped to 0.14.3
+  - date: 2026-12-17
+    description: Version bumped to 0.14.4
 links:
   - label: Website
     url: https://gogs.io/
@@ -42,7 +44,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: gogs/gogs:0.14.3
+      default: gogs/gogs:0.14.4
     sshPort:
       type: number
       title: SSH Port

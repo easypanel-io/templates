@@ -28,6 +28,8 @@ changeLog:
     description: Version bumped to 10.11.8
   - date: 2026-11-09
     description: Version bumped to 10.11.11
+  - date: 2026-12-17
+    description: Version bumped to 12.4
 links:
   - label: Website
     url: https://jellyfin.org/
@@ -48,6 +50,6 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/jellyfin:10.11.11
+      default: linuxserver/jellyfin:version-12.4ubu2604
 tags:
   - Media

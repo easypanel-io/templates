@@ -12,6 +12,8 @@ instructions: The first account you register becomes the instance admin
 changeLog:
   - date: "2026-10-14"
     description: Initial release
+  - date: 2026-12-17
+    description: Version bumped to 0.19.22
 links:
   - label: Website
     url: https://join-lemmy.org
@@ -43,11 +45,11 @@ schema:
     backendImage:
       type: string
       title: Lemmy Backend Image
-      default: dessalines/lemmy:0.19.20
+      default: dessalines/lemmy:0.19.22
     uiImage:
       type: string
       title: Lemmy UI Image
-      default: dessalines/lemmy-ui:0.19.20
+      default: dessalines/lemmy-ui:0.19.22
     pictrsImage:
       type: string
       title: pict-rs Image

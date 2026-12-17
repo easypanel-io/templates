@@ -12,6 +12,8 @@ instructions: The first start creates the site and takes a few minutes. Open
 changeLog:
   - date: 2026-11-11
     description: First release
+  - date: 2026-12-17
+    description: Version bumped to v15.64.13
 links:
   - label: Website
     url: https://frappe.io/hr
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/frappe/hrms:v15.64.8
+      default: ghcr.io/frappe/hrms:v15.64.13
 tags:
   - HR
   - Payroll

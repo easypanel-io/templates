@@ -26,6 +26,8 @@ changeLog:
     description: Version bumped to 26.2.1
   - date: 2026-11-06
     description: Version bumped to 26.11.0
+  - date: 2026-12-17
+    description: Version bumped to 26.12.0
 links:
   - label: Github
     url: https://github.com/actualbudget/actual
@@ -44,6 +46,6 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/actualbudget/actual-server:26.11.0
+      default: ghcr.io/actualbudget/actual-server:26.12.0
 tags:
   - Finance

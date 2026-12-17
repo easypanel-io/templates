@@ -26,7 +26,6 @@ export function generate(input: Input): Output {
         `MONGODB_INITIAL_PRIMARY_HOST=$(PROJECT_NAME)_${input.appServiceName}-db`,
         `MONGODB_INITIAL_PRIMARY_PORT_NUMBER=27017`,
         `MONGODB_ADVERTISED_HOSTNAME=$(PROJECT_NAME)_${input.appServiceName}-db`,
-        `MONGODB_ENABLE_JOURNAL=true`,
         `ALLOW_EMPTY_PASSWORD=true`,
       ].join("\n"),
     },
@@ -43,12 +42,13 @@ export function generate(input: Input): Output {
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
-          port: 80,
+          port: 3000,
         },
       ],
       env: [
+        `PORT=3000`,
         `MONGO_URL=mongodb://$(PROJECT_NAME)_${input.appServiceName}-db:27017/rocketchat?replicaSet=rs0`,
-        `MONGO_OPLOG_URL=mongodb://$(PROJECT_NAME)_${input.appServiceName}-db:27017/local?replicaSet=rs0`,
+        `ROOT_URL=https://$(PRIMARY_DOMAIN)`,
       ].join("\n"),
     },
   });

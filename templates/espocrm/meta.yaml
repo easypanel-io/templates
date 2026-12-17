@@ -30,6 +30,8 @@ changeLog:
     description: Version bumped to 9.3.4
   - date: 2026-11-10
     description: Version bumped to 10.0.12
+  - date: 2026-12-17
+    description: Version bumped to 10.1.7
 links:
   - label: Website
     url: https://espocrm.com
@@ -63,7 +65,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: espocrm/espocrm:10.0.12
+      default: espocrm/espocrm:10.1.7
     databaseServiceType:
       type: string
       title: Database Service Type

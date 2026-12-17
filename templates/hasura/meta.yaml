@@ -26,6 +26,8 @@ changeLog:
     description: Version bumped to v2.48.16.ubi
   - date: 2026-11-06
     description: Version bumped to v2.51.4.ubi
+  - date: 2026-12-17
+    description: Version bumped to v2.51.10.ubi
 links:
   - label: Website
     url: https://hasura.io/
@@ -50,7 +52,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: hasura/graphql-engine:v2.51.4.ubi
+      default: hasura/graphql-engine:v2.51.10.ubi
     databaseServiceName:
       type: string
       title: Database Service Name

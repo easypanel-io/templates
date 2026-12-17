@@ -24,6 +24,8 @@ changeLog:
     description: Version bumped to 0.24.17 and 4.0.14
   - date: 2026-11-09
     description: Version bumped to 0.24.22
+  - date: 2026-12-17
+    description: Version bumped to 4.0.36
 links:
   - label: Website
     url: https://killbill.io
@@ -49,7 +51,7 @@ schema:
     kauiAppServiceImage:
       type: string
       title: Kaui Admin Console Image
-      default: killbill/kaui:4.0.31
+      default: killbill/kaui:4.0.36
 tags:
   - Subscription Management
   - Recurring Billing

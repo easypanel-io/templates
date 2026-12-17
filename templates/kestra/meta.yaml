@@ -17,6 +17,8 @@ instructions: >-
 changeLog:
   - date: 2026-10-01
     description: first release (Kestra 2.0)
+  - date: 2026-12-17
+    description: Version bumped to v2.1
 links:
   - label: Website
     url: https://kestra.io
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: kestra/kestra:v2.0
+      default: kestra/kestra:v2.1
     adminEmail:
       type: string
       title: Admin Email

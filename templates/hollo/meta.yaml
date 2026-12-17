@@ -14,6 +14,8 @@ instructions: >-
 changeLog:
   - date: 2026-08-31
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 0.9.26
 links:
   - label: Website
     url: https://hollo.social
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/fedify-dev/hollo:0.9.17
+      default: ghcr.io/fedify-dev/hollo:0.9.26
     behindProxy:
       type: boolean
       title: Behind Reverse Proxy

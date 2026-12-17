@@ -14,6 +14,8 @@ instructions: Zep Community Edition can be used with any LLM provider that
 changeLog:
   - date: 2025-03-04
     description: Template Release (v1.0)
+  - date: 2026-12-17
+    description: Updated Neo4j to 5.26.35
 links:
   - label: Documentation
     url: https://www.getzep.com/
@@ -45,7 +47,7 @@ schema:
     neo4jServiceImage:
       type: string
       title: Neo4j Service Image
-      default: neo4j:5.22.0
+      default: neo4j:5.26.35
     openai_api_key:
       type: string
       title: OpenAI API Key

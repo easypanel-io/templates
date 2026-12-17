@@ -1,24 +1,30 @@
-import { Output, randomPassword, Services } from "~templates-utils";
+import {
+  Output,
+  randomPassword,
+  randomString,
+  Services,
+} from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
+  const secretKey = randomString(64);
 
   services.push({
     type: "app",
     data: {
       serviceName: input.appServiceName,
       env: [
-        `USER_UID=1000`,
-        `USER_GID=1000`,
+        `PUID=1000`,
+        `PGID=1000`,
         `TZ=${input.timezone}`,
-        `ROOT_URL=https://$(PRIMARY_DOMAIN)`,
         `DOMAINMOD_WEB_ROOT=`,
         `DOMAINMOD_DATABASE_HOST=$(PROJECT_NAME)_${input.databaseServiceName}`,
         `DOMAINMOD_DATABASE=$(PROJECT_NAME)`,
-        `DOMAINMOD_USER=mysql`,
+        `DOMAINMOD_USER=mariadb`,
         `DOMAINMOD_PASSWORD=${databasePassword}`,
+        `DOMAINMOD_SECRET_KEY=${secretKey}`,
       ].join("\n"),
       source: {
         type: "image",
@@ -42,11 +48,11 @@ export function generate(input: Input): Output {
   });
 
   services.push({
-    type: "mysql",
+    type: "mariadb",
     data: {
       serviceName: input.databaseServiceName,
       password: databasePassword,
-      image: "mysql:5.7",
+      image: "mariadb:11.8",
     },
   });
 

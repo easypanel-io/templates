@@ -14,6 +14,8 @@ changeLog:
     description: Initial template release
   - date: 2026-11-06
     description: Version bumped to 4.0.9
+  - date: 2026-12-17
+    description: Version bumped to 4.1.0
 
 links:
   - label: Website
@@ -35,7 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: farmos/farmos:4.0.9
+      default: farmos/farmos:4.1.0
 tags:
   - Agriculture
   - Farm Management

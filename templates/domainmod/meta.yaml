@@ -16,6 +16,8 @@ changeLog:
     description: first release
   - date: 2025-01-09
     description: Version bumped to 4.23
+  - date: 2026-12-17
+    description: Version bumped to 5.01.0
 links:
   - label: Website
     url: https://domainmod.org/
@@ -38,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: domainmod/domainmod:4.23
+      default: domainmod/domainmod:5.01.0
     databaseServiceName:
       type: string
       title: Database Service Name

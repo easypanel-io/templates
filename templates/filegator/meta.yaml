@@ -2,14 +2,15 @@ name: Filegator
 description: Filegator is a free, open-source, self-hosted web application for
   managing files and folders. It provides a user-friendly interface for
   organizing, uploading, downloading, and sharing files with comprehensive file
-  management capabilities. Built with PHP, it offers multi-user support with
+  management capabilities. It offers multi-user support with
   different access permissions, roles, and home folders. All basic file
   operations are supported including copy, move, rename, edit, create, delete,
   preview, zip, unzip, download, and upload. The file upload feature supports
   drag & drop, progress bar, pause and resume functionality with chunked uploads
   for large files. Perfect for teams, students, field workers, and anyone
   needing a simple yet powerful file sharing and management solution.
-instructions: Login using credentials - admin/admin123
+instructions: Log in as admin with the password from the
+  FILEGATOR_ADMIN_PASSWORD environment variable of the service.
 changeLog:
   - date: 2025-08-04
     description: First release
@@ -19,6 +20,8 @@ changeLog:
     description: Version bumped to 7.14.0
   - date: 2026-11-06
     description: Version bumped to v7.16.9
+  - date: 2026-12-17
+    description: Version bumped to v8.1.4
 links:
   - label: Github
     url: https://github.com/filegator/filegator
@@ -39,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: filegator/filegator:v7.16.9
+      default: filegator/filegator:v8.1.4
 tags:
   - File Management
   - Storage

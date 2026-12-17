@@ -20,6 +20,8 @@ changeLog:
     description: Version bumped to v0.10.0
   - date: 2026-11-09
     description: Version bumped to 0.12.0
+  - date: 2026-12-17
+    description: Updated PostgreSQL to 18.7
 links:
   - label: Website
     url: https://www.mathesar.org
@@ -45,7 +47,7 @@ schema:
     databaseServiceImage:
       type: string
       title: Database Image Service
-      default: pgautoupgrade/pgautoupgrade:18.2-trixie
+      default: pgautoupgrade/pgautoupgrade:18.7-trixie
 tags:
   - Database GUI
   - PostgreSQL

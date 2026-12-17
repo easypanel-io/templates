@@ -28,30 +28,11 @@ export function generate(input: Input): Output {
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
-          port: 80,
+          port: 8000,
         },
       ],
       env: appEnv.join("\n"),
       mounts: [{ type: "volume", name: "uploads", mountPath: "/code/uploads" }],
-    },
-  });
-
-  services.push({
-    type: "app",
-    data: {
-      serviceName: input.appServiceName + "-worker",
-      source: { type: "image", image: input.appServiceImage },
-      env: appEnv.join("\n"),
-      deploy: {
-        command: `./manage.py migrate && ./bin/run-celery-with-beat.sh`,
-      },
-      mounts: [
-        {
-          type: "bind",
-          mountPath: "/code/uploads",
-          hostPath: `/etc/easypanel/projects/$(PROJECT_NAME)/${input.appServiceName}/volumes/uploads/`,
-        },
-      ],
     },
   });
 

@@ -18,6 +18,8 @@ instructions: Receiving mail requires your domain's MX records to point at this
 changeLog:
   - date: "2026-10-14"
     description: Initial release
+  - date: 2026-12-17
+    description: Version bumped to 1.7.4
 links:
   - label: Website
     url: https://addy.io
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: anonaddy/anonaddy:1.7.2
+      default: anonaddy/anonaddy:1.7.4
     domain:
       type: string
       title: Alias Domain

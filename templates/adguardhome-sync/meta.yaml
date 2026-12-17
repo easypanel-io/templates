@@ -13,6 +13,8 @@ changeLog:
     description: Version bumped to 0.9.0
   - date: 2026-11-06
     description: Version bumped to 0.9.6
+  - date: 2026-12-17
+    description: Version bumped to 0.10.3
 links:
   - label: Documentation
     url: https://github.com/bakito/adguardhome-sync/wiki/FAQ
@@ -33,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lscr.io/linuxserver/adguardhome-sync:0.9.6
+      default: lscr.io/linuxserver/adguardhome-sync:0.10.3
     apiUsername:
       type: string
       title: API Username

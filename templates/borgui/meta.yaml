@@ -36,6 +36,8 @@ changeLog:
       path configurable
   - date: 2026-11-06
     description: Version bumped to 2.4.7
+  - date: 2026-12-17
+    description: Version bumped to 2.4.13
 links:
   - label: GitHub Repo
     url: https://github.com/karanhudia/borg-ui
@@ -55,7 +57,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ainullcode/borg-ui:2.4.7
+      default: ainullcode/borg-ui:2.4.13
     timezone:
       type: string
       title: Timezone

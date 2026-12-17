@@ -22,6 +22,8 @@ changeLog:
   - date: 2026-12-17
     description: Removed the unused MinIO service (its image was removed from
       Docker Hub) and fixed the SECRET_KEY format (32 random bytes, base64).
+  - date: 2026-12-17
+    description: Updated ClickHouse to 24.12
 links:
   - label: Website
     url: https://dittofeed.com
@@ -53,7 +55,7 @@ schema:
     clickHouseImage:
       type: string
       title: Clickhouse Service Image
-      default: clickhouse/clickhouse-server:23.8.8.20-alpine
+      default: clickhouse/clickhouse-server:24.12.6.70-alpine
     temporalImage:
       type: string
       title: Temporal Service Image

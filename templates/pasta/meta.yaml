@@ -1,21 +1,22 @@
 name: Pasta
-description: PASTA (Plex Audio and Subtitle Track Automation) is a browser-based
-  tool that connects directly to your Plex media server and lets you bulk-change
-  audio and subtitle tracks across an entire TV series, a single season, or
-  individual episodes. It solves the frustration of having to manually set
-  preferred audio/subtitle tracks on every episode after adding a new show. The
-  app runs entirely client-side — no backend processing, no user data sent to
-  third-party servers. Users authenticate against their own Plex server using a
-  Plex token or OAuth.
-instructions: After deployment open the app URL in your browser. Enter your Plex
-  server URL (e.g. http://your-plex-ip:32400) and your Plex authentication token
-  on the settings page, then browse your libraries to select a show. PASTA works
-  fastest when the browser is on the same network as the Plex server.
+description: PASTA (Plex Audio and Subtitle Track Automation) connects to your
+  Plex media server and lets you bulk-change audio and subtitle tracks across an
+  entire TV series, a single season, individual episodes, collections or whole
+  libraries. In Server Mode it also runs in the background, automatically
+  syncing tracks across episodes as users watch or when new episodes are added,
+  with per-library rules, shared user access, delegated admins and activity
+  logs stored in a persistent /config volume.
+instructions: After deployment open the app URL in your browser and sign in with
+  your Plex account. As the Server Owner, open Admin Settings to configure
+  automation and, optionally, a direct local Plex URL (e.g.
+  http://your-plex-ip:32400) for faster container-to-Plex communication.
 changeLog:
   - date: 2026-07-01
     description: first release
   - date: 2026-11-09
     description: Version bumped to 2.3.0
+  - date: 2026-12-17
+    description: Version bumped to 3.1.0
 links:
   - label: Website
     url: https://www.pastatool.com
@@ -34,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: cglatot/pasta:2.3.0
+      default: cglatot/pasta:3.1.0
 tags:
   - Media
   - Plex

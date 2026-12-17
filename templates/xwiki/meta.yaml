@@ -16,6 +16,8 @@ changeLog:
     description: Version bumped to 18.2.1-postgres-tomcat
   - date: 2026-11-09
     description: Version bumped to 18.9.0-postgres-tomcat
+  - date: 2026-12-17
+    description: Version bumped to 18.10.1-postgres-tomcat
 links:
   - label: Github
     url: https://github.com/xwiki/xwiki-platform
@@ -33,12 +35,12 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: xwiki:18.9.0-postgres-tomcat
+      default: xwiki:18.10.1-postgres-tomcat
       description: XWiki Docker image with PostgreSQL support
     databaseServiceImage:
       type: string
       title: Database Service Image
-      default: postgres:17
+      default: postgres:19
       description: PostgreSQL Docker image
 tags:
   - Wiki

@@ -20,6 +20,8 @@ changeLog:
   - date: 2026-12-17
     description: Removed the unused MinIO image field (storage runs on
       SeaweedFS).
+  - date: 2026-12-17
+    description: Version bumped to v0.1.2
 links:
   - label: GitHub
     url: https://github.com/getmaxun
@@ -42,11 +44,11 @@ schema:
     backendImage:
       type: string
       title: Backend Image
-      default: getmaxun/maxun-backend:v0.1.0
+      default: getmaxun/maxun-backend:v0.1.2
     frontendImage:
       type: string
       title: Frontend Image
-      default: getmaxun/maxun-frontend:v0.1.0
+      default: getmaxun/maxun-frontend:v0.1.2
 tags:
   - Automation
   - Playwright

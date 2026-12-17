@@ -17,6 +17,8 @@ changeLog:
     description: Version bumped to 5.0.2
   - date: 2026-11-09
     description: Version bumped to 5.1.8
+  - date: 2026-12-17
+    description: Version bumped to 5.2.0
 links:
   - label: Website
     url: https://shlink.io/
@@ -38,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: shlinkio/shlink:5.1.8
+      default: shlinkio/shlink:5.2.0
     geolite2ApiKey:
       type: string
       title: GeoLite2 API Key

@@ -13,6 +13,8 @@ changeLog:
     description: first release
   - date: 2026-11-06
     description: Version bumped to 0.0.21
+  - date: 2026-12-17
+    description: Version bumped to 0.0.24
 links:
   - label: Website
     url: https://instatic.com
@@ -35,7 +37,7 @@ schema:
       title: App Service Image
       description: The published image only targets linux/amd64. On an arm64 host you
         will need to build the image from source instead.
-      default: ghcr.io/corebunch/instatic:0.0.21
+      default: ghcr.io/corebunch/instatic:0.0.24
 tags:
   - CMS
   - Website Builder

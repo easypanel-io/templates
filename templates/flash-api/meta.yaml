@@ -18,6 +18,8 @@ instructions: After deployment, open your domain to log into the Manager panel
 changeLog:
   - date: 2026-10-08
     description: First Release
+  - date: 2026-12-17
+    description: Version bumped to 1.0.9
 links:
   - label: GitHub
     url: https://github.com/clsshbr2/FlashApi
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: flashconect/flash-api:v1.0.6
+      default: flashconect/flash-api:1.0.9
     managerPassword:
       type: string
       title: Manager Password

@@ -113,14 +113,25 @@ export function generate(input: Input): Output {
     type: "app",
     data: {
       serviceName: `${input.appServiceName}-solr`,
+      env: [`SOLR_OPTS=-Dsolr.modules=analysis-extras`].join("\n"),
       source: {
         type: "image",
         image: input.solrServiceImage,
+      },
+      deploy: {
+        command: `bash -c "precreate-core docspell; exec solr start -f --user-managed"`,
       },
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
           port: 80,
+        },
+      ],
+      mounts: [
+        {
+          type: "volume",
+          name: "solr-data",
+          mountPath: "/var/solr",
         },
       ],
     },

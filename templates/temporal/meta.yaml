@@ -21,6 +21,8 @@ changeLog:
       internal services.
   - date: 2026-11-09
     description: Version bumped to 1.29.7
+  - date: 2026-12-17
+    description: Version bumped to 9.5.8
 links:
   - label: Documentation
     url: https://docs.temporal.io/
@@ -46,15 +48,15 @@ schema:
     elasticsearchImage:
       type: string
       title: Elasticsearch Service Image
-      default: elasticsearch:9.5.5
+      default: elasticsearch:9.5.8
     temporalUiImage:
       type: string
       title: Temporal UI Service Image
-      default: temporalio/ui:2.58.1
+      default: temporalio/ui:2.61.0
     temporalAdminImage:
       type: string
       title: Temporal Admin Service Image
-      default: temporalio/admin-tools:1.29
+      default: temporalio/admin-tools:1.32
 
 tags:
   - Workflow Orchestration

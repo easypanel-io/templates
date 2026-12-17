@@ -25,6 +25,8 @@ instructions: |
 changeLog:
   - date: 2026-06-28
     description: First release
+  - date: 2026-12-17
+    description: Version bumped to 1.11.1
 links:
   - label: Website
     url: https://useclerq.net
@@ -45,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/punterdigital/clerq:1.3.0
+      default: ghcr.io/punterdigital/clerq:1.11.1
     googleClientId:
       type: string
       title: Google OAuth Client ID (optional)

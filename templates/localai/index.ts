@@ -25,7 +25,22 @@ export function generate(input: Input): Output {
         {
           type: "volume",
           name: "models",
-          mountPath: "/build/models",
+          mountPath: "/models",
+        },
+        {
+          type: "volume",
+          name: "backends",
+          mountPath: "/backends",
+        },
+        {
+          type: "volume",
+          name: "data",
+          mountPath: "/data",
+        },
+        {
+          type: "volume",
+          name: "configuration",
+          mountPath: "/configuration",
         },
       ],
     },

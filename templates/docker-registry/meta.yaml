@@ -20,6 +20,8 @@ changeLog:
     description: Version bumped to 3.1.0
   - date: 2026-11-06
     description: Version bumped to 3.1.2
+  - date: 2026-12-17
+    description: Version bumped to 3.1.4
 links:
   - label: Website
     url: https://hub.docker.com/_/registry
@@ -40,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: registry:3.1.2
+      default: registry:3.1.4
     user:
       type: string
       title: User
