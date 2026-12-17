@@ -19,14 +19,11 @@ changeLog:
   - date: 2026-10-11
     description: first release
 links:
-  - label: Github
+  - label: GitHub
     url: https://github.com/BlanketByte/wise-mcp
   - label: Documentation
     url: https://github.com/BlanketByte/wise-mcp#readme
   - label: Website
-    url: https://blanketbyte.com
-contributors:
-  - name: BlanketByte
     url: https://blanketbyte.com
 schema:
   type: object
@@ -57,32 +54,6 @@ schema:
         Off by default (read-only). When on, every change is two-step and
         transfers are only paid by you in the Wise app.
       default: false
-benefits:
-  - title: Ask your AI about your money
-    description:
-      Balances, Jars, card payments, transfers and recipients from every Wise
-      profile, right inside Claude or ChatGPT.
-  - title: Writes you can trust
-    description:
-      Every transfer, recipient or cancellation needs your approval in chat, and
-      transfers are only paid when you pay them in the Wise app.
-  - title: Self-hosted and private
-    description:
-      Your Wise token is stored encrypted on your own server; only Wise user ids
-      you allow can connect.
-features:
-  - title: 14 MCP tools
-    description:
-      Profiles, balances, transactions with clean merchant names, transfers,
-      recipients, exchange rates, quotes and two-step writes.
-  - title: OAuth 2.1 for Claude and ChatGPT
-    description:
-      PKCE, rotating refresh tokens, sessions from 5 days to until revoked, and
-      a page to see and revoke them.
-  - title: Security by default
-    description:
-      AES-256-GCM token encryption, allowlist, rate limiting, audit log and a
-      red warning if the page is ever served over HTTP.
 tags:
   - Finance
   - AI
