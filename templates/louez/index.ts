@@ -59,7 +59,7 @@ export function generate(input: Input): Output {
     type: "app",
     data: {
       serviceName: input.storageServiceName,
-      source: { type: "image", image: input.storageServiceImage },
+      source: { type: "image", image: "chrislusf/seaweedfs:4.48" },
       mounts: [
         {
           type: "volume",
@@ -68,13 +68,14 @@ export function generate(input: Input): Output {
         },
       ],
       env: [
-        `MINIO_ROOT_USER=louez`,
-        `MINIO_ROOT_PASSWORD=${storagePassword}`,
+        `AWS_ACCESS_KEY_ID=louez`,
+        `AWS_SECRET_ACCESS_KEY=${storagePassword}`,
       ].join("\n"),
       deploy: {
-        // A bucket is a top-level directory of the data drive; creating it here
-        // keeps the stack to three services instead of adding a one-shot job.
-        command: `sh -c 'mkdir -p /data/louez && exec minio server /data'`,
+        // SeaweedFS in single-process mode with an S3 gateway; -bucket creates
+        // the bucket on start, so no one-shot job is needed.
+        command:
+          "/entrypoint.sh mini -dir=/data -s3.port=9000 -bucket=louez -master.telemetry=false -admin.ui=false",
       },
     },
   });
