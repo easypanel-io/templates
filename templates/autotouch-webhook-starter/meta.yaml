@@ -1,0 +1,66 @@
+name: Autotouch Webhook Starter
+description:
+  Autotouch Webhook Starter is a lightweight, zero-runtime-dependency TypeScript
+  inbound webhook receiver and B2B lead/company sync service for Autotouch AI.
+  It accepts flat or nested JSON payloads from forms and CRMs, normalizes
+  contact and company fields, supports optional HMAC-SHA256 signature
+  verification, and syncs leads and companies idempotently via the Autotouch AI
+  REST API. An interactive status dashboard and webhook tester are served at /
+  alongside a JSON health check at /api/health.
+instructions: >-
+  Leave Autotouch API Key blank on first deploy to boot in Dry-Run Preview mode
+  and test incoming payloads from the built-in status dashboard at /. When ready
+  for live sync, add a scoped Developer API key from Autotouch AI (Settings ->
+  Developer API Keys) with leads:read, leads:write, companies:read, and
+  companies:write scopes. Set Webhook Signing Secret to enforce HMAC-SHA256
+  verification on X-Autotouch-Signature or X-Webhook-Signature headers.
+changeLog:
+  - date: "2026-12-15"
+    description: First release
+links:
+  - label: Website
+    url: https://www.autotouch.ai
+  - label: Documentation
+    url: https://www.autotouch.ai/docs
+  - label: GitHub
+    url: https://github.com/Autotouch-AI/autotouch-webhook-starter
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: autotouch-webhook-starter
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/autotouch-ai/autotouch-webhook-starter:0.1.0
+    autotouchApiKey:
+      type: string
+      title: Autotouch API Key
+      default: ""
+    autotouchApiBaseUrl:
+      type: string
+      title: Autotouch API Base URL
+      default: https://app.autotouch.ai/api
+    webhookSigningSecret:
+      type: string
+      title: Webhook Signing Secret
+      default: ""
+    syncCompanies:
+      type: boolean
+      title: Sync Companies
+      default: true
+    dryRun:
+      type: boolean
+      title: Dry Run Mode
+      default: false
+tags:
+  - Webhooks
+  - CRM
+  - Sales
+  - Automation
+  - Developer Tools
