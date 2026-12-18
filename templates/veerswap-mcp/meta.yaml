@@ -1,0 +1,35 @@
+name: VeerSwap MCP
+description: VeerSwap MCP Server is a stateless read-only Model Context Protocol
+  (MCP) server exposing multi-chain cryptocurrency address format and
+  memo/destination-tag validation across 70+ blockchain networks over HTTP/SSE.
+instructions: Once deployed, connect your MCP client to the service URL on port
+  8000 (/sse for SSE, /healthz for health checks).
+changeLog:
+  - date: 2026-12-08
+    description: First release
+links:
+  - label: Website
+    url: https://veerswap.com/
+  - label: Documentation
+    url: https://veerswap.com/guides/wrong-network
+  - label: Github
+    url: https://github.com/naonao7k7k-cloud/veerswap-mcp-http
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: veerswap-mcp
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: node:22-alpine
+tags:
+  - API
+  - Developer Tools
+  - AI
+  - Open Source
