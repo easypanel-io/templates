@@ -10,6 +10,8 @@ changeLog:
     description: Template Release
   - date: 2025-12-29
     description: Version bumped to 1.1.17
+  - date: 2026-12-17
+    description: Version bumped to 1.1.35
 links:
   - label: Documentation
     url: https://docs.tracardi.com
@@ -43,7 +45,7 @@ schema:
     apmServiceImage:
       type: string
       title: APM Service Image
-      default: tracardi/apm:1.1.17
+      default: tracardi/apm:1.1.35
     workerServiceImage:
       type: string
       title: Worker Service Image

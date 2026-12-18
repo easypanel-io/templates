@@ -18,6 +18,8 @@ changeLog:
   - date: 2026-12-17
     description: Removed the unused MinIO image field (storage runs on
       SeaweedFS).
+  - date: 2026-12-17
+    description: Version bumped to 3.6.3, updated MongoDB to 8.3.18
 links:
   - label: GitHub
     url: https://github.com/WardPearce/paaster
@@ -39,11 +41,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: wardpearce/paaster:3.6.2
+      default: wardpearce/paaster:3.6.3
     mongoImage:
       type: string
       title: MongoDB Image
-      default: mongo:8.3.1
+      default: mongo:8.3.18
 tags:
   - Pastebin
   - Privacy

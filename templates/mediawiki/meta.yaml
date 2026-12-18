@@ -29,6 +29,8 @@ changeLog:
     description: Version bumped to 1.45.3
   - date: 2026-11-09
     description: Version bumped to 1.46.2
+  - date: 2026-12-17
+    description: Version bumped to 1.47.1
 links:
   - label: Website
     url: https://www.mediawiki.org
@@ -49,7 +51,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: mediawiki:1.46.2
+      default: mediawiki:1.47.1
 tags:
   - Wiki
   - Collaboration

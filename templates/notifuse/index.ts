@@ -37,6 +37,7 @@ export function generate(input: Input): Output {
     type: "postgres",
     data: {
       serviceName: dbServiceName,
+      image: "postgres:17",
       password: dbPassword,
     },
   });

@@ -18,6 +18,8 @@ instructions: After deployment, open your mapped domain to reach the Rybbit UI
 changeLog:
   - date: 2025-06-03
     description: First release
+  - date: 2026-12-17
+    description: Version bumped to v2.10.0
 links:
   - label: GitHub
     url: https://github.com/rybbit-io
@@ -41,19 +43,19 @@ schema:
     backendImage:
       type: string
       title: Backend Image
-      default: ghcr.io/rybbit-io/rybbit-backend:v1.0.0
+      default: ghcr.io/rybbit-io/rybbit-backend:v2.10.0
     clientImage:
       type: string
       title: Client Image
-      default: ghcr.io/rybbit-io/rybbit-client:v1.0.0
+      default: ghcr.io/rybbit-io/rybbit-client:v2.10.0
     caddyImage:
       type: string
       title: Caddy Image
-      default: caddy:2.10.0
+      default: caddy:2.11.9
     clickhouseImage:
       type: string
       title: ClickHouse Image
-      default: clickhouse/clickhouse-server:25.4.2
+      default: clickhouse/clickhouse-server:26.3.62.3
 tags:
   - Analytics
   - Dashboard

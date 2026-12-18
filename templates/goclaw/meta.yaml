@@ -20,6 +20,8 @@ changeLog:
     description: Version bumped to v3.11.3-full
   - date: 2026-11-06
     description: Version bumped to v3.14.0-full
+  - date: 2026-12-17
+    description: Updated PostgreSQL (pgvector) to pg18
 links:
   - label: Website
     url: https://goclaw.sh
@@ -53,7 +55,7 @@ schema:
     databaseServiceImage:
       type: string
       title: Database Service Image
-      default: pgvector/pgvector:pg17
+      default: pgvector/pgvector:pg18
     chromeServiceImage:
       type: string
       title: Chrome CDP Service Image

@@ -21,6 +21,8 @@ changeLog:
     description: Version bumped to 4.5.0.4
   - date: 2026-11-06
     description: Version bumped to 4.5.8
+  - date: 2026-12-17
+    description: Version bumped to 5.0.0
 links:
   - label: Website
     url: https://nicolargo.github.io/glances/
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: nicolargo/glances:4.5.8
+      default: nicolargo/glances:5.0.0
 tags:
   - System Monitoring
   - Real-Time Metrics

@@ -29,6 +29,8 @@ changeLog:
     description: Version bumped to 8.16.2
   - date: 2026-11-06
     description: Version bumped to 9.18.0
+  - date: 2026-12-17
+    description: Version bumped to 9.20.0
 links:
   - label: Website
     url: https://calibre-ebook.com/
@@ -50,7 +52,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/calibre:9.18.0
+      default: linuxserver/calibre:9.20.0
     password:
       type: string
       title: Password

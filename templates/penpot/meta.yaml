@@ -30,6 +30,8 @@ changeLog:
     description: Version bumped to 2.14.4
   - date: 2026-11-09
     description: Version bumped to 2.18.7
+  - date: 2026-12-17
+    description: Version bumped to 2.20.0
 links:
   - label: Website
     url: https://penpot.app
@@ -54,15 +56,15 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: penpotapp/frontend:2.18.7
+      default: penpotapp/frontend:2.20.0
     appBackendServiceImage:
       type: string
       title: App Backend Service Image
-      default: penpotapp/backend:2.18.7
+      default: penpotapp/backend:2.20.0
     appExporterServiceImage:
       type: string
       title: App Exporter Service Image
-      default: penpotapp/exporter:2.18.7
+      default: penpotapp/exporter:2.20.0
     redisServiceName:
       type: string
       title: Redis Service Name

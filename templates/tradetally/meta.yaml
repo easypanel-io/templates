@@ -13,6 +13,8 @@ instructions: >-
 changeLog:
   - date: 2026-09-02
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 2.19.0
 links:
   - label: Website
     url: https://tradetally.io
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: potentialmidas/tradetally:2.9.2
+      default: potentialmidas/tradetally:2.19.0
     instanceName:
       type: string
       title: Instance Name

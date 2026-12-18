@@ -16,23 +16,62 @@ export function generate(input: Input): Output {
   const commonEnvVars = [
     `NODE_ENV=production`,
     `SELF_HOSTED=true`,
-    `GEO_IP_HOST=http://$(PROJECT_NAME)_${input.appServiceName}-geo:8080`,
     `BATCH_SIZE=5000`,
     `BATCH_INTERVAL=10000`,
     `ALLOW_REGISTRATION=true`,
     `ALLOW_INVITATION=true`,
     `REDIS_URL=redis://default:${redisPassword}@$(PROJECT_NAME)-${input.appServiceName}-redis:6379`,
-    `CLICKHOUSE_URL=http://$(PROJECT_NAME)_${input.appServiceName}-ch:8123`,
+    `CLICKHOUSE_URL=http://$(PROJECT_NAME)_${input.appServiceName}-ch:8123/openpanel`,
     `DATABASE_URL=postgresql://postgres:${postgresPassword}@$(PROJECT_NAME)_${input.appServiceName}-db:5432/$(PROJECT_NAME)?schema=public`,
     `DATABASE_URL_DIRECT=postgresql://postgres:${postgresPassword}@$(PROJECT_NAME)_${input.appServiceName}-db:5432/$(PROJECT_NAME)?schema=public`,
-    `NEXT_PUBLIC_DASHBOARD_URL=https://${input.appDomain}`,
-    `NEXT_PUBLIC_API_URL=https://${input.appDomain}/api`,
+    `DASHBOARD_URL=https://${input.appDomain}`,
+    `API_URL=https://${input.appDomain}/api`,
     `COOKIE_SECRET=${cookieSecret}`,
     `EMAIL_SENDER=${input.emailSender || "noreply@example.com"}`,
     input.resendApiKey
       ? `RESEND_API_KEY=${input.resendApiKey}`
       : `# RESEND_API_KEY=`,
   ];
+
+  const clickhouseConfig = `<clickhouse>
+    <logger>
+        <level>warning</level>
+        <console>true</console>
+    </logger>
+
+    <keep_alive_timeout>10</keep_alive_timeout>
+
+    <query_thread_log remove="remove"/>
+    <query_log remove="remove"/>
+    <text_log remove="remove"/>
+    <trace_log remove="remove"/>
+    <metric_log remove="remove"/>
+    <asynchronous_metric_log remove="remove"/>
+    <session_log remove="remove"/>
+    <part_log remove="remove"/>
+
+    <listen_host>0.0.0.0</listen_host>
+    <interserver_listen_host>0.0.0.0</interserver_listen_host>
+</clickhouse>
+`;
+
+  const clickhouseUserConfig = `<clickhouse>
+    <profiles>
+        <default>
+            <log_queries>0</log_queries>
+            <log_query_threads>0</log_query_threads>
+        </default>
+    </profiles>
+</clickhouse>
+`;
+
+  const clickhouseInitDb = `#!/bin/bash
+set -e
+
+clickhouse client -n <<-EOSQL
+    CREATE DATABASE IF NOT EXISTS openpanel;
+EOSQL
+`;
 
   const caddyFile = `
 http://{$PRIMARY_DOMAIN} {
@@ -155,22 +194,12 @@ http://worker.{$PRIMARY_DOMAIN} {
   services.push({
     type: "app",
     data: {
-      serviceName: `${input.appServiceName}-geo`,
-      source: {
-        type: "image",
-        image: input.geoipServiceImage,
-      },
-    },
-  });
-
-  services.push({
-    type: "app",
-    data: {
       serviceName: `${input.appServiceName}-ch`,
       source: {
         type: "image",
         image: input.clickhouseServiceImage,
       },
+      env: [`CLICKHOUSE_SKIP_USER_SETUP=1`].join("\n"),
       mounts: [
         {
           type: "volume",
@@ -178,24 +207,19 @@ http://worker.{$PRIMARY_DOMAIN} {
           mountPath: "/var/lib/clickhouse",
         },
         {
-          type: "volume",
-          name: "ch-logs",
-          mountPath: "/var/log/clickhouse-server",
+          type: "file",
+          content: clickhouseConfig,
+          mountPath: "/etc/clickhouse-server/config.d/op-config.xml",
         },
         {
-          type: "volume",
-          name: "ch-config",
-          mountPath: "/etc/clickhouse-server/config.d",
+          type: "file",
+          content: clickhouseUserConfig,
+          mountPath: "/etc/clickhouse-server/users.d/op-user-config.xml",
         },
         {
-          type: "volume",
-          name: "ch-users",
-          mountPath: "/etc/clickhouse-server/users.d",
-        },
-        {
-          type: "volume",
-          name: "ch-init",
-          mountPath: "/docker-entrypoint-initdb.d",
+          type: "file",
+          content: clickhouseInitDb,
+          mountPath: "/docker-entrypoint-initdb.d/init-db.sh",
         },
       ],
     },

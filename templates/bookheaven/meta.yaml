@@ -15,6 +15,8 @@ changeLog:
     description: Version bumped to (v0.16.0)
   - date: 2026-11-06
     description: Version bumped to 1.0.6
+  - date: 2026-12-17
+    description: Version bumped to 1.1.1
 links:
   - label: GitHub
     url: https://github.com/BookHeaven/BookHeaven.Server
@@ -35,7 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: BookHeaven Image
-      default: ghcr.io/bookheaven/bookheaven-server:1.0.6
+      default: ghcr.io/bookheaven/bookheaven-server:1.1.1
     timezone:
       type: string
       title: Timezone

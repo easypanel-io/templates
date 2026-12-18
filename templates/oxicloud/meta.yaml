@@ -15,6 +15,8 @@ changeLog:
     description: Template Release (v0.3.4)
   - date: 2026-11-10
     description: Version bumped to 0.10.0
+  - date: 2026-12-17
+    description: Version bumped to 0.10.1
 links:
   - label: Github
     url: https://github.com/DioCrafts/OxiCloud
@@ -36,11 +38,11 @@ schema:
     appServiceImage:
       type: string
       title: OxiCloud Image
-      default: diocrafts/oxicloud:0.10.0
+      default: diocrafts/oxicloud:0.10.1
     databaseImage:
       type: string
       title: PostgreSQL Image
-      default: postgres:17.9-alpine3.23
+      default: postgres:17.12-alpine3.25
 tags:
   - File Storage
   - Cloud Storage

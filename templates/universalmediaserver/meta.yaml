@@ -12,6 +12,8 @@ changeLog:
     description: Initial release
   - date: 2026-11-09
     description: Version bumped to 15.10.0
+  - date: 2026-12-17
+    description: Version bumped to 15.11.0
 links:
   - label: Website
     url: https://www.universalmediaserver.com/
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: universalmediaserver/ums:15.10.0
+      default: universalmediaserver/ums:15.11.0
 tags:
   - Media Server
   - DLNA

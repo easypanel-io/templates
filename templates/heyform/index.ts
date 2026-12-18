@@ -27,7 +27,14 @@ export function generate(input: Input): Output {
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
-          port: 8000,
+          port: 9157,
+        },
+      ],
+      mounts: [
+        {
+          type: "volume",
+          name: "uploads",
+          mountPath: "/app/packages/server/static/upload",
         },
       ],
     },

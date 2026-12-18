@@ -21,6 +21,8 @@ changeLog:
     description: Version bumped to 1.6.41
   - date: 2026-11-09
     description: Version bumped to 1.6.45
+  - date: 2026-12-17
+    description: Version bumped to 1.6.47
 links:
   - label: Website
     url: https://memcached.org/
@@ -42,7 +44,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: memcached:1.6.45
+      default: memcached:1.6.47
 
 tags:
   - Cache

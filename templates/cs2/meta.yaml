@@ -18,6 +18,8 @@ changeLog:
     description: Template Release
   - date: 2026-04-29
     description: Version bumped to 4.0.1
+  - date: 2026-12-17
+    description: Version bumped to 5.0.1
 links:
   - label: Steam Game Server Account Management
     url: https://steamcommunity.com/dev/managegameservers
@@ -42,7 +44,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: joedwards32/cs2:4.0.1
+      default: joedwards32/cs2:5.0.1
     srcdToken:
       type: string
       title: Steam Game Server Token

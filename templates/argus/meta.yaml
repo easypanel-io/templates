@@ -10,6 +10,8 @@ instructions: >-
 changeLog:
   - date: 2026-09-02
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 0.43.4
 links:
   - label: Website
     url: https://release-argus.io
@@ -30,7 +32,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/release-argus/argus:0.39.1
+      default: ghcr.io/release-argus/argus:0.43.4
 tags:
   - Monitoring
   - Notifications

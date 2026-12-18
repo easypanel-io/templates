@@ -17,6 +17,8 @@ changeLog:
     description: first release
   - date: 2026-11-06
     description: Version bumped to 1.20.26
+  - date: 2026-12-17
+    description: Version bumped to 1.20.29
 links:
   - label: Website
     url: https://copyparty.eu
@@ -38,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: copyparty/ac:1.20.26
+      default: copyparty/ac:1.20.29
     adminUsername:
       type: string
       title: Admin Username

@@ -27,6 +27,8 @@ changeLog:
     description: Version bumped to 3.17.1
   - date: 2026-11-06
     description: Version bumped to 3.24.1
+  - date: 2026-12-17
+    description: Version bumped to 3.26.0
 links:
   - label: Documentation
     url: https://www.bytebase.com/docs/get-started/install/deploy-with-docker/
@@ -46,7 +48,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: bytebase/bytebase:3.24.1
+      default: bytebase/bytebase:3.26.0
     databaseServiceName:
       type: string
       title: Database Service Name

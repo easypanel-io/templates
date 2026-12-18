@@ -14,6 +14,8 @@ changeLog:
     description: First Release
   - date: 2026-11-09
     description: Version bumped to v5.16.0
+  - date: 2026-12-18
+    description: Version bumped to v5.16.3, Redis bumped to 6.2.24
 links:
   - label: Website
     url: https://tyk.io/
@@ -37,11 +39,11 @@ schema:
     gatewayImage:
       type: string
       title: Gateway Image
-      default: docker.tyk.io/tyk-gateway/tyk-gateway:v5.16.0
+      default: docker.tyk.io/tyk-gateway/tyk-gateway:v5.16.3
     redisImage:
       type: string
       title: Redis Image
-      default: redis:6.2.20-alpine
+      default: redis:6.2.24-alpine
 tags:
   - API Gateway
   - API

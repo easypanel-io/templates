@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to v1.12.2
   - date: 2026-11-09
     description: Version bumped to v1.15.2
+  - date: 2026-12-17
+    description: Version bumped to v1.15.3
 links:
   - label: Website
     url: https://pterodactyl.io/
@@ -45,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/pterodactyl/panel:v1.15.2
+      default: ghcr.io/pterodactyl/panel:v1.15.3
     redisServiceName:
       type: string
       title: Redis Service Name

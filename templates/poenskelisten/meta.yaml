@@ -16,6 +16,8 @@ changeLog:
     description: first release
   - date: 2026-11-09
     description: Version bumped to v2.6.0
+  - date: 2026-12-17
+    description: Version bumped to v2.8.0
 links:
   - label: GitHub
     url: https://github.com/aunefyren/poenskelisten
@@ -33,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/aunefyren/poenskelisten:v2.6.0
+      default: ghcr.io/aunefyren/poenskelisten:v2.8.0
     timezone:
       type: string
       title: Timezone

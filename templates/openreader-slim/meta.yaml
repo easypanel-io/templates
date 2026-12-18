@@ -8,16 +8,22 @@ description: OpenReader is an open-source, self-host-friendly text-to-speech
   m4b/mp3, and flexible storage backends. The slim variant bundles the
   Kokoro-FastAPI CPU TTS engine for fully local text-to-speech without external
   API keys.
-instructions: After deployment, open the web UI at your configured domain. On
-  first access you will be prompted to set up an account using the AUTH_SECRET
-  you provided. The Kokoro TTS service starts automatically alongside the reader
-  — allow a minute for the model to load before playing audio.
+instructions: After deployment, open the web UI at your configured domain and
+  sign in with the admin email you set and the generated
+  BOOTSTRAP_ADMIN_PASSWORD from the app service's environment, then change the
+  password in Settings → Account. Audio is served by the built-in worker on the
+  worker- domain (port 8081); if you change the main domain, also update that
+  domain and COMPUTE_WORKER_PUBLIC_URL. The Kokoro TTS service starts
+  automatically alongside the reader — allow a minute for the model to load
+  before playing audio.
 changeLog:
   - date: 2026-06-30
     description: first release
   - date: 2026-12-17
     description: Replaced MinIO with SeaweedFS (S3-compatible) since the MinIO
       images are no longer public.
+  - date: 2026-12-18
+    description: Version bumped to v5.7.1, Kokoro bumped to v0.10.0
 links:
   - label: Website
     url: https://openreader.richardr.dev
@@ -29,6 +35,7 @@ schema:
   type: object
   required:
     - appServiceName
+    - adminEmail
     - appServiceImage
     - kokoroServiceImage
   properties:
@@ -36,14 +43,18 @@ schema:
       type: string
       title: App Service Name
       default: openreader-slim
+    adminEmail:
+      type: string
+      title: Admin Email
+      default: admin@example.com
     appServiceImage:
       type: string
       title: OpenReader Image
-      default: ghcr.io/richardr1126/openreader:v4.3.0
+      default: ghcr.io/richardr1126/openreader:v5.7.1
     kokoroServiceImage:
       type: string
       title: Kokoro TTS Image
-      default: ghcr.io/remsky/kokoro-fastapi-cpu:v0.2.4
+      default: ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0
 tags:
   - Documents
   - Text-to-Speech

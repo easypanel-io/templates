@@ -27,6 +27,8 @@ changeLog:
     description: Version bumped to php8.1-1.17.145
   - date: 2026-04-29
     description: Version bumped to php8.1-1.17.158
+  - date: 2026-12-18
+    description: Moved to nfrastack/freescout 2.2.29 (FreeScout 1.8.255), the new home of the removed tiredofit/freescout image
 links:
   - label: Website
     url: https://freescout.net
@@ -50,7 +52,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: tiredofit/freescout:php8.1-1.17.158
+      default: nfrastack/freescout:2.2.29
     databaseServiceName:
       type: string
       title: Database Service Name

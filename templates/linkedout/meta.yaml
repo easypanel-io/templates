@@ -11,6 +11,8 @@ instructions: null
 changeLog:
   - date: 2025-07-16
     description: first release
+  - date: 2026-12-17
+    description: Updated n8n to 1.123.110 and ngrok to 3.39.15
 links:
   - label: Documentation
     url: https://github.com/maxt-n8n/linkedout#readme
@@ -43,11 +45,11 @@ schema:
     n8nServiceImage:
       type: string
       title: n8n Service Image
-      default: n8nio/n8n:1.102.3
+      default: n8nio/n8n:1.123.110
     ngrokServiceImage:
       type: string
       title: ngrok Service Image
-      default: ngrok/ngrok:3.23.3-alpine
+      default: ngrok/ngrok:3.39.15-alpine
     ngrokAuthToken:
       type: string
       title: ngrok Auth Token

@@ -17,7 +17,7 @@ export function generate(input: Input): Output {
           serviceName: input.appServiceName,
           source: {
             type: "image",
-            image: "ghcr.io/webdecoy/fcaptcha:1.51.1",
+            image: "ghcr.io/webdecoy/fcaptcha:1.55.0",
           },
           env: [
             `FCAPTCHA_SECRET=${generateSecret()}`,

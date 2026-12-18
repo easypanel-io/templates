@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to 4.2.20260428
   - date: 2026-11-06
     description: Version bumped to 5.0.20261020
+  - date: 2026-12-17
+    description: Version bumped to 5.1.20261215
 links:
   - label: Website
     url: https://healthchecks.io
@@ -48,7 +50,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lscr.io/linuxserver/healthchecks:5.0.20261020
+      default: lscr.io/linuxserver/healthchecks:5.1.20261215
     superUsername:
       type: string
       title: Superuser Username

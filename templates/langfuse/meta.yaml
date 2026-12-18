@@ -22,6 +22,8 @@ changeLog:
   - date: 2026-12-17
     description: Removed the unused MinIO image field (storage runs on
       SeaweedFS).
+  - date: 2026-12-17
+    description: Version bumped to 4.100.0
 links:
   - label: Documentation
     url: https://langfuse.com/docs
@@ -47,15 +49,15 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: langfuse/langfuse:3.174.1
+      default: langfuse/langfuse:4.100.0
     workerImage:
       type: string
       title: App Service Image
-      default: langfuse/langfuse-worker:3.155
+      default: langfuse/langfuse-worker:4.100.0
     clickHouseImage:
       type: string
       title: App Service Image
-      default: clickhouse/clickhouse-server
+      default: clickhouse/clickhouse-server:26.3.77.6
     clickHouseUser:
       type: string
       title: Click House User

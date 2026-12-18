@@ -19,6 +19,8 @@ changeLog:
     description: Version bumped to 4.23
   - date: 2026-11-10
     description: Version bumped to 4.53
+  - date: 2026-12-17
+    description: Version bumped to 4.58
 links:
   - label: GitHub
     url: https://github.com/seaweedfs/seaweedfs
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: SeaweedFS Image
-      default: chrislusf/seaweedfs:4.53
+      default: chrislusf/seaweedfs:4.58
 tags:
   - Object Storage
   - Distributed Storage

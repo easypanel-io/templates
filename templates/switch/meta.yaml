@@ -16,6 +16,8 @@ instructions: Sign in to the dashboard with the admin email you entered and the
 changeLog:
   - date: 2026-12-10
     description: Template Release
+  - date: 2026-12-17
+    description: Version bumped to 0.33.4
 
 links:
   - label: Website
@@ -40,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/sandbox-quantum/switch-core:0.33.3
+      default: ghcr.io/sandbox-quantum/switch-core:0.33.4
     databaseServiceName:
       type: string
       title: Database Service Name

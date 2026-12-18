@@ -20,6 +20,8 @@ instructions: >-
 changeLog:
   - date: 2026-11-06
     description: First release (0.9.0)
+  - date: 2026-12-18
+    description: Version bumped to 0.11.0
 links:
   - label: Website
     url: https://yourdriveapp.com
@@ -39,11 +41,11 @@ schema:
     frontendServiceImage:
       type: string
       title: Frontend Image
-      default: yourdriveapp/frontend:0.9.0
+      default: yourdriveapp/frontend:0.11.0
     backendServiceImage:
       type: string
       title: Backend Image
-      default: yourdriveapp/backend:0.9.0
+      default: yourdriveapp/backend:0.11.0
     bundledStorage:
       type: boolean
       title: Bundled S3 Storage

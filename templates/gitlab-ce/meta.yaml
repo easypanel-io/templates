@@ -13,6 +13,8 @@ instructions: First boot can take several minutes while GitLab runs its initial
 changeLog:
   - date: "2026-10-14"
     description: Initial release
+  - date: 2026-12-17
+    description: Version bumped to 19.7.0-ce.0
 links:
   - label: Website
     url: https://about.gitlab.com
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: GitLab CE Image
-      default: gitlab/gitlab-ce:19.4.2-ce.0
+      default: gitlab/gitlab-ce:19.7.0-ce.0
     rootPassword:
       type: string
       title: Root Password

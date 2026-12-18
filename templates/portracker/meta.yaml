@@ -18,6 +18,8 @@ changeLog:
     description: Version bumped to 1.3.7
   - date: 2026-11-09
     description: Version bumped to 1.3.16
+  - date: 2026-12-17
+    description: Version bumped to 1.3.19
 links:
   - label: Github
     url: https://github.com/mostafawahied/portracker
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: mostafawahied/portracker:1.3.16
+      default: mostafawahied/portracker:1.3.19
     enableTrueNas:
       type: boolean
       title: Enable TrueNAS Integration

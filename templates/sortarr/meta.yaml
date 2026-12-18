@@ -16,6 +16,8 @@ changeLog:
     description: Template Release (v0.8.7)
   - date: 2026-11-09
     description: Version bumped to 0.8.10
+  - date: 2026-12-17
+    description: Version bumped to v0.9.0
 links:
   - label: GitHub
     url: https://github.com/Jaredharper1/Sortarr
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/jaredharper1/sortarr:0.8.10
+      default: ghcr.io/jaredharper1/sortarr:v0.9.0
 tags:
   - Media
   - Sonarr

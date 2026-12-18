@@ -23,6 +23,8 @@ changeLog:
     description: Replaced Deprecated Image with New One and version bumped to 26.4.0
   - date: 2026-11-09
     description: Version bumped to 26.8.2
+  - date: 2026-12-17
+    description: Version bumped to 26.8.3
 links:
   - label: Website
     url: https://www.keycloak.org
@@ -45,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: quay.io/keycloak/keycloak:26.8.2
+      default: quay.io/keycloak/keycloak:26.8.3
     keycloakUsername:
       type: string
       title: Username

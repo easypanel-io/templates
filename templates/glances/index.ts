@@ -12,7 +12,7 @@ export function generate(input: Input): Output {
         type: "image",
         image: input.appServiceImage,
       },
-      env: [`GLANCES_OPT=-w`].join("\n"),
+      env: [`GLANCES_OPT=-w -B 0.0.0.0`].join("\n"),
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",

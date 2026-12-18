@@ -8,6 +8,8 @@ changeLog:
     description: Version bumped to 2.7.6
   - date: 2026-11-09
     description: Version bumped to 3.0.0
+  - date: 2026-12-17
+    description: Version bumped to 3.0.1
 links:
   - label: Website
     url: https://lowcoder.org/
@@ -37,15 +39,15 @@ schema:
     apiServiceImage:
       type: string
       title: API Service Image
-      default: lowcoderorg/lowcoder-ce-api-service:3.0.0
+      default: lowcoderorg/lowcoder-ce-api-service:3.0.1
     nodeServiceImage:
       type: string
       title: Node Service Image
-      default: lowcoderorg/lowcoder-ce-node-service:3.0.0
+      default: lowcoderorg/lowcoder-ce-node-service:3.0.1
     frontendImage:
       type: string
       title: Frontend Image
-      default: lowcoderorg/lowcoder-ce-frontend:3.0.0
+      default: lowcoderorg/lowcoder-ce-frontend:3.0.1
     superuserUsername:
       type: string
       title: Superuser Username

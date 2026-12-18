@@ -17,6 +17,8 @@ changeLog:
       daphne/404 setup)
   - date: 2026-04-29
     description: Version bumped to 2026.2.2
+  - date: 2026-12-17
+    description: Version bumped to 2026.11.0
 links:
   - label: Website
     url: https://goauthentik.io
@@ -37,7 +39,7 @@ schema:
     appServiceImage:
       type: string
       title: Authentik Version
-      default: ghcr.io/goauthentik/server:2026.2.2
+      default: ghcr.io/goauthentik/server:2026.11.0
       description: Official image tag from ghcr.io/goauthentik/server
 tags:
   - Identity Provider

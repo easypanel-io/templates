@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to 4.10.0
   - date: 2026-11-09
     description: Version bumped to 4.16.4
+  - date: 2026-12-17
+    description: Version bumped to 4.18.0
 links:
   - label: Website
     url: https://rallly.co
@@ -51,7 +53,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lukevella/rallly:4.16.4
+      default: lukevella/rallly:4.18.0
     databaseServiceName:
       type: string
       title: Database Service Name

@@ -19,6 +19,8 @@ changeLog:
     description: Version bumped to v2.7.5
   - date: 2026-11-10
     description: Version bumped to v3.3.6
+  - date: 2026-12-17
+    description: Version bumped to v3.4.3
 links:
   - label: Documentation
     url: https://immich.app/docs
@@ -39,11 +41,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/immich-app/immich-server:v3.3.6
+      default: ghcr.io/immich-app/immich-server:v3.4.3
     mlServiceImage:
       type: string
       title: ML Service Image
-      default: ghcr.io/immich-app/immich-machine-learning:v3.3.6
+      default: ghcr.io/immich-app/immich-machine-learning:v3.4.3
 
 tags:
   - Media Backup

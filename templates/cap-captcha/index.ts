@@ -31,8 +31,15 @@ export function generate(input: Input): Output {
       ],
       env: [
         `ADMIN_KEY=${adminKey}`,
-        `REDIS_URL=redis://default:${redisPassword}@$(PROJECT_NAME)_${input.appServiceName}-redis:6379`,
+        `VALKEY_URL=redis://default:${redisPassword}@$(PROJECT_NAME)_${input.appServiceName}-redis:6379`,
       ].join("\n"),
+      mounts: [
+        {
+          type: "volume",
+          name: "data",
+          mountPath: "/usr/src/app/data",
+        },
+      ],
     },
   });
 

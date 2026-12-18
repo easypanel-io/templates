@@ -17,6 +17,8 @@ changeLog:
     description: "Initial release"
   - date: 2026-11-10
     description: Version bumped to v1.57.0
+  - date: 2026-12-17
+    description: Version bumped to v1.58.0
 links:
   - label: "Github"
     url: "https://github.com/getlago/lago"
@@ -41,11 +43,11 @@ schema:
     appServiceImage:
       type: string
       title: "Backend Service Image"
-      default: "getlago/api:v1.57.0"
+      default: "getlago/api:v1.58.0"
     frontendServiceImage:
       type: string
       title: "Frontend Service Image"
-      default: "getlago/front:v1.57.0"
+      default: "getlago/front:v1.58.0"
     pdfServiceImage:
       type: string
       title: "PDF Service Image"

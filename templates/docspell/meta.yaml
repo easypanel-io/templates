@@ -17,6 +17,8 @@ changeLog:
     description: Template Release
   - date: 2025-07-15
     description: Version bumped to v0.43
+  - date: 2026-12-17
+    description: Version bumped to v0.44
 
 links:
   - label: Documentation
@@ -40,11 +42,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/docspell/restserver:v0.43
+      default: ghcr.io/docspell/restserver:v0.44
     joexServiceImage:
       type: string
       title: Joex Service Image
-      default: ghcr.io/docspell/joex:v0.43
+      default: ghcr.io/docspell/joex:v0.44
     consumedirServiceImage:
       type: string
       title: Consumedir Service Image
@@ -52,7 +54,7 @@ schema:
     solrServiceImage:
       type: string
       title: Solr Service Image
-      default: solr:9
+      default: solr:10
 
 tags:
   - Document Management

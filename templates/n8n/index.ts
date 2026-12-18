@@ -27,7 +27,7 @@ export function generate(input: Input): Output {
         `N8N_RUNNERS_MODE=external`,
         `N8N_RUNNERS_AUTH_TOKEN=${runnersAuthToken}`,
         `N8N_RUNNERS_BROKER_LISTEN_ADDRESS=0.0.0.0`,
-        `WEBHOOK_URL=https://$(PRIMARY_DOMAIN)`,
+        `N8N_WEBHOOK_URL=https://$(PRIMARY_DOMAIN)`,
         `N8N_HOST=$(PRIMARY_DOMAIN)`,
         `N8N_PROTOCOL=https`,
         `EXECUTIONS_DATA_PRUNE=true`,

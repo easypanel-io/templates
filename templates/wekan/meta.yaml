@@ -22,6 +22,8 @@ changeLog:
     description: Version bumped to v7.93
   - date: 2026-11-09
     description: Version bumped to v13.03
+  - date: 2026-12-17
+    description: Version bumped to v13.69
 links:
   - label: Website
     url: https://wekan.github.io/
@@ -49,7 +51,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/wekan/wekan:v13.03
+      default: ghcr.io/wekan/wekan:v13.69
     databaseServiceName:
       type: string
       title: App Service Name

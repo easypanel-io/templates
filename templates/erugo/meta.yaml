@@ -12,6 +12,8 @@ instructions: Open the app URL and complete the interactive setup wizard to
 changeLog:
   - date: 2026-07-13
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 0.5.0
 links:
   - label: Website
     url: https://erugo.io
@@ -30,7 +32,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: wardy784/erugo:0.2.15
+      default: wardy784/erugo:0.5.0
 tags:
   - File Sharing
   - File Transfer

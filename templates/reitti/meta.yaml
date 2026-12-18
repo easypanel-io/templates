@@ -27,6 +27,8 @@ changeLog:
     description: Version bumped to 4.0.5
   - date: 2026-11-09
     description: Version bumped to 5.10.0
+  - date: 2026-12-17
+    description: Version bumped to 5.14.0
 links:
   - label: Docker Hub
     url: https://hub.docker.com/r/dedicatedcode/reitti
@@ -46,7 +48,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: dedicatedcode/reitti:5.10.0
+      default: dedicatedcode/reitti:5.14.0
     regionCode:
       type: string
       title: Region Code (e.g., de, us, fi - leave empty for worldwide)

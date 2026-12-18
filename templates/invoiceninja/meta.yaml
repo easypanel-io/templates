@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to 5.13.53
   - date: 2026-12-15
     description: Generate APP_KEY per install and turn off debug mode
+  - date: 2026-12-17
+    description: Version bumped to 5.14.1
 links:
   - label: Github
     url: https://github.com/invoiceninja/invoiceninja
@@ -46,11 +48,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: invoiceninja/invoiceninja:5.13.53
+      default: invoiceninja/invoiceninja:5.14.1
     nginxImage:
       type: string
       title: Nginx Image
-      default: nginx:1.27
+      default: nginx:1.31
     adminUsername:
       type: string
       title: Admin Email

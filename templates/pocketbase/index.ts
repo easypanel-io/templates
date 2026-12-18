@@ -15,7 +15,7 @@ export function generate(input: Input): Output {
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
-          port: 80,
+          port: 8090,
         },
       ],
       mounts: [
@@ -33,6 +33,11 @@ export function generate(input: Input): Output {
           type: "volume",
           name: "migrations",
           mountPath: "/pb_migrations",
+        },
+        {
+          type: "volume",
+          name: "hooks",
+          mountPath: "/pb_hooks",
         },
       ],
     },

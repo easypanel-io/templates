@@ -18,6 +18,16 @@ export function generate(input: Input): Output {
           port: 80,
         },
       ],
+      env: [`PORT=80`, `PASTA_MODE=server`, `PASTA_CONFIG_DIR=/config`].join(
+        "\n"
+      ),
+      mounts: [
+        {
+          type: "volume",
+          name: "config",
+          mountPath: "/config",
+        },
+      ],
     },
   });
 

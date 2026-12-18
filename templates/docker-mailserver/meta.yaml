@@ -9,6 +9,8 @@ changeLog:
     description: First Release
   - date: 2026-05-06
     description: Version bumped to v15.1.0
+  - date: 2026-12-17
+    description: Version bumped to 17.0.0
 links:
   - label: Github
     url: https://github.com/docker-mailserver/docker-mailserver
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: docker.io/mailserver/docker-mailserver:v15.1.0
+      default: docker.io/mailserver/docker-mailserver:17.0.0
     hostname:
       type: string
       title: Hostname

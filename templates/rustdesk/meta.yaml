@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to 1.4.6
   - date: 2026-11-09
     description: Version bumped to 1.5.1
+  - date: 2026-12-17
+    description: Version bumped to 1.5.5
 links:
   - label: Documentation
     url: https://rustdesk.com/docs/en/
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lscr.io/linuxserver/rustdesk:1.5.1
+      default: lscr.io/linuxserver/rustdesk:1.5.5
 tags:
   - Remote Desktop
   - Productivity

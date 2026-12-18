@@ -12,6 +12,8 @@ changeLog:
     description: Version bumped to (v0.7.8)
   - date: 2026-11-09
     description: Version bumped to v0.8.1
+  - date: 2026-12-17
+    description: Version bumped to v0.9.1
 links:
   - label: Website
     url: https://kitchenowl.org/
@@ -37,11 +39,11 @@ schema:
     appServiceImage:
       type: string
       title: Frontend Image
-      default: tombursch/kitchenowl-web:v0.8.1
+      default: tombursch/kitchenowl-web:v0.9.1
     backendImage:
       type: string
       title: Backend Image
-      default: tombursch/kitchenowl-backend:v0.8.1
+      default: tombursch/kitchenowl-backend:v0.9.1
 tags:
   - Grocery Lists
   - Recipe Management

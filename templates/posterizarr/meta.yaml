@@ -12,6 +12,8 @@ changeLog:
     description: Initial template release
   - date: 2026-05-05
     description: Version bumped to 2.2.40
+  - date: 2026-12-17
+    description: Version bumped to 4.0.11
 
 links:
   - label: Website
@@ -36,7 +38,7 @@ schema:
     appServiceImage:
       type: string
       title: Posterizarr Image
-      default: ghcr.io/fscorrupt/posterizarr:2.2.40
+      default: ghcr.io/fscorrupt/posterizarr:4.0.11
     timezone:
       type: string
       title: Timezone

@@ -17,6 +17,8 @@ instructions: Sign in with the admin username and the password in the service's
 changeLog:
   - date: 2026-10-18
     description: Template created (v1.33.0)
+  - date: 2026-12-17
+    description: Version bumped to 1.51.2
 links:
   - label: Website
     url: https://github.com/jularboolean/legejo
@@ -38,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: slurvdjur/legejo:1.33.0
+      default: slurvdjur/legejo:1.51.2
     adminUser:
       type: string
       title: Admin Username

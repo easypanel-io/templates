@@ -27,6 +27,8 @@ changeLog:
     description: Switched from latest to v0.107.74
   - date: 2026-11-06
     description: Version bumped to v0.107.80
+  - date: 2026-12-17
+    description: Version bumped to v1.0.2
 links:
   - label: Website
     url: https://adguard.com
@@ -47,7 +49,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: adguard/adguardhome:v0.107.80
+      default: adguard/adguardhome:v1.0.2
 tags:
   - Privacy
   - Security

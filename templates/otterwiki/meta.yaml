@@ -22,6 +22,8 @@ changeLog:
     description: Version bumped to 2.20.4
   - date: 2026-11-09
     description: Version bumped to 2.26.3
+  - date: 2026-12-17
+    description: Version bumped to 2.28.1
 links:
   - label: Website
     url: https://otterwiki.com/
@@ -43,7 +45,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: redimp/otterwiki:2.26.3
+      default: redimp/otterwiki:2.28.1
 
 tags:
   - Wiki

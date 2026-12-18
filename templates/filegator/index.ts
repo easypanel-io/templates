@@ -1,8 +1,9 @@
-import { Output, Services } from "~templates-utils";
+import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
+  const adminPassword = randomPassword();
 
   services.push({
     type: "app",
@@ -12,6 +13,7 @@ export function generate(input: Input): Output {
         type: "image",
         image: input.appServiceImage,
       },
+      env: [`FILEGATOR_ADMIN_PASSWORD=${adminPassword}`].join("\n"),
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
@@ -21,8 +23,8 @@ export function generate(input: Input): Output {
       mounts: [
         {
           type: "volume",
-          name: "repository",
-          mountPath: "/var/www/filegator/repository",
+          name: "data",
+          mountPath: "/data",
         },
       ],
     },

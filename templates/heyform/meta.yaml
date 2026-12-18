@@ -14,6 +14,8 @@ changeLog:
     description: First release
   - date: 2025-07-22
     description: Version bumped to v0.1.0
+  - date: 2026-12-17
+    description: Version bumped to v3.0.8
 links:
   - label: Website
     url: https://heyform.net/
@@ -36,11 +38,11 @@ schema:
     appServiceImage:
       type: string
       title: HeyForm Service Image
-      default: heyform/community-edition:v0.1.0
+      default: heyform/community-edition:v3.0.8
     databaseServiceImage:
       type: string
       title: Database Service Image
-      default: percona/percona-server-mongodb:6.0
+      default: percona/percona-server-mongodb:8.0
     redisServiceImage:
       type: string
       title: Redis Service Image

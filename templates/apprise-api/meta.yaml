@@ -18,6 +18,8 @@ changeLog:
     description: Version bumped to 1.4.0
   - date: 2026-11-06
     description: Version bumped to 2.0.2
+  - date: 2026-12-17
+    description: Version bumped to 2.4.0
 links:
   - label: Github
     url: https://github.com/caronc/apprise-api
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/apprise-api:2.0.2
+      default: linuxserver/apprise-api:2.4.0
 tags:
   - Notifications
   - Open Source

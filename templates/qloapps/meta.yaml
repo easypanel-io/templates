@@ -11,6 +11,8 @@ changeLog:
     description: First Release
   - date: 2026-05-08
     description: Version bumped to 1.6.1
+  - date: 2026-12-17
+    description: Version bumped to 1.8.0
 links:
   - label: Website
     url: https://qloapps.com/
@@ -31,7 +33,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: webkul/qloapps_docker:1.6.1
+      default: webkul/qloapps_docker:1.8.0
 tags:
   - Hotel Management
   - Booking System

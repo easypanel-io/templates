@@ -18,17 +18,21 @@ export function generate(input: Input): Output {
           port: 3001,
         },
       ],
-      env: [`DOWNLOAD_FOLDER=/app/downloads`].join("\n"),
+      env: [
+        `PUID=1000`,
+        `PGID=1000`,
+        `AURRAL_PUBLIC_URL=https://$(PRIMARY_DOMAIN)`,
+      ].join("\n"),
       mounts: [
         {
           type: "volume",
-          name: "downloads",
-          mountPath: "/app/downloads",
+          name: "config",
+          mountPath: "/config",
         },
         {
           type: "volume",
           name: "data",
-          mountPath: "/app/backend/data",
+          mountPath: "/data",
         },
       ],
     },

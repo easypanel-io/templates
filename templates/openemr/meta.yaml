@@ -22,6 +22,8 @@ changeLog:
     description: Version bumped to 8.0.1
   - date: 2026-11-09
     description: Version bumped to 8.6.0
+  - date: 2026-12-17
+    description: Version bumped to 8.7.0
 
 links:
   - label: Documentation
@@ -44,7 +46,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: openemr/openemr:8.6.0
+      default: openemr/openemr:8.7.0
     adminUser:
       type: string
       title: Admin User

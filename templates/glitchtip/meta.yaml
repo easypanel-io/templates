@@ -25,6 +25,8 @@ changeLog:
     description: Version bumped to v5.2.1
   - date: 2026-02-21
     description: Version bumped to v6.0.3
+  - date: 2026-12-17
+    description: Version bumped to 7.0.1
 links:
   - label: Website
     url: https://glitchtip.com/
@@ -57,7 +59,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: glitchtip/glitchtip:v6.0.3
+      default: glitchtip/glitchtip:7.0.1
     databaseServiceName:
       type: string
       title: Redis Service Name

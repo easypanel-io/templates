@@ -18,6 +18,8 @@ changeLog:
     description: Version bumped to 26.4.0.121862-community
   - date: 2026-11-09
     description: Version bumped to 26.11.0.134175-community
+  - date: 2026-12-17
+    description: Version bumped to 26.12.0.136340-community
 links:
   - label: Website
     url: https://www.sonarqube.org/
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: sonarqube:26.11.0.134175-community
+      default: sonarqube:26.12.0.136340-community
     databaseServiceName:
       type: string
       title: Database Service Name

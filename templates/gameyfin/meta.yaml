@@ -27,6 +27,8 @@ changeLog:
       2.4.0
   - date: 2026-11-06
     description: Version bumped to 2.6.0
+  - date: 2026-12-17
+    description: Version bumped to 2.8.2
 
 links:
   - label: Website
@@ -53,7 +55,7 @@ schema:
     appServiceImage:
       type: string
       title: Gameyfin Image
-      default: ghcr.io/gameyfin/gameyfin:2.6.0
+      default: ghcr.io/gameyfin/gameyfin:2.8.2
     puid:
       type: string
       title: PUID

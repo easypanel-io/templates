@@ -18,6 +18,8 @@ changeLog:
     description: Added logo asset and fixed secret env wiring in template
   - date: 2026-11-06
     description: Version bumped to 2.6.4
+  - date: 2026-12-17
+    description: Version bumped to 2.7.3
 links:
   - label: Demo
     url: https://dailytxt.phitux.de
@@ -40,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: phitux/dailytxt:2.6.4
+      default: phitux/dailytxt:2.7.3
     allowRegistration:
       type: boolean
       title: Allow Registration

@@ -13,6 +13,8 @@ changeLog:
     description: Version bumped to 4.7.2
   - date: 2026-04-29
     description: Version bumped to 4.9.5
+  - date: 2026-12-17
+    description: Version bumped to 4.9.7
 links:
   - label: Website
     url: https://formbricks.com
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/formbricks/formbricks:4.9.5
+      default: ghcr.io/formbricks/formbricks:4.9.7
     databaseServiceImage:
       type: string
       title: Database Service Image
