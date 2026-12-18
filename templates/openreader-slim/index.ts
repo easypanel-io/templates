@@ -11,6 +11,7 @@ export function generate(input: Input): Output {
   const authSecret = randomString(32);
   const s3AccessKey = randomString(16);
   const s3SecretKey = randomPassword();
+  const adminPassword = randomPassword();
 
   const runtimeSeedJson = JSON.stringify({
     version: 1,
@@ -38,8 +39,13 @@ export function generate(input: Input): Output {
       env: [
         `BASE_URL=https://$(PRIMARY_DOMAIN)`,
         `AUTH_SECRET=${authSecret}`,
+        `BOOTSTRAP_ADMIN_EMAIL=${input.adminEmail}`,
+        `BOOTSTRAP_ADMIN_PASSWORD=${adminPassword}`,
+        `COMPUTE_WORKER_PUBLIC_URL=https://worker-$(EASYPANEL_DOMAIN)`,
         `USE_EMBEDDED_WEED_MINI=false`,
-        `S3_ENDPOINT=http://$(PROJECT_NAME)_${input.appServiceName}-s3:9000`,
+        `S3_INTERNAL_ENDPOINT=http://$(PROJECT_NAME)_${input.appServiceName}-s3:9000`,
+        `S3_BROWSER_TRANSPORT=proxy`,
+        `S3_AUTO_CREATE_BUCKET=true`,
         `S3_BUCKET=openreader-documents`,
         `S3_REGION=us-east-1`,
         `S3_ACCESS_KEY_ID=${s3AccessKey}`,
@@ -58,6 +64,10 @@ export function generate(input: Input): Output {
         {
           host: "$(EASYPANEL_DOMAIN)",
           port: 3003,
+        },
+        {
+          host: "worker-$(EASYPANEL_DOMAIN)",
+          port: 8081,
         },
       ],
     },

@@ -1,4 +1,9 @@
-import { Output, randomPassword, Services } from "~templates-utils";
+import {
+  Output,
+  randomPassword,
+  randomString,
+  Services,
+} from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
@@ -9,6 +14,12 @@ export function generate(input: Input): Output {
   const databaseUsername =
     input.databaseType === "postgres" ? "postgres" : "mariadb";
   const databasePort = input.databaseType === "postgres" ? "5432" : "3306";
+  const appKeys = [
+    randomString(32),
+    randomString(32),
+    randomString(32),
+    randomString(32),
+  ].join(",");
 
   services.push({
     type: "app",
@@ -22,6 +33,15 @@ export function generate(input: Input): Output {
         `DATABASE_USERNAME=${databaseUsername}`,
         `DATABASE_PASSWORD=${databasePassword}`,
         `DATABASE_SSL=false`,
+        `NODE_ENV=development`,
+        `PUBLIC_URL=https://$(PRIMARY_DOMAIN)`,
+        `ADMIN_URL=https://$(PRIMARY_DOMAIN)/admin`,
+        `ENABLE_VITE_ALLOWED_HOSTS=true`,
+        `APP_KEYS=${appKeys}`,
+        `JWT_SECRET=${randomString(32)}`,
+        `ADMIN_JWT_SECRET=${randomString(32)}`,
+        `API_TOKEN_SALT=${randomString(32)}`,
+        `TRANSFER_TOKEN_SALT=${randomString(32)}`,
       ].join("\n"),
       source: {
         type: "image",

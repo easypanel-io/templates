@@ -21,6 +21,8 @@ changeLog:
     description: Version bumped to 6-1.6.74
   - date: 2026-05-04
     description: Version bumped to 6-1.6.99
+  - date: 2026-12-18
+    description: Switched to the martialblog/limesurvey image (tiredofit/limesurvey was removed) and bumped to LimeSurvey 7.15.0
 links:
   - label: Website
     url: https://limesurvey.org/
@@ -44,7 +46,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: tiredofit/limesurvey:6-1.6.99
+      default: martialblog/limesurvey:7.15.0-261215-apache
     databaseServiceName:
       type: string
       title: Database Service Name

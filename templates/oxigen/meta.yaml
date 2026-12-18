@@ -11,9 +11,11 @@ changeLog:
     description: first release
   - date: 2025-07-24
     description: Version bumped to 2.1.0
+  - date: 2026-12-18
+    description: Image moved to ghcr.io/yznts/oxigen
 links:
   - label: Github
-    url: https://github.com/yuriizinets/oxigen
+    url: https://github.com/yznts/oxigen
 schema:
   type: object
   required:
@@ -27,7 +29,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/yuriizinets/oxigen:2.1.0
+      default: ghcr.io/yznts/oxigen:2.1.0
 tags:
   - Social Networking
   - Image Generator

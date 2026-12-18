@@ -1,6 +1,14 @@
 import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
+const randomHex = (length: number) => {
+  let result = "";
+  for (let i = 0; i < length; i++) {
+    result += Math.floor(Math.random() * 16).toString(16);
+  }
+  return result;
+};
+
 export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
@@ -10,13 +18,17 @@ export function generate(input: Input): Output {
     data: {
       serviceName: input.appServiceName,
       env: [
+        `DB_TYPE=mysql`,
         `DB_HOST=$(PROJECT_NAME)_${input.databaseServiceName}`,
-        `DB_USER=mariadb`,
-        `DB_PASS=${databasePassword}`,
+        `DB_PORT=3306`,
+        `DB_USERNAME=mariadb`,
+        `DB_PASSWORD=${databasePassword}`,
         `DB_NAME=$(PROJECT_NAME)`,
         `ADMIN_USER=${input.limesurveyUsername}`,
-        `ADMIN_PASS=${input.limesurveyPassword}`,
-        `DEBUG=FALSE`,
+        `ADMIN_PASSWORD=${input.limesurveyPassword}`,
+        `ENCRYPT_NONCE=${randomHex(48)}`,
+        `ENCRYPT_SECRET_BOX_KEY=${randomHex(64)}`,
+        `DEBUG=0`,
       ].join("\n"),
       source: {
         type: "image",
@@ -25,24 +37,14 @@ export function generate(input: Input): Output {
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
-          port: 80,
+          port: 8080,
         },
       ],
       mounts: [
         {
           type: "volume",
           name: "data",
-          mountPath: "/www/html/upload",
-        },
-        {
-          type: "volume",
-          name: "logs",
-          mountPath: "/www/logs",
-        },
-        {
-          type: "volume",
-          name: "custom-assets",
-          mountPath: "/assets/custom",
+          mountPath: "/var/www/html/upload",
         },
       ],
     },

@@ -15,6 +15,8 @@ changeLog:
     description: Template added
   - date: 2025-03-03
     description: Version bumped to v3-41ddd1f
+  - date: 2026-12-18
+    description: Moved to ghcr.io/hotio/whisparr (the Docker Hub image was removed) and fixed the web UI port
 links:
   - label: Website
     url: https://whisparr.com/
@@ -35,7 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: hotio/whisparr:v3-41ddd1f
+      default: ghcr.io/hotio/whisparr:v3-3.6.5-release.1886
 tags:
   - Adult Media
   - Download Manager
