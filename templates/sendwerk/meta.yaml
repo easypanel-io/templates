@@ -11,6 +11,8 @@ instructions: >-
   environment; the app also prints it once in the log on first start. The
   account whose address is in SENDWERK_ADMIN_EMAILS sees /admin.
 changeLog:
+  - date: 2026-12-19
+    description: Sendwerk v0.9.1
   - date: 2026-12-17
     description: Guest vouchers and aarch64 release builds
   - date: 2026-12-16
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/sebastianhochreiter/sendwerk:v0.9.0
+      default: ghcr.io/sebastianhochreiter/sendwerk:v0.9.1
     adminEmail:
       type: string
       title: Admin E-Mail
