@@ -1,0 +1,72 @@
+name: Paymos Webhook Inspector
+description: >-
+  Self-hosted, zero-dependency Go HTTP server for receiving, cryptographically
+  verifying, deduplicating, and inspecting Paymos Merchant API webhook
+  deliveries. Verifies X-Webhook-Signature headers in constant time over
+  {timestamp}.{raw_body} with support for dual-secret zero-downtime key
+  rotation, configurable replay tolerance, bounded payload sizes, and a
+  CSP-hardened live event dashboard protected by an optional access token. Runs
+  completely stateless as a non-root container image with built-in RFC 9457
+  ProblemDetails error responses and linear-time secret redaction.
+instructions: >-
+  After deploying, copy the generated Inspector UI Token from the service
+  environment variables to authenticate against the web dashboard (via HTTP
+  Basic Auth with username "inspector" or the X-Inspector-Token header). Set
+  PAYMOS_WEBHOOK_SECRET to your whsec_* signing secret from the Paymos Merchant
+  Dashboard and point your Paymos webhook endpoint to
+  https://<your-domain>/webhook.
+changeLog:
+  - date: 2026-12-19
+    description: Initial release (Paymos Webhook Inspector 1.0.0)
+links:
+  - label: Website
+    url: https://paymos.io/
+  - label: Documentation
+    url: https://paymos.io/docs/webhooks/verify
+  - label: Github
+    url: https://github.com/Paymos-labs/paymos-webhook-inspector
+contributors:
+  - name: Paymos Labs
+    url: https://github.com/Paymos-labs
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - webhookPath
+    - toleranceSeconds
+    - maxEvents
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: paymos-webhook-inspector
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: quay.io/paymoslabs/webhook-inspector:1.0.0
+    webhookPath:
+      type: string
+      title: Webhook Path
+      default: /webhook
+    webhookSecret:
+      type: string
+      title: Paymos Webhook Secret (whsec_*)
+      default: ""
+    webhookPreviousSecret:
+      type: string
+      title: Previous Webhook Secret (Optional Rotation)
+      default: ""
+    toleranceSeconds:
+      type: number
+      title: Replay Tolerance (Seconds)
+      default: 300
+    maxEvents:
+      type: number
+      title: Max Retained Events
+      default: 200
+tags:
+  - Developer Tools
+  - Webhooks
+  - Payments
+  - Monitoring
