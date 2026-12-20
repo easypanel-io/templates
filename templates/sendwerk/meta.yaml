@@ -1,0 +1,65 @@
+name: Sendwerk
+description:
+  Sendwerk is a file transfer service for your own server. Send a link or a
+  mail, resume an interrupted upload, hand out limited guest upload links, see
+  who downloaded what, and ask other people for files with a deadline and rules.
+  Chunks go to the disk or to an S3 bucket. Static binaries ship for x86_64 and
+  aarch64.
+instructions: >-
+  Open the app URL and sign in with the first account you create. Registration
+  needs the access code, which is the SENDWERK_ACCESS_CODE in this service's
+  environment; the app also prints it once in the log on first start. The
+  account whose address is in SENDWERK_ADMIN_EMAILS sees /admin.
+changeLog:
+  - date: 2026-12-19
+    description: Sendwerk v0.9.3
+  - date: 2026-12-19
+    description: Sendwerk v0.9.2
+  - date: 2026-12-19
+    description: Sendwerk v0.9.1
+  - date: 2026-12-17
+    description: Guest vouchers and aarch64 release builds
+  - date: 2026-12-16
+    description: End-to-end encryption in the browser, on by default
+  - date: 2026-12-16
+    description: Access code by mail, QR code, upload retry and pause
+  - date: 2026-12-12
+    description: First release
+links:
+  - label: Website
+    url: https://sendwerk.eu/
+  - label: Documentation
+    url: https://github.com/sebastianhochreiter/sendwerk/blob/main/DEPLOY.md
+  - label: GitHub
+    url: https://github.com/sebastianhochreiter/sendwerk
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - adminEmail
+    - requestCeilingMb
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: sendwerk
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/sebastianhochreiter/sendwerk:v0.9.3
+    adminEmail:
+      type: string
+      title: Admin E-Mail
+      description: The account registered with this address may open /admin.
+    requestCeilingMb:
+      type: number
+      title: Ceiling for file requests (MB)
+      default: 5120
+      description:
+        How much a public request page may take in total. 0 removes the ceiling,
+        which lets anyone with the link fill the disk.
+tags:
+  - File Transfer
+  - Files
+  - Productivity
