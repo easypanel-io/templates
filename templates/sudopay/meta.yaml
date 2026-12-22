@@ -1,0 +1,44 @@
+name: SudoPay
+description:
+  SudoPay is an open-source (MIT), self-hosted crypto payment gateway. Accept
+  USDT (TRON, BNB Chain), BTC and LTC to your own wallet. SudoPay takes no fee;
+  you pay only the network gas for forwarding USDT. It runs as one service with
+  one SQLite database, and needs no blockchain node. Create invoices in the
+  admin or over the API, with signed webhooks for your shop.
+instructions: >-
+  Open the domain and enter the install code: copy the value of
+  SUDOPAY_SETUP_CODE from the Environment tab of this service. The wizard then
+  asks for a login, the networks and your wallet addresses. Checkout links and
+  webhooks are built from the primary domain, so deploy the service again if you
+  change it. Everything is kept in the /data volume: the database and the key to
+  the receiving addresses. Download the backup file in Settings > Backup and
+  keep it somewhere else.
+changeLog:
+  - date: 2026-12-22
+    description: First Release
+links:
+  - label: Website
+    url: https://sudopay.app
+  - label: Documentation
+    url: https://github.com/foundervoskres/sudopay#readme
+  - label: Github
+    url: https://github.com/foundervoskres/sudopay
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: sudopay
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/foundervoskres/sudopay:1.3.0
+tags:
+  - Payments
+  - Crypto
+  - E-commerce
+  - Finance
