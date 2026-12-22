@@ -1,0 +1,97 @@
+name: Mongonaut
+description:
+  Mongonaut is a modern, open source web interface for MongoDB. Browse
+  databases, query collections, run aggregation pipelines, edit documents and
+  manage indexes from your browser. Sign in with built-in accounts, a shared
+  password or OpenID Connect. This template includes a MongoDB server.
+instructions: >-
+  With the ACCOUNT mode, open the app right after deploying and create the first
+  administrator, because whoever opens it first gets that account. With
+  STATIC_PASSWORD, a password you left blank was generated for you and is in
+  MONGONAUT_AUTH_PASSWORD in the Environment tab. With OIDC, register
+  https://your-domain/api/auth/oidc/callback at your provider and set allowed
+  emails or admin groups, otherwise every user of the provider is an admin. If
+  you change the domain, update MONGONAUT_EXTERNAL_URL.
+changeLog:
+  - date: 2026-12-22
+    description: First Release
+links:
+  - label: Website
+    url: https://mongonaut.org
+  - label: Documentation
+    url: https://mongonaut.org/installation
+  - label: Github
+    url: https://github.com/withzu/mongonaut
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+    - databaseServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: mongonaut
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/withzu/mongonaut:1.4.0
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: mongonaut-db
+    databaseServiceImage:
+      type: string
+      title: Database Service Image
+      default: mongo:7.0.50
+    authMode:
+      type: string
+      title: Authentication Mode
+      default: ACCOUNT
+      oneOf:
+        - enum:
+            - ACCOUNT
+          title: Built-in accounts
+        - enum:
+            - STATIC_PASSWORD
+          title: Shared password
+        - enum:
+            - OIDC
+          title: OpenID Connect
+        - enum:
+            - NONE
+          title: No login (not recommended)
+    authPassword:
+      type: string
+      title: Shared Password
+      description:
+        Only for the shared password mode. Leave blank to generate one.
+    oidcIssuer:
+      type: string
+      title: OIDC Issuer URL
+      description: Required for OpenID Connect.
+    oidcClientId:
+      type: string
+      title: OIDC Client ID
+      description: Required for OpenID Connect.
+    oidcClientSecret:
+      type: string
+      title: OIDC Client Secret
+      description: Required for OpenID Connect.
+    oidcAllowedEmails:
+      type: string
+      title: OIDC Allowed Emails
+      description: Comma separated. Limits who can sign in.
+    oidcAdminGroups:
+      type: string
+      title: OIDC Admin Groups
+      description: Comma separated. Members of these groups are admins.
+    readOnly:
+      type: boolean
+      title: Read Only Mode
+      default: false
+tags:
+  - Databases
+  - Developer Tools
