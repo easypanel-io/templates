@@ -1,0 +1,37 @@
+name: OpenTodoFamily
+description: OpenTodoFamily is for the people you live with. It shows who does
+  what today, a shopping list sorted by aisle that works in the store without a
+  network, meals, and a screen for the kitchen. It keeps everything in your own
+  OpenTodo.
+instructions: You need an OpenTodo, version 1.18 or later, on this server or
+  anywhere it can reach. Open the domain of the service and enter the setup code;
+  find it in the service's Environment tab (OTF_SETUP_CODE). Then give the
+  address of your OpenTodo and sign in with the account that owns the workspace
+  of your home. If you change the domain, set OTF_PUBLIC_URL to the new https
+  address.
+changeLog:
+  - date: 2026-12-22
+    description: First Release
+links:
+  - label: Documentation
+    url: https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/platforms.md#easypanel
+  - label: Github
+    url: https://github.com/OpenTodoApp/OpenTodoFamily
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: opentodofamily
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/opentodoapp/opentodofamily:0.7.0
+tags:
+  - Productivity
+  - Family
+  - Self-Hosted
