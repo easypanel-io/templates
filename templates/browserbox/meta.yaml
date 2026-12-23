@@ -4,7 +4,7 @@ description:
   Chromium browser on your own server and streams it to your team or into your
   product, with audio, document viewing and devtools. It is commercial software,
   so this template needs your own BrowserBox license key. Get a 7-day paid
-  evaluation at https://browserbox.io/go/cat-easypanel?to=truenas. Plan for at
+  evaluation at https://browserbox.io/go/cat-easypanel. Plan for at
   least 4 GB RAM and four hostnames that all point at this server.
 instructions:
   Set your license key and accept the license terms before deploying. After
@@ -23,7 +23,7 @@ changeLog:
     description: first release
 links:
   - label: Website
-    url: https://browserbox.io/go/cat-easypanel?to=truenas
+    url: https://browserbox.io/go/cat-easypanel
   - label: Documentation
     url: https://github.com/BrowserBox/BrowserBox#readme
   - label: Github
@@ -31,15 +31,10 @@ links:
 schema:
   type: object
   required:
-    - projectName
     - appServiceName
     - licenseKey
     - acceptAgreement
   properties:
-    projectName:
-      type: string
-      title: Project Name
-      description: Name of the Easypanel project to create
     appServiceName:
       type: string
       title: App Service Name
