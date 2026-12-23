@@ -1,0 +1,59 @@
+name: supacrm
+description:
+  supacrm is an open-source (AGPL-3.0) CRM that your AI assistant reads and
+  writes over MCP. One Postgres database, one row per person, two tools, and a
+  web board with your pipeline. Connect Claude Code, Codex, Cursor or any MCP
+  client, then ask who somebody is, log what happened, or ask who needs you
+  today.
+instructions: >-
+  Your sign-in key was generated for you. Open this app service's Environment
+  tab in Easypanel, copy the value of OWNER_KEY (it starts with bk_), then open
+  /login on the app's domain and type it. To connect an AI assistant, add the
+  MCP server https://YOUR-DOMAIN/mcp and give the same key. The first start can
+  take a minute while the database schema is applied. All data is in the
+  Postgres service; keep SECRETS_KEY unchanged, it encrypts the stored secrets.
+changeLog:
+  - date: 2026-12-23
+    description: First Release
+links:
+  - label: Website
+    url: https://supacrm.ai
+  - label: Documentation
+    url: https://github.com/alexandre-sarfati/supacrm#readme
+  - label: Github
+    url: https://github.com/alexandre-sarfati/supacrm
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: supacrm
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/alexandre-sarfati/supacrm:0.2.2
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: supacrm-db
+    teamName:
+      type: string
+      title: Team Name
+      description: Optional. Used when the workspace is created on first start.
+    ownerName:
+      type: string
+      title: Your Name
+      description: Optional. Used when the workspace is created on first start.
+    ownerEmail:
+      type: string
+      title: Your Email
+      description: Optional. Used when the workspace is created on first start.
+tags:
+  - CRM
+  - AI
+  - Self-Hosted
