@@ -14,8 +14,6 @@ instructions: null
 changeLog:
   - date: 2022-07-12
     description: first release
-  - date: 2026-12-18
-    description: Moved to the community vshadbolt/strapi image (Strapi 5) since the official strapi/strapi image was removed
 links:
   - label: Website
     url: https://strapi.io/
@@ -38,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: vshadbolt/strapi:5.57.0
+      default: strapi/strapi:3.6.8-alpine
     databaseType:
       type: string
       title: Database Type
