@@ -6,19 +6,19 @@ description: Customermates is a CRM for contacts, organizations, deals, services
 instructions: Open the app domain, go to /auth/signup, register and choose
   Create a new workspace; your account becomes Admin. Email goes out only
   through Resend, so set RESEND_API_KEY and RESEND_OPERATOR_EMAIL (a sender on a
-  domain verified in Resend) in the Environment tab, or new accounts are held
-  after 24 hours until their email is verified. Anyone who can reach the domain
-  can register; limit access at the proxy if the instance should serve one team
-  only. This template runs the Starter feature set, with no connected messaging,
-  calendar sync or hosted assistant. External AI clients connect through MCP at
-  /api/v1/mcp. Trash is only emptied after 30 days if /api/cron/lifecycle is
-  called once a day with CRON_SECRET as a bearer token (see Which scheduled jobs
-  must I run in the self-hosting documentation). The image tag is pinned to a
-  build of the project's main branch; migrations only move forward, so take a
-  database backup before changing the tag.
+  domain verified in Resend) in the Environment tab. Without a key no email goes
+  out and the app log shows the confirmation code of each new account. Anyone
+  who can reach the domain can register; limit access at the proxy if the
+  instance should serve one team only. This template runs the Starter feature
+  set, with no connected messaging, calendar sync or hosted assistant. External
+  AI clients connect through MCP at /api/v1/mcp. Scheduled jobs run inside the
+  app and need no setup. The image tag is a release of the project; migrations
+  only move forward, so take a database backup before changing the tag.
 changeLog:
   - date: 2026-10-31
     description: First release
+  - date: 2026-12-23
+    description: Update to 1.8.0, includes the security fixes of 1.1.1 and 1.2.2
 links:
   - label: Website
     url: https://customermates.com
@@ -39,7 +39,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/customermates/customermates:sha-4f4d61c
+      default: ghcr.io/customermates/customermates:1.8.0
     resendApiKey:
       type: string
       title: Resend API Key (optional, needed for email)
