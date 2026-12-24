@@ -9,7 +9,11 @@ description: "Ollama is a powerful tool designed to simplify the deployment and
   deploying AI capabilities in production systems. It offers flexible deployment
   options, powerful API integrations, and role-based access control to ensure
   secure and scalable AI solutions."
-instructions: null
+instructions:
+  Open the web service domain and create your account right away. The first
+  account you create becomes the admin. The Ollama API is only reachable inside
+  the project; if you need it from outside, add a domain to the ollama service
+  and protect it with basic auth.
 changeLog:
   - date: 2024-11-16
     description: First Release
@@ -27,6 +31,12 @@ changeLog:
     description: Version bumped to 0.23.0
   - date: 2026-11-09
     description: Version bumped to 0.40.15
+  - date: 2026-12-15
+    description:
+      Turned on Open WebUI login, generated the secret key and removed the
+      public Ollama API domain
+  - date: 2026-12-15
+    description: Version bumped to 0.40.22, Open WebUI to 0.14.0
 links:
   - label: Website
     url: https://ollama.com
@@ -49,11 +59,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ollama/ollama:0.40.15
+      default: ollama/ollama:0.40.22
     uiServiceImage:
       type: string
       title: Ollama UI Service Image
-      default: ghcr.io/open-webui/open-webui:0.8.5
+      default: ghcr.io/open-webui/open-webui:0.14.0
     webuiName:
       type: string
       title: Ollama UI Name

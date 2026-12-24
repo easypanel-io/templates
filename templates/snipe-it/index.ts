@@ -1,9 +1,11 @@
+import { randomBytes } from "crypto";
 import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
+  const appKey = `base64:${randomBytes(32).toString("base64")}`;
 
   services.push({
     type: "app",
@@ -12,7 +14,7 @@ export function generate(input: Input): Output {
       env: [
         `APP_ENV=production`,
         `APP_DEBUG=false`,
-        `APP_KEY=base64:3ilviXqB9u6DX1NRcyWGJ+sjySF+H18CPDGb3+IVwMQ=`,
+        `APP_KEY=${appKey}`,
         `APP_URL=https://$(PRIMARY_DOMAIN)`,
         `APP_TIMEZONE='UTC'`,
         `APP_LOCALE='en-US'`,
@@ -43,9 +45,9 @@ export function generate(input: Input): Output {
         `MAIL_USERNAME=${input.smtpUsername}`,
         `MAIL_PASSWORD=${input.smtpPassword}`,
         `MAIL_FROM_ADDR=${input.smtpFromAddress}`,
-        `MAIL_FROM_NAME='${input.smtpFromName}`,
+        `MAIL_FROM_NAME='${input.smtpFromName}'`,
         `MAIL_REPLYTO_ADDR=${input.smtpReplyToEmail}`,
-        `MAIL_REPLYTO_NAME='${input.smtpReplyToName}`,
+        `MAIL_REPLYTO_NAME='${input.smtpReplyToName}'`,
         `MAIL_AUTO_EMBED_METHOD='attachment'`,
         `MAIL_TLS_VERIFY_PEER=true`,
         `IMAGE_LIB=gd`,

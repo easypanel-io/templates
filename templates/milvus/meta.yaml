@@ -13,6 +13,10 @@ changeLog:
     description: Initial template release (v2.0.2)
   - date: 2026-02-21
     description: Version bumped to v2.6.11
+  - date: 2026-12-17
+    description: Replaced MinIO with SeaweedFS (S3-compatible) since the MinIO
+      images are no longer public; generated storage credentials and stopped
+      publishing the etcd port on the host.
 links:
   - label: Website
     url: https://milvus.io/
@@ -26,9 +30,6 @@ schema:
     - appServiceName
     - appServiceImage
     - etcdImage
-    - minioImage
-    - minioAccessKey
-    - minioSecretKey
   properties:
     appServiceName:
       type: string
@@ -42,20 +43,6 @@ schema:
       type: string
       title: ETCD Image
       default: quay.io/coreos/etcd:v3.5.0
-    minioImage:
-      type: string
-      title: MinIO Image
-      default: minio/minio:RELEASE.2020-12-03T00-03-10Z
-    minioAccessKey:
-      type: string
-      title: MinIO Access Key
-      description: Access key for MinIO
-      default: "minioadmin"
-    minioSecretKey:
-      type: string
-      title: MinIO Secret Key
-      description: Secret key for MinIO
-      default: "minioadmin"
 tags:
   - Database
   - Vector Database

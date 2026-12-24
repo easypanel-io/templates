@@ -38,6 +38,8 @@ changeLog:
     description: Update to 1.4.1
   - date: 2026-11-10
     description: Update to 1.4.2
+  - date: 2026-12-12
+    description: Update to 1.20.0
 links:
   - label: Website
     url: https://open-todo.app/
@@ -58,7 +60,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/opentodoapp/opentodo:1.4.2
+      default: ghcr.io/opentodoapp/opentodo:1.20.0
 tags:
   - Productivity
   - Task Management

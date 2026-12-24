@@ -19,6 +19,9 @@ changeLog:
     description: Version bumped to v0.23.0
   - date: 2026-02-16
     description: Added Bootstrap environment variable
+  - date: 2026-12-17
+    description: Removed the unused MinIO service (its image was removed from
+      Docker Hub) and fixed the SECRET_KEY format (32 random bytes, base64).
 links:
   - label: Website
     url: https://dittofeed.com
@@ -32,15 +35,12 @@ schema:
     - appServiceName
     - appServiceImage
     - clickHouseImage
-    - minioImage
     - temporalImage
     - temporalUiImage
     - defaultWorkspaceName
     - dittofeedPassword
     - clickHouseUser
     - clickHousePassword
-    - minioUser
-    - minioPassword
   properties:
     appServiceName:
       type: string
@@ -54,10 +54,6 @@ schema:
       type: string
       title: Clickhouse Service Image
       default: clickhouse/clickhouse-server:23.8.8.20-alpine
-    minioImage:
-      type: string
-      title: Minio Service Image
-      default: minio/minio:RELEASE.2025-07-23T15-54-02Z
     temporalImage:
       type: string
       title: Temporal Service Image
@@ -82,15 +78,6 @@ schema:
       type: string
       title: Click House Password
       default: clickhouse
-    minioUser:
-      type: string
-      title: Minio User
-      default: admin
-    minioPassword:
-      type: string
-      title: Minio Password
-      default: password
-
 tags:
   - Marketing Automation
   - Self-Hosted
