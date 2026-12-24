@@ -18,6 +18,8 @@ changeLog:
     description: Version bumped to 3.9.0
   - date: 2026-11-09
     description: Version bumped to 3.14.0
+  - date: 2026-12-17
+    description: Version bumped to 3.14.3
 links:
   - label: GitHub
     url: https://github.com/memgraph/memgraph
@@ -37,12 +39,12 @@ schema:
     dbServiceImage:
       type: string
       title: App Service Image
-      default: memgraph/memgraph-mage:3.14.0
+      default: memgraph/memgraph-mage:3.15.0
       description: Memgraph MAGE Docker image
     labImage:
       type: string
       title: Lab Image
-      default: memgraph/lab:3.14.2
+      default: memgraph/lab:3.14.3
       description: Memgraph Lab Docker image
 tags:
   - Graph Database

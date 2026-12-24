@@ -11,6 +11,8 @@ changeLog:
     description: first release
   - date: 2026-11-10
     description: Version bumped to 9.0.0
+  - date: 2026-12-17
+    description: Version bumped to 10.3.0
 links:
   - label: Website
     url: https://passky.org
@@ -33,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: rabbitcompany/passky-server:9.0.0
+      default: rabbitcompany/passky-server:10.3.0
     adminUsername:
       type: string
       title: Admin Username

@@ -9,6 +9,8 @@ instructions: Sign up and open the console logs where it will print the link to
 changeLog:
   - date: 2024-04-04
     description: First Release
+  - date: 2026-12-17
+    description: Updated ClickHouse to 26.8.67.13
 links:
   - label: Website
     url: https://aptabase.com
@@ -34,7 +36,7 @@ schema:
     clickhouseServiceImage:
       type: string
       title: ClickHouse Service Image
-      default: clickhouse/clickhouse-server:23.8.4.69-alpine
+      default: clickhouse/clickhouse-server:26.8.67.13-alpine
 tags:
   - Analytics
   - Privacy

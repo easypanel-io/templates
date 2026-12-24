@@ -13,6 +13,8 @@ changeLog:
     description: Bumped to v3.0.0
   - date: 2026-09-08
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to v3.4.0
 links:
   - label: Website
     url: https://skysend.app
@@ -33,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: skyfay/skysend:v3.0.0
+      default: skyfay/skysend:v3.4.0
     fileMaxSize:
       type: string
       title: Max File Size

@@ -1,17 +1,18 @@
 name: Aurral
-description: Aurral is a self-hosted music discovery and request management app
-  for Lidarr. Search artists via MusicBrainz, add them to Lidarr with granular
-  monitoring options, browse your library, and discover new artists from
-  recommendations. Features include Weekly Flow playlists (powered by Soulseek +
-  Navidrome), multi-user support with permissions, Gotify notifications, and PWA
-  support. Aurral is designed to be safe for your collection—library changes go
-  through Lidarr's API.
+description: Aurral is a self-hosted music discovery and library app. Search
+  artists via MusicBrainz, manage your music library, import playlists from
+  Spotify, YouTube Music, ListenBrainz and M3U files, and discover new music
+  with daily mixes, flows and recommendations. Downloads come from the built-in
+  yt-dlp source or optional Soulseek, Usenet, qBittorrent and Lidarr plugins,
+  with multi-user support, Subsonic clients and PWA support.
 instructions: null
 changeLog:
   - date: 2026-02-16
     description: Template Release (1.34.2)
   - date: 2026-04-29
     description: Version bumped to (1.51.0)
+  - date: 2026-12-17
+    description: Version bumped to 3.4.0
 links:
   - label: GitHub
     url: https://github.com/lklynet/aurral
@@ -32,7 +33,7 @@ schema:
     appServiceImage:
       type: string
       title: Aurral Image
-      default: ghcr.io/lklynet/aurral:1.51.0
+      default: ghcr.io/lklynet/aurral:3.4.0
 tags:
   - Music
   - Lidarr

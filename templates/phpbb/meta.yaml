@@ -3,17 +3,20 @@ description: phpBB is a free and open-source bulletin board software that
   enables you to create online communities and discussion forums. It offers a
   highly customizable platform with a user-friendly interface that supports
   multiple languages and includes features like custom BBCode, private
-  messaging, search functionality, and user groups. The Bitnami phpBB container
+  messaging, search functionality, and user groups. The evandarwin/phpbb container
   provides a ready-to-use instance of phpBB with all its dependencies,
   configured for security and performance. This deployment includes both the
   phpBB application and a MariaDB database for storing your forum data.
 
-instructions: Login to the phpBB forum via the provided URL. During the first
-  login, use the username "admin" and the passowrd is "admin"
+instructions: Login to the phpBB forum via the provided URL with the username
+  "admin". The admin password is in the PHPBB_PASSWORD environment variable of
+  the app service.
 
 changeLog:
   - date: 2025-03-21
     description: Initial template release
+  - date: 2026-12-18
+    description: Switched to evandarwin/phpbb (the Bitnami image was removed) and the admin password is now generated
 
 links:
   - label: Website
@@ -21,7 +24,7 @@ links:
   - label: Documentation
     url: https://www.phpbb.com/support/documentation/
   - label: Docker Hub
-    url: https://hub.docker.com/r/bitnami/phpbb
+    url: https://hub.docker.com/r/evandarwin/phpbb
 
 schema:
   type: object
@@ -36,7 +39,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: bitnami/phpbb:3.3.12
+      default: evandarwin/phpbb:3.3.19
 
 tags:
   - Forum

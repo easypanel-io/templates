@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to 19.15.0
   - date: 2026-11-06
     description: Version bumped to 19.21.4
+  - date: 2026-12-17
+    description: Version bumped to 20.0.2
 links:
   - label: Website
     url: https://cloudcmd.io
@@ -43,7 +45,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: coderaiser/cloudcmd:19.21.4
+      default: coderaiser/cloudcmd:20.0.2
     username:
       type: string
       title: Username

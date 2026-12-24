@@ -26,6 +26,8 @@ changeLog:
     description: Update to 1.4.4
   - date: 2026-05-15
     description: Major update to 2.2.1; v2 uses CLI flags instead of env vars
+  - date: 2026-12-17
+    description: Version bumped to 2.5.2
 links:
   - label: Website
     url: https://authorizer.dev
@@ -48,7 +50,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: lakhansamani/authorizer:2.2.1
+      default: lakhansamani/authorizer:2.5.2
     databaseServiceName:
       type: string
       title: Database Service Name

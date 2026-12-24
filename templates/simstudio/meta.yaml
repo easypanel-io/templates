@@ -17,6 +17,8 @@ changeLog:
     description: Version bumped to v0.6.66
   - date: 2026-11-09
     description: Version bumped to v0.9.50
+  - date: 2026-12-17
+    description: Version bumped to v0.9.82
 links:
   - label: Website
     url: https://simstudio.ai
@@ -39,12 +41,12 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/simstudioai/simstudio:v0.9.50
+      default: ghcr.io/simstudioai/simstudio:v0.9.82
       description: SimStudio AI main application Docker image
     migrationsServiceImage:
       type: string
       title: Migrations Service Image
-      default: ghcr.io/simstudioai/migrations:v0.9.50
+      default: ghcr.io/simstudioai/migrations:v0.9.82
       description: SimStudio AI database migrations Docker image
     freestyleApiKey:
       type: string

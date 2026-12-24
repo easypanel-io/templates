@@ -20,6 +20,8 @@ changeLog:
     description: Initial template (v0.7.5)
   - date: 2026-11-09
     description: Version bumped to v0.8.7
+  - date: 2026-12-17
+    description: Version bumped to v0.9.1
 
 links:
   - label: Website
@@ -45,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/zeroclaw-labs/zeroclaw:v0.8.7
+      default: ghcr.io/zeroclaw-labs/zeroclaw:v0.9.1
     apiKey:
       type: string
       title: LLM Provider API Key

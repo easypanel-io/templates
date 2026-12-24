@@ -31,6 +31,8 @@ changeLog:
     description: Version bumped to v8.8.3
   - date: 2026-12-01
     description: Generate a unique APP_KEY for each install
+  - date: 2026-12-17
+    description: Version bumped to v8.8.6
 links:
   - label: Documentation
     url: https://snipe-it.readme.io/
@@ -57,7 +59,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: snipe/snipe-it:v8.8.3
+      default: snipe/snipe-it:v8.8.6
     smtpHost:
       type: string
       title: SMTP Host

@@ -17,6 +17,8 @@ changeLog:
     description: Replaced MinIO with SeaweedFS (S3-compatible) since the MinIO
       images are no longer public; generated storage credentials and stopped
       publishing the etcd port on the host.
+  - date: 2026-12-17
+    description: Version bumped to v2.6.28
 links:
   - label: Website
     url: https://milvus.io/
@@ -38,11 +40,11 @@ schema:
     appServiceImage:
       type: string
       title: Milvus Image
-      default: milvusdb/milvus:v2.6.11
+      default: milvusdb/milvus:v2.6.28
     etcdImage:
       type: string
       title: ETCD Image
-      default: quay.io/coreos/etcd:v3.5.0
+      default: quay.io/coreos/etcd:v3.5.25
 tags:
   - Database
   - Vector Database

@@ -18,6 +18,8 @@ changeLog:
     description: first release
   - date: 2026-11-06
     description: Version bumped to 0.57.0
+  - date: 2026-12-17
+    description: Version bumped to 0.58.0
 links:
   - label: Website
     url: https://www.cerbos.dev
@@ -38,7 +40,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/cerbos/cerbos:0.57.0
+      default: ghcr.io/cerbos/cerbos:0.58.0
 tags:
   - Security
   - Authorization

@@ -2,12 +2,15 @@ name: GoPeed
 description: GoPeed is a high-performance download manager that supports HTTP,
   HTTPS, FTP, BitTorrent, and other protocols. It features a modern web
   interface and supports multiple download task.
-instructions: null
+instructions: Log in with the username gopeed and the GOPEED_PASSWORD from
+  the service environment.
 changeLog:
   - date: 2025-05-02
     description: Initial release
   - date: 2026-04-29
     description: Version bumped to v1.9.3
+  - date: 2026-12-17
+    description: Version bumped to v2.0.0
 links:
   - label: Website
     url: https://gopeed.com/
@@ -28,7 +31,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: liwei2633/gopeed:v1.9.3
+      default: liwei2633/gopeed:v2.0.0
 tags:
   - Download Manager
   - File Transfer

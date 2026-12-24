@@ -10,6 +10,8 @@ changeLog:
     description: Version bumped to 2.7.0
   - date: 2026-11-06
     description: Version bumped to 2.14.0
+  - date: 2026-12-17
+    description: Version bumped to 2.15.0
 links:
   - label: Website
     url: https://cypht.org
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: cypht/cypht:2.14.0
+      default: cypht/cypht:2.15.0
     authUsername:
       type: string
       title: Auth Username

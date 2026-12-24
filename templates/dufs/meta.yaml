@@ -12,6 +12,8 @@ instructions: >-
 changeLog:
   - date: 2026-09-02
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to v0.47.0
 links:
   - label: GitHub
     url: https://github.com/sigoden/dufs
@@ -30,7 +32,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: sigoden/dufs:v0.46.0
+      default: sigoden/dufs:v0.47.0
     allowUpload:
       type: boolean
       title: Allow Upload

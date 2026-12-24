@@ -14,6 +14,8 @@ instructions: |
 changeLog:
   - date: 2026-07-13
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 1.7.2
 links:
   - label: GitHub
     url: https://github.com/undernightcore/dockerizalo
@@ -37,11 +39,11 @@ schema:
     apiImage:
       type: string
       title: API Image
-      default: ghcr.io/undernightcore/dockerizalo:1.6.3
+      default: ghcr.io/undernightcore/dockerizalo:1.7.2
     uiImage:
       type: string
       title: UI Image
-      default: ghcr.io/undernightcore/dockerizalo-ui:1.6.3
+      default: ghcr.io/undernightcore/dockerizalo-ui:1.7.2
 tags:
   - Self-Hosted
   - PaaS

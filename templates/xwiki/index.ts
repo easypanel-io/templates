@@ -54,7 +54,7 @@ export function generate(input: Input): Output {
         {
           type: "volume",
           name: "xwiki-db",
-          mountPath: "/var/lib/postgresql/data",
+          mountPath: "/var/lib/postgresql",
         },
       ],
     },

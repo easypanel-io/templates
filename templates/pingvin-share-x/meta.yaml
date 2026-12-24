@@ -16,6 +16,8 @@ changeLog:
     description: First Release (v1.21.0)
   - date: 2026-11-09
     description: Version bumped to v2.1.1
+  - date: 2026-12-17
+    description: Version bumped to v2.3.0
 links:
   - label: Docs
     url: https://smp46.github.io/pingvin-share-x/
@@ -34,7 +36,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: smp46/pingvin-share-x:v2.1.1
+      default: smp46/pingvin-share-x:v2.3.0
     trustProxy:
       type: boolean
       title: Trust Proxy

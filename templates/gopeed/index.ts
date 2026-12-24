@@ -1,8 +1,9 @@
-import { Output, Services } from "~templates-utils";
+import { Output, randomPassword, Services } from "~templates-utils";
 import { Input } from "./meta";
 
 export function generate(input: Input): Output {
   const services: Services = [];
+  const password = randomPassword();
 
   services.push({
     type: "app",
@@ -12,6 +13,7 @@ export function generate(input: Input): Output {
         type: "image",
         image: input.appServiceImage,
       },
+      env: [`GOPEED_USERNAME=gopeed`, `GOPEED_PASSWORD=${password}`].join("\n"),
       domains: [
         {
           host: "$(EASYPANEL_DOMAIN)",
@@ -22,7 +24,12 @@ export function generate(input: Input): Output {
         {
           type: "volume",
           name: "gopeed-downloads",
-          mountPath: "/root/Downloads",
+          mountPath: "/app/Downloads",
+        },
+        {
+          type: "volume",
+          name: "gopeed-storage",
+          mountPath: "/app/storage",
         },
       ],
     },

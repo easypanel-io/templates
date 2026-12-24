@@ -25,6 +25,8 @@ changeLog:
     description: Version bumped to 1.7.52
   - date: 2026-11-06
     description: Version bumped to 2.2.26
+  - date: 2026-12-17
+    description: Version bumped to 2.2.46
 links:
   - label: Website
     url: https://getgrav.org
@@ -46,7 +48,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/grav:2.2.26
+      default: linuxserver/grav:2.2.46
     timezone:
       type: string
       title: Timezone

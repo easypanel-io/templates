@@ -13,6 +13,8 @@ instructions: After deploying, open the panel domain and sign in with the
 changeLog:
   - date: 2026-07-10
     description: Initial template release
+  - date: 2026-12-17
+    description: Version bumped to 0.30.0
 links:
   - label: GitHub
     url: https://github.com/erykkruk/appboard_backend
@@ -34,12 +36,12 @@ schema:
     appServiceImage:
       type: string
       title: Panel Image
-      default: ghcr.io/erykkruk/appboard-web:0.8.2
+      default: ghcr.io/erykkruk/appboard-web:0.30.0
       description: AppBoard admin panel Docker image
     backendServiceImage:
       type: string
       title: Backend Image
-      default: ghcr.io/erykkruk/appboard-backend:0.8.0
+      default: ghcr.io/erykkruk/appboard-backend:0.30.2
       description: AppBoard REST API Docker image
 tags:
   - ASO

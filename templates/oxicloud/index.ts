@@ -18,7 +18,7 @@ export function generate(input: Input): Output {
     data: {
       serviceName: `${input.appServiceName}-db`,
       password: databasePassword,
-      image: input.databaseImage ?? "postgres:17.9-alpine3.23",
+      image: input.databaseImage ?? "postgres:17.12-alpine3.25",
     },
   });
 

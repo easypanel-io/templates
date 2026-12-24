@@ -21,6 +21,8 @@ changeLog:
     description: Version bumped to 2.9.0
   - date: 2026-11-06
     description: Version bumped to 2.9.1
+  - date: 2026-12-17
+    description: Version bumped to 2.10.3
 links:
   - label: Website
     url: https://www.influxdata.com/
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: influxdb:2.9.1
+      default: influxdb:2.10.3
 
 tags:
   - Time-Series

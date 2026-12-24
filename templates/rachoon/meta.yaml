@@ -13,6 +13,8 @@ changeLog:
     description: Initial template release
   - date: 2026-11-09
     description: Version bumped to v1.3.9
+  - date: 2026-12-17
+    description: Updated Gotenberg to 8.40.0
 
 links:
   - label: Documentation
@@ -41,7 +43,7 @@ schema:
     gotenbergServiceImage:
       type: string
       title: Gotenberg Image
-      default: gotenberg/gotenberg:8.30.1
+      default: gotenberg/gotenberg:8.40.0
     appKey:
       type: string
       title: APP_KEY (optional)

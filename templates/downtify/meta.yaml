@@ -11,6 +11,8 @@ instructions: >-
 changeLog:
   - date: 2026-09-04
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 3.16.1
 links:
   - label: GitHub
     url: https://github.com/henriquesebastiao/downtify
@@ -29,7 +31,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: henriquesebastiao/downtify:2.10.1
+      default: henriquesebastiao/downtify:3.16.1
 tags:
   - Music
   - Media

@@ -19,6 +19,8 @@ changeLog:
     description: Version bumped to 3.13.6
   - date: 2026-11-06
     description: Version bumped to 3.14.5
+  - date: 2026-12-17
+    description: Version bumped to 3.15.0
 links:
   - label: Website
     url: https://www.gerritcodereview.com/
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: Gerrit Image
-      default: gerritcodereview/gerrit:3.14.5
+      default: gerritcodereview/gerrit:3.15.0
 tags:
   - Git
   - Code Review

@@ -10,8 +10,7 @@ export function generate(input: Input): Output {
   const services: Services = [];
   const databasePassword = randomPassword();
   const redisPassword = randomPassword();
-  const turnstileSiteKey = randomString();
-  const turnstileSecretKey = randomString();
+  const serverSecret = randomString(64);
 
   services.push({
     type: "app",
@@ -25,16 +24,17 @@ export function generate(input: Input): Output {
         {
           type: "volume",
           name: "passky_data",
-          mountPath: "/var/www/html/data",
+          mountPath: "/app/databases",
         },
       ],
       env: [
         `SERVER_LOCATION=US`,
         `SERVER_CORES=1`,
+        `SERVER_SECRET=${serverSecret}`,
         `ADMIN_USERNAME=${input.adminUsername}`,
         `ADMIN_PASSWORD=${input.adminPassword}`,
-        `CF_TURNSTILE_SITE_KEY=${turnstileSiteKey}`,
-        `CF_TURNSTILE_SECRET_KEY=${turnstileSecretKey}`,
+        `CF_TURNSTILE_SITE_KEY=1x00000000000000000000AA`,
+        `CF_TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA`,
         `DATABASE_ENGINE=mysql`,
         `DATABASE_FILE=passky`,
         `MYSQL_HOST=$(PROJECT_NAME)_${input.appServiceName}-db`,
@@ -54,6 +54,9 @@ export function generate(input: Input): Output {
         `MAIL_USERNAME=`,
         `MAIL_PASSWORD=`,
         `MAIL_USE_TLS=true`,
+        `WEBAUTHN_RP_ID=`,
+        `WEBAUTHN_RP_NAME=Passky`,
+        `WEBAUTHN_ORIGINS=`,
         `ACCOUNT_MAX=100`,
         `ACCOUNT_MAX_PASSWORDS=10000`,
         `ACCOUNT_PREMIUM=-1`,
@@ -78,6 +81,8 @@ export function generate(input: Input): Output {
         `LIMITER_REMOVE_YUBIKEY=10`,
         `LIMITER_UPGRADE_ACCOUNT=10`,
         `LIMITER_GET_REPORT=-1`,
+        `LIMITER_GET_KDF=1`,
+        `LIMITER_CHANGE_MASTER_PASSWORD=10`,
       ].join("\n"),
       domains: [
         {

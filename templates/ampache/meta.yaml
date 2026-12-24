@@ -24,6 +24,8 @@ changeLog:
     description: Version bumped to 7.9.2
   - date: 2026-11-06
     description: Version bumped to 8.4.0
+  - date: 2026-12-17
+    description: Version bumped to 8.5.0
 links:
   - label: Website
     url: http://ampache.org/
@@ -47,7 +49,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ampache/ampache:8.4.0
+      default: ampache/ampache:8.5.0
     appMediaHostPath:
       type: string
       title: Media Host Path

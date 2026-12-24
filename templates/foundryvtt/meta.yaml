@@ -24,6 +24,8 @@ changeLog:
     description: Added container source links and documented why community image is used
   - date: 2025-10-09
     description: Initial template release (SHA-18b36bf)
+  - date: 2026-12-17
+    description: Version bumped to 14.371.0
 
 links:
   - label: Website
@@ -53,7 +55,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: felddy/foundryvtt:14.361.0
+      default: felddy/foundryvtt:14.371.0
     foundryReleaseUrl:
       type: string
       title: FoundryVTT Release URL

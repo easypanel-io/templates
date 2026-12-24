@@ -22,6 +22,8 @@ changeLog:
     description: Version bumped to 5.4.2
   - date: 2026-11-06
     description: Version bumped to 6.3.0
+  - date: 2026-12-17
+    description: Version bumped to 6.3.2
 links:
   - label: Website
     url: https://www.adminer.org/
@@ -40,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: adminer:6.3.0
+      default: adminer:6.3.2
 tags:
   - Databases
   - Developer Tools

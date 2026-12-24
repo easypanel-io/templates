@@ -13,6 +13,8 @@ changeLog:
     description: Initial template release for BookOrbit v1.7.0
   - date: 2026-11-06
     description: Version bumped to 3.6.0
+  - date: 2026-12-17
+    description: Version bumped to 3.13.0
 links:
   - label: Website
     url: https://bookorbit.app
@@ -33,7 +35,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/bookorbit/bookorbit:3.6.0
+      default: ghcr.io/bookorbit/bookorbit:3.13.0
 tags:
   - Books
   - Reading

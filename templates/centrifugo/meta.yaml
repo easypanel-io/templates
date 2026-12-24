@@ -16,6 +16,8 @@ changeLog:
     description: Version bumped to v6.7.1
   - date: 2026-11-06
     description: Version bumped to v6.10.2
+  - date: 2026-12-17
+    description: Version bumped to v6.10.6
 links:
   - label: Website
     url: https://centrifugal.dev/
@@ -40,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: Centrifugo Image
-      default: centrifugo/centrifugo:v6.10.2
+      default: centrifugo/centrifugo:v6.10.6
     adminPassword:
       type: string
       title: Admin Password

@@ -31,6 +31,8 @@ changeLog:
     description: Version bumped to 1.26.1
   - date: 2026-11-06
     description: Version bumped to 28.3.0
+  - date: 2026-12-17
+    description: Version bumped to 28.4.0
 links:
   - label: Website
     url: https://gitea.io/en-us/
@@ -53,7 +55,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: gitea/gitea:28.3.0
+      default: gitea/gitea:28.4.0
     databaseType:
       type: string
       title: Database Type

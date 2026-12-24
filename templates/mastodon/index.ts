@@ -57,7 +57,13 @@ export function generate(input: Input): Output {
       type: "app",
       data: {
         serviceName: input.appServiceName + "-streaming",
-        source: { type: "image", image: input.appServiceImage },
+        source: {
+          type: "image",
+          image: input.appServiceImage.replace(
+            "/mastodon:",
+            "/mastodon-streaming:"
+          ),
+        },
         domains: [
           {
             host: "$(EASYPANEL_DOMAIN)",
@@ -65,7 +71,7 @@ export function generate(input: Input): Output {
           },
         ],
         env: appEnv.join("\n"),
-        deploy: { command: `node ./streaming` },
+        deploy: { command: `node ./streaming/index.js` },
       },
     });
   }

@@ -9,6 +9,8 @@ changeLog:
     description: First Release
   - date: 2026-11-09
     description: Version bumped to 26.10.2
+  - date: 2026-12-17
+    description: Version bumped to 26.12.0
 links:
   - label: Website
     url: https://www.librenms.org
@@ -32,7 +34,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: librenms/librenms:26.10.2
+      default: librenms/librenms:26.12.0
     smtpHost:
       type: string
       title: SMTP Host

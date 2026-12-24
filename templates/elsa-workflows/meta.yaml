@@ -15,6 +15,8 @@ instructions: Open the domain and sign in with the username admin and the
 changeLog:
   - date: 2026-12-07
     description: Template Release
+  - date: 2026-12-17
+    description: Version bumped to 3.11.1
 
 links:
   - label: Website
@@ -37,7 +39,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: elsaworkflows/elsa-server-and-studio-v3:3.10.3
+      default: elsaworkflows/elsa-server-and-studio-v3:3.11.1
 
 tags:
   - Workflow

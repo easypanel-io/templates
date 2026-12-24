@@ -17,6 +17,8 @@ changeLog:
     description: first release
   - date: 2026-11-06
     description: Version bumped to 3.1.17
+  - date: 2026-12-17
+    description: Version bumped to 4.1.1
 links:
   - label: Website
     url: https://trycap.dev
@@ -37,11 +39,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: tiago2/cap:3.1.17
+      default: tiago2/cap:4.1.1
     adminKey:
       type: string
       title: Admin Key
-      description: "Password for the admin dashboard. Auto-generated if left blank —
+      description: "Password for the admin dashboard (at least 12 characters). Auto-generated if left blank —
         find it in the service environment variables after deployment."
 tags:
   - Security

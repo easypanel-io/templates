@@ -26,6 +26,8 @@ changeLog:
     description: Version bumped to 2.3.2
   - date: 2026-11-09
     description: Version bumped to 2.5.9
+  - date: 2026-12-17
+    description: Version bumped to 2.5.13
 links:
   - label: Website
     url: https://uptime.kuma.pet
@@ -46,7 +48,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: louislam/uptime-kuma:2.5.9
+      default: louislam/uptime-kuma:2.5.13
 tags:
   - Monitoring
   - Self-hosted

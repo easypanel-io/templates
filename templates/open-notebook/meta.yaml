@@ -9,6 +9,8 @@ instructions: After deployment, open the Web UI at the assigned domain (port
 changeLog:
   - date: "2026-05-25"
     description: Initial release (v1.8.5)
+  - date: 2026-12-17
+    description: Version bumped to 1.16.0
 links:
   - label: Website
     url: https://www.open-notebook.ai
@@ -32,11 +34,11 @@ schema:
     surrealDbImage:
       type: string
       title: SurrealDB Image
-      default: surrealdb/surrealdb:v2.6.5-dev
+      default: surrealdb/surrealdb:v2.7.0-dev
     appServiceImage:
       type: string
       title: App Service Image
-      default: lfnovo/open_notebook:1.8.5
+      default: lfnovo/open_notebook:1.16.0
     encryptionKey:
       type: string
       title: Encryption Key

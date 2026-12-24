@@ -11,6 +11,8 @@ instructions: You have to provide the domain name in order to access the
 changeLog:
   - date: 2025-05-30
     description: First release
+  - date: 2026-12-17
+    description: Version bumped to 2.3.0
 links:
   - label: Website
     url: https://openpanel.dev/
@@ -25,7 +27,6 @@ schema:
     - dashboardServiceImage
     - workerServiceImage
     - clickhouseServiceImage
-    - geoipServiceImage
   properties:
     appServiceName:
       type: string
@@ -39,23 +40,19 @@ schema:
     apiServiceImage:
       type: string
       title: API Image
-      default: lindesvard/openpanel-api:1.0.0
+      default: lindesvard/openpanel-api:2.3.0
     dashboardServiceImage:
       type: string
       title: Dashboard Image
-      default: lindesvard/openpanel-dashboard:1.0.0
+      default: lindesvard/openpanel-dashboard:2.3.0
     workerServiceImage:
       type: string
       title: Worker Image
-      default: lindesvard/openpanel-worker:1.0.0
+      default: lindesvard/openpanel-worker:2.3.0
     clickhouseServiceImage:
       type: string
       title: ClickHouse Image
-      default: clickhouse/clickhouse-server:24.3.2-alpine
-    geoipServiceImage:
-      type: string
-      title: GeoIP API Image
-      default: observabilitystack/geoip-api:2025-22
+      default: clickhouse/clickhouse-server:25.10.2.65
     emailSender:
       type: string
       title: Email Sender Address

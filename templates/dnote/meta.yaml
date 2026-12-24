@@ -10,6 +10,8 @@ changeLog:
     description: Updated to v3.0.0
   - date: 2025-04-11
     description: First Release
+  - date: 2026-12-17
+    description: Version bumped to 3.5.0
 links:
   - label: GitHub
     url: https://github.com/dnote/dnote
@@ -35,7 +37,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: dnote/dnote:3.0.0
+      default: dnote/dnote:3.5.0
     SmtpHost:
       type: string
       title: SMTP Host

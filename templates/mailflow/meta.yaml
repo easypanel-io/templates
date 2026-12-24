@@ -13,6 +13,8 @@ changeLog:
     description: pin images to 4.0.3
   - date: 2026-09-02
     description: first release
+  - date: 2026-12-17
+    description: Version bumped to 4.7.0
 links:
   - label: GitHub
     url: https://github.com/maathimself/mailflow
@@ -32,11 +34,11 @@ schema:
     appServiceImage:
       type: string
       title: Frontend Service Image
-      default: ghcr.io/maathimself/mailflow-frontend:4.0.3
+      default: ghcr.io/maathimself/mailflow-frontend:4.7.0
     backendServiceImage:
       type: string
       title: Backend Service Image
-      default: ghcr.io/maathimself/mailflow-backend:4.0.3
+      default: ghcr.io/maathimself/mailflow-backend:4.7.0
     vapidPublicKey:
       type: string
       title: VAPID Public Key

@@ -16,6 +16,8 @@ changeLog:
     description: Version bumped to 1.88.0
   - date: 2026-11-09
     description: Version bumped to 1.95.0
+  - date: 2026-12-17
+    description: Version bumped to 1.98.0
 links:
   - label: Website
     url: https://www.twingate.com
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: Connector Image
-      default: twingate/connector:1.95.0
+      default: twingate/connector:1.98.0
     twingateNetwork:
       type: string
       title: Twingate Network (Tenant Name)

@@ -25,6 +25,8 @@ changeLog:
     description: Version bumped to 2.7.6
   - date: 2026-11-06
     description: Version bumped to 2.8.4
+  - date: 2026-12-17
+    description: Version bumped to 2.8.5
 links:
   - label: Website
     url: https://heimdall.site/
@@ -45,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/heimdall:2.8.4
+      default: linuxserver/heimdall:2.8.5
     serviceTimezone:
       type: string
       title: Timezone

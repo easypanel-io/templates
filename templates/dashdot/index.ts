@@ -27,6 +27,13 @@ export function generate(input: Input): Output {
         `DASHDOT_PAGE_TITLE=dashdot`,
         `DASHDOT_ACCEPT_OOKLA_EULA=true`,
       ].join("\n"),
+      mounts: [
+        {
+          type: "volume",
+          name: "config",
+          mountPath: "/app/config",
+        },
+      ],
     },
   });
 

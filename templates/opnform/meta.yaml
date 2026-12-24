@@ -18,6 +18,8 @@ changeLog:
     description: Version bumped to 2.0.1
   - date: 2026-11-09
     description: Version bumped to 2.8.4
+  - date: 2026-12-17
+    description: Version bumped to 2.8.9
 links:
   - label: Website
     url: https://opnform.com/
@@ -39,11 +41,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: jhumanj/opnform-client:2.8.4
+      default: jhumanj/opnform-client:2.8.9
     apiServiceImage:
       type: string
       title: API Service Image
-      default: jhumanj/opnform-api:2.8.4
+      default: jhumanj/opnform-api:2.8.9
 tags:
   - Forms
   - Web Apps

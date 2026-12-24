@@ -12,6 +12,8 @@ changeLog:
     description: First Release
   - date: 2026-05-08
     description: Version bumped to v1.9.10
+  - date: 2026-12-17
+    description: Version bumped to v1.10.0
 links:
   - label: Docker Hub
     url: https://hub.docker.com/r/wolveix/satisfactory-server
@@ -36,7 +38,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: wolveix/satisfactory-server:v1.9.10
+      default: wolveix/satisfactory-server:v1.10.0
     maxPlayers:
       type: string
       title: Maximum Players

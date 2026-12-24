@@ -10,12 +10,14 @@ instructions: null
 changeLog:
   - date: 2026-01-09
     description: Template Release
+  - date: 2026-12-18
+    description: Version bumped to 2.45.0, image moved to ghcr.io/mkbula/qbitwebui
 
 links:
   - label: GitHub
-    url: https://github.com/maciejonos/qbitwebui
+    url: https://github.com/mkbula/qbitwebui
   - label: Website
-    url: https://maciejonos.github.io/qbitwebui/
+    url: https://mkbula.github.io/qbitwebui/
 
 schema:
   type: object
@@ -30,7 +32,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/maciejonos/qbitwebui:2.21
+      default: ghcr.io/mkbula/qbitwebui:2.45.0
 
 tags:
   - Torrent

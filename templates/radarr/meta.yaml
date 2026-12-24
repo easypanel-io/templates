@@ -22,6 +22,8 @@ changeLog:
     description: Version bumped to 6.1.1
   - date: 2026-11-09
     description: Version bumped to 6.4.4
+  - date: 2026-12-17
+    description: Version bumped to 7.0.3
 links:
   - label: Website
     url: https://radarr.video/
@@ -42,7 +44,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: linuxserver/radarr:6.4.4
+      default: linuxserver/radarr:7.0.3
 tags:
   - Media
   - Download Manager

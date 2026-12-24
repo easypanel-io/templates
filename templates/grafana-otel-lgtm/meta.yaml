@@ -23,6 +23,8 @@ changeLog:
     description: Version bumped to 0.27.0
   - date: 2026-11-06
     description: Version bumped to 0.40.0
+  - date: 2026-12-17
+    description: Version bumped to 0.43.0
 links:
   - label: Website
     url: https://grafana.com/
@@ -45,7 +47,7 @@ schema:
     appServiceImage:
       type: string
       title: Grafana OTEL LGTM Image
-      default: grafana/otel-lgtm:0.40.0
+      default: grafana/otel-lgtm:0.43.0
     otlpPort:
       type: number
       title: OTLP Port

@@ -37,6 +37,8 @@ changeLog:
       public Ollama API domain
   - date: 2026-12-15
     description: Version bumped to 0.40.22, Open WebUI to 0.14.0
+  - date: 2026-12-17
+    description: Version bumped to 0.40.23
 links:
   - label: Website
     url: https://ollama.com
@@ -59,11 +61,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ollama/ollama:0.40.22
+      default: ollama/ollama:0.40.23
     uiServiceImage:
       type: string
       title: Ollama UI Service Image
-      default: ghcr.io/open-webui/open-webui:0.14.0
+      default: ghcr.io/open-webui/open-webui:0.14.1
     webuiName:
       type: string
       title: Ollama UI Name

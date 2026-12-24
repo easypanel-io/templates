@@ -29,6 +29,8 @@ changeLog:
     description: Version bumped to v1.35.1
   - date: 2026-05-04
     description: Version bumped to v1.43.0
+  - date: 2026-12-17
+    description: Version bumped to v1.60.2
 links:
   - label: Website
     url: https://meilisearch.com/
@@ -53,7 +55,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: getmeili/meilisearch:v1.43.0
+      default: getmeili/meilisearch:v1.60.2
     dataVolumeName:
       type: string
       title: Meilisearch Database Volume Name

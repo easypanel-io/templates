@@ -20,6 +20,8 @@ changeLog:
     description: Version bumped to 4.13.0
   - date: 2026-11-09
     description: Version bumped to 4.15.0
+  - date: 2026-12-17
+    description: Version bumped to 4.16.0
 links:
   - label: Website
     url: https://jsreport.net/
@@ -40,7 +42,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: jsreport/jsreport:4.15.0
+      default: jsreport/jsreport:4.16.0
     username:
       type: string
       title: App Service Username

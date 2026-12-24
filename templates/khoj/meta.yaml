@@ -9,6 +9,8 @@ changeLog:
     description: First Release
   - date: 2026-05-18
     description: Update to v2.0.0-beta.28
+  - date: 2026-12-17
+    description: Updated pgvector to 0.8.7-pg15
 links:
   - label: Website
     url: https://khoj.dev
@@ -37,7 +39,7 @@ schema:
     databaseImage:
       type: string
       title: Database Image
-      default: pgvector/pgvector:0.8.1-pg15
+      default: pgvector/pgvector:0.8.7-pg15
     sandboxImage:
       type: string
       title: Sandbox Image

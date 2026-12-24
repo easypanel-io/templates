@@ -22,6 +22,8 @@ changeLog:
     description: Version bumped to v2.25.3. Added Temporal (auto-setup, PostgreSQL
       16 and Elasticsearch) required since Postiz v2.12, and fixed volumes to
       persist /uploads and /config.
+  - date: 2026-12-17
+    description: Version bumped to v2.28.0
 links:
   - label: Website
     url: https://postiz.com
@@ -48,11 +50,11 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/gitroomhq/postiz-app:v2.25.3
+      default: ghcr.io/gitroomhq/postiz-app:v2.28.0
     temporalServiceImage:
       type: string
       title: Temporal Service Image
-      default: temporalio/auto-setup:1.28.4
+      default: temporalio/auto-setup:1.29.7
     temporalElasticsearchServiceImage:
       type: string
       title: Temporal Elasticsearch Service Image

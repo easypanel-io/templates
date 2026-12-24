@@ -16,6 +16,8 @@ changeLog:
     description: Version bumped to 1.39.0
   - date: 2026-11-09
     description: Version bumped to 1.46.0
+  - date: 2026-12-17
+    description: Version bumped to 1.47.0
 links:
   - label: Website
     url: https://logto.io/
@@ -37,7 +39,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: svhd/logto:1.46.0
+      default: svhd/logto:1.47.0
     databaseServiceName:
       type: string
       title: Database Service Name

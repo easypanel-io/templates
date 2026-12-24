@@ -19,6 +19,8 @@ changeLog:
     description: Version bumped to v0.5.10, 8.19.0
   - date: 2026-11-10
     description: Version bumped to v0.6.0
+  - date: 2026-12-17
+    description: Version bumped to v0.6.1
 links:
   - label: Documentation
     url: https://github.com/tubearchivist/tubearchivist/wiki
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: bbilly1/tubearchivist:v0.6.0
+      default: bbilly1/tubearchivist:v0.6.1
     elasticsearchServiceImage:
       type: string
       title: Elasticsearch Service Image

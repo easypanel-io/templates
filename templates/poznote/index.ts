@@ -8,12 +8,9 @@ export function generate(input: Input): Output {
     type: "app",
     data: {
       serviceName: input.appServiceName,
-      env: [
-        `SQLITE_DATABASE=/var/www/html/data/database/poznote.db`,
-        `POZNOTE_USERNAME=${input.username}`,
-        `POZNOTE_PASSWORD=${input.password}`,
-        `HTTP_WEB_PORT=80`,
-      ].join("\n"),
+      env: [`SQLITE_DATABASE=/var/www/html/data/database/poznote.db`].join(
+        "\n"
+      ),
       source: {
         type: "image",
         image: input.appServiceImage,

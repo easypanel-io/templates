@@ -19,6 +19,8 @@ instructions: Open the dashboard at your domain and log in with the admin
 changeLog:
   - date: "2026-10-06"
     description: "Template Release"
+  - date: 2026-12-17
+    description: Version bumped to 3.8.55
 
 links:
   - label: "Website"
@@ -41,7 +43,7 @@ schema:
     appServiceImage:
       type: string
       title: "App Service Image"
-      default: "diegosouzapw/omniroute:3.8.51"
+      default: "diegosouzapw/omniroute:3.8.55"
 
 tags:
   - "AI Gateway"
