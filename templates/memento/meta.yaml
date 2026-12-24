@@ -1,0 +1,49 @@
+name: Memento
+description: >-
+  Memento is a note-taking app with tabs, a page with all your tasks, a journal,
+  flashcards and web publishing. It finds a note by its meaning, suggests titles
+  and labels, and answers questions from your notes. AI is optional and works
+  with Ollama or with the provider you choose. Memento imports from Evernote,
+  Notion and Markdown, exports everything, and is available in 15 languages.
+instructions: >-
+  Open the app and create your account: the first account created is the
+  administrator. The AI provider is chosen in Admin > Settings. Claude, Cursor
+  and other MCP clients can use your notes at https://<your-domain>/mcp, with a
+  key created in Settings > AI tools (MCP). If you change the domain, update
+  NEXTAUTH_URL. Keep MASTER_ENCRYPTION_KEY in a safe place: it protects the keys
+  saved in Memento.
+changeLog:
+  - date: 2026-12-24
+    description: Template Release (1.2.3)
+links:
+  - label: Website
+    url: https://memento-note.com
+  - label: Documentation
+    url: https://github.com/serameza/memento#readme
+  - label: Demo
+    url: https://demo.memento-note.com
+  - label: Github
+    url: https://github.com/serameza/memento
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - mcpServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: memento
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/serameza/memento:1.2.3
+    mcpServiceImage:
+      type: string
+      title: MCP Service Image
+      default: ghcr.io/serameza/memento-mcp:1.2.3
+tags:
+  - Note-Taking
+  - Productivity
+  - Self-Hosted
