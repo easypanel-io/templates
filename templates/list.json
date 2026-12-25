@@ -151,6 +151,18 @@
     ]
   },
   {
+    "slug": "ai-relay",
+    "logo": "logo.svg",
+    "name": "AI Relay",
+    "description": "AI Relay is a lightweight, MIT-licensed personal multi-relay AI API gateway that unifies OpenAI (/v1/chat/completions, /v1/responses), Claude (/v1/messages), and Gemini Native (/v1beta) endpoints behind a single self-hosted service. Aggregate official API keys and third-party NewAPI or OneAPI relays with Tier 1-2-3 cost routing, Retry-After 429 cooldown, 402/401 key quarantine, unified balance probing, and a visual Admin Console with zero external database required.",
+    "tags": [
+      "AI",
+      "API Gateway",
+      "Developer Tools",
+      "Proxy"
+    ]
+  },
+  {
     "slug": "airsonic-advanced",
     "logo": "logo.png",
     "name": "Airsonic Advanced",
@@ -606,6 +618,17 @@
       "Calibre",
       "OPDS",
       "E-Reader"
+    ]
+  },
+  {
+    "slug": "autogpt",
+    "logo": "logo.png",
+    "name": "AutoGPT",
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales and operations, coordinated by Otto, your head of AI. This template runs the official single-container image, which bundles the web app, APIs and workers with PostgreSQL, RabbitMQ, Valkey and FalkorDB.",
+    "tags": [
+      "AI",
+      "Automation",
+      "Productivity"
     ]
   },
   {
@@ -1747,12 +1770,11 @@
     "slug": "customermates",
     "logo": "logo.svg",
     "name": "Customermates",
-    "description": "Customermates is an open-source CRM for contacts, organizations, deals, services and tasks. Lists, fields and relationships are configurable, and every workspace has a REST API, webhooks and an MCP endpoint for external AI clients. Self-hosted, it runs on PostgreSQL and uses the Starter feature set.",
+    "description": "Customermates is a CRM for contacts, organizations, deals, services and tasks. Lists, fields and relationships are configurable, and every workspace has a REST API, webhooks and an MCP endpoint for external AI clients. Self-hosted, it runs on PostgreSQL and uses the Starter feature set.",
     "tags": [
       "CRM",
       "Business Apps",
       "Productivity",
-      "Open Source",
       "Self-Hosted"
     ]
   },
@@ -2611,6 +2633,19 @@
     ]
   },
   {
+    "slug": "elsa-workflows",
+    "logo": "logo.png",
+    "name": "Elsa Workflows",
+    "description": "Elsa Workflows is an open-source workflow engine for .NET. This template runs Elsa Server, which executes workflows and exposes the REST API, together with Elsa Studio, the browser-based designer where you build workflows by dragging activities onto a flowchart. Workflows can be triggered by HTTP requests, timers or events, and can run C#, JavaScript, Python or Liquid expressions.",
+    "tags": [
+      "Workflow",
+      "Automation",
+      ".NET",
+      "Low Code",
+      "Developer Tools"
+    ]
+  },
+  {
     "slug": "emailengine",
     "logo": "logo.png",
     "name": "EmailEngine",
@@ -2856,6 +2891,17 @@
       "Productivity",
       "Self-Hosted",
       "Notes"
+    ]
+  },
+  {
+    "slug": "fcaptcha",
+    "logo": "logo.png",
+    "name": "FCaptcha",
+    "description": "FCaptcha is an open-source, self-hosted CAPTCHA for web apps. It combines browser signals with server-side verification and serves its own JavaScript widget and interactive demo.",
+    "tags": [
+      "Security",
+      "CAPTCHA",
+      "Developer Tools"
     ]
   },
   {
@@ -5031,6 +5077,19 @@
     ]
   },
   {
+    "slug": "kwant",
+    "logo": "logo.svg",
+    "name": "kwant",
+    "description": "kwant is an open-source (AGPL-3.0), self-hosted team of AI bots in one Rust binary with SQLite and the web app built in. Bots hand work to each other with @mentions, run routines on a schedule or from a webhook, and ask for approval before risky steps. It works with your own AI accounts (Claude, Codex, Grok CLI or API keys) or local models, and everything lives in one data volume.",
+    "tags": [
+      "AI",
+      "Self-Hosted",
+      "Automation",
+      "Agent",
+      "Assistant"
+    ]
+  },
+  {
     "slug": "labelstudio",
     "logo": "logo.png",
     "name": "Label Studio",
@@ -5546,6 +5605,33 @@
       "Django",
       "Celery",
       "Enterprise"
+    ]
+  },
+  {
+    "slug": "loopforge",
+    "logo": "logo.png",
+    "name": "LoopForge",
+    "description": "LoopForge is a self-hosted workspace where your team ships software with coding agents. Describe what you need to Main Bot in chat and it opens a Docker sandbox, checks out your repositories, delegates to project roles and opens the PR. When a way of working proves itself, save it as a LOOP, a reusable delivery workflow of agents, scripts and human gates. Coding-agent CLIs such as Codex, Claude Code, OpenCode, Cursor CLI and CodeBuddy do the work, and LoopForge adds the roles, sandboxes, checkpoints and history around them.",
+    "tags": [
+      "AI",
+      "Coding Agents",
+      "Developer Tools",
+      "Automation",
+      "Workflow"
+    ]
+  },
+  {
+    "slug": "louez",
+    "logo": "logo.png",
+    "name": "Louez",
+    "description": "Louez is an open-source equipment rental platform. Rent out anything — cameras, tools, bikes, party gear, vehicles — from a branded online storefront backed by a complete back office. Customers browse your catalog, see live availability, pick their dates and book; you manage products, reservations, pickups and returns, customers, PDF contracts and revenue statistics from one dashboard. The instance hosts your own store, served at the root of the site, with the dashboard under /dashboard. Everything runs on your server — no subscription, no per-booking commission, no vendor lock-in. The template deploys the app together with its MySQL database and a private object store for product images, and Louez installs its own schema on first boot. Email, Stripe payments, Google sign-in and the optional AI assistant are configured later from environment variables. The interface ships in 8 languages (EN, FR, DE, ES, IT, NL, PL, PT).",
+    "tags": [
+      "Business Apps",
+      "E-commerce",
+      "Booking",
+      "Inventory",
+      "Self-Hosted",
+      "Open Source"
     ]
   },
   {
@@ -6624,6 +6710,17 @@
       "Meta Search",
       "Automation",
       "Media Management"
+    ]
+  },
+  {
+    "slug": "oarchat",
+    "logo": "logo.png",
+    "name": "OarChat",
+    "description": "OarChat is an open-source Slack alternative written in Rust (AGPLv3) with unlimited members and history when self-hosted, a minimal 2-container Rust/Axum + PostgreSQL 16 stack, 6-platform lossless imports (Slack, Mattermost, Zulip, Rocket.Chat, Discord, and OarChat), and an isolated Zero-Peek Ops Console. Official multi-arch images support linux/amd64 and linux/arm64.",
+    "tags": [
+      "Chat",
+      "Collaboration",
+      "Security"
     ]
   },
   {
@@ -9500,6 +9597,17 @@
     ]
   },
   {
+    "slug": "switch",
+    "logo": "logo.png",
+    "name": "Switch",
+    "description": "Switch is an open source platform from SandboxAQ for bringing AI agents into the chat apps your team already uses. Agents from any vendor join shared rooms in Slack, Microsoft Teams, Discord, Telegram or Mattermost as teammates, with one place to manage who they are, what they can reach and who can talk to them. This template runs the Switch server, which also serves the web dashboard, together with a PostgreSQL database.",
+    "tags": [
+      "AI",
+      "Agents",
+      "Collaboration"
+    ]
+  },
+  {
     "slug": "syncthing",
     "logo": "logo.svg",
     "name": "Syncthing",
@@ -10203,6 +10311,18 @@
     ]
   },
   {
+    "slug": "valkey",
+    "logo": "logo.png",
+    "name": "Valkey",
+    "description": "Valkey is an open source, high-performance key/value datastore. It started as a fork of Redis and is backed by the Linux Foundation under the BSD license. It works with existing Redis clients and can be used as a cache, a message queue or a primary database.",
+    "tags": [
+      "Database",
+      "Cache",
+      "Key-Value Store",
+      "In-Memory"
+    ]
+  },
+  {
     "slug": "vane",
     "logo": "logo.png",
     "name": "Vane",
@@ -10812,6 +10932,18 @@
       "URL Shortener",
       "Self-Hosted",
       "Analytics"
+    ]
+  },
+  {
+    "slug": "yugabytedb",
+    "logo": "logo.png",
+    "name": "YugabyteDB",
+    "description": "YugabyteDB is an open source distributed SQL database. Its YSQL API reuses the PostgreSQL query layer, so PostgreSQL drivers, ORMs and tools work with it, and it also offers YCQL, a Cassandra-compatible API. Data is split into tablets and replicated with Raft, which lets a cluster grow by adding nodes and survive node failures. This template runs a single node with yugabyted, the same setup the project recommends for development and small workloads.",
+    "tags": [
+      "Database",
+      "SQL",
+      "PostgreSQL",
+      "Distributed"
     ]
   },
   {

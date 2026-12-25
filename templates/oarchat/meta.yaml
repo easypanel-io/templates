@@ -1,0 +1,45 @@
+name: OarChat
+description: OarChat is an open-source Slack alternative written in Rust (AGPLv3)
+  with unlimited members and history when self-hosted, a minimal 2-container
+  Rust/Axum + PostgreSQL 16 stack, 6-platform lossless imports (Slack,
+  Mattermost, Zulip, Rocket.Chat, Discord, and OarChat), and an isolated
+  Zero-Peek Ops Console. Official multi-arch images support linux/amd64 and
+  linux/arm64.
+instructions: After deployment, open a terminal on the oarchat service and run
+  `oarchat-server --create-admin --email ops@example.com --password "<strong-password>" --name "Workspace Owner" --role owner`
+  to bootstrap your first Zero-Peek Ops Console owner. Optional Resend email,
+  Google OAuth, and Cloudflare R2 / S3 storage can be configured inside the
+  Ops Console (`DB_MANAGED_CONFIG=true`).
+changeLog:
+  - date: 2026-12-25
+    description: First release (OarChat v1.0.5)
+links:
+  - label: Website
+    url: https://oarchat.com/
+  - label: Documentation
+    url: https://oarchat.com/docs/
+  - label: Github
+    url: https://github.com/OarChat/OarChat
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: oarchat
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/oarchat/oarchat:v1.0.5
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: oarchat-db
+tags:
+  - Chat
+  - Collaboration
+  - Security
