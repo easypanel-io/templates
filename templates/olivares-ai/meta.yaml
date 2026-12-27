@@ -1,0 +1,70 @@
+name: Olivares AI
+description:
+  Olivares AI installs coding tools such as Claude Code, Codex and OpenCode on
+  your server and runs them in sessions you open from a browser. A session keeps
+  running after you close the page. Each tool uses your own account or your own
+  provider key. This is the Community edition, free software under AGPL-3.0.
+instructions:
+  "Open https://<your server>:8443. An Easypanel domain does not work, because
+  the server has its own HTTPS. It makes its own certificate, so the browser
+  warns you on the first visit. The page asks for a setup token, which is in the
+  service's log. On Ubuntu 24.04 or later, sessions stop starting when you add a
+  second person, until you load our AppArmor profile on the server as root:
+  docker run --rm --entrypoint cat olivaresai/olivares:1.0.5
+  /usr/share/olivares/olivares-sessions.conf > /etc/apparmor.d/olivares-sessions
+  && apparmor_parser -r /etc/apparmor.d/olivares-sessions. Then set
+  OLIVARES_APPARMOR_PROFILE=olivares-sessions in the environment and deploy
+  again. Easypanel keeps the data volumes when you delete the service."
+changeLog:
+  - date: 2026-12-23
+    description: First release (1.0.5)
+links:
+  - label: Website
+    url: https://olivares.ai
+  - label: Documentation
+    url: https://docs.olivares.ai
+  - label: Github
+    url: https://github.com/olivaresai/olivares
+contributors:
+  - name: Fran Olivares
+    url: https://github.com/fran-olivares
+schema:
+  type: object
+  required:
+    - serviceName
+    - appServiceImage
+    - appArmorProfile
+  properties:
+    serviceName:
+      type: string
+      title: Service Name
+      default: olivares-ai
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: olivaresai/olivares:1.0.5
+    publicUrl:
+      type: string
+      title: Address you will open it at
+      description:
+        For example https://server.example.com:8443. You can leave it empty and
+        set it later.
+    appArmorProfile:
+      type: string
+      title: AppArmor profile
+      description:
+        Choose ours only after you load it on the server (see the instructions).
+        Without it on the server, the container does not start.
+      default: docker-default
+      oneOf:
+        - enum:
+            - docker-default
+          title: Docker's own
+        - enum:
+            - olivares-sessions
+          title: Ours (Ubuntu 24.04 or later)
+benefits: []
+features: []
+tags:
+  - AI
+  - Developer Tools
