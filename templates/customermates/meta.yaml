@@ -19,6 +19,8 @@ changeLog:
     description: First release
   - date: 2026-12-23
     description: Update to 1.8.0, includes the security fixes of 1.1.1 and 1.2.2
+  - date: 2026-12-27
+    description: Update to 1.14.2, contains a security fix
 links:
   - label: Website
     url: https://customermates.com
@@ -39,7 +41,7 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      default: ghcr.io/customermates/customermates:1.8.0
+      default: ghcr.io/customermates/customermates:1.14.2
     resendApiKey:
       type: string
       title: Resend API Key (optional, needed for email)
