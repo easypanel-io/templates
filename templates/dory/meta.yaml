@@ -1,0 +1,42 @@
+name: Dory
+description:
+  Dory is an open-source SQL client for PostgreSQL, MySQL, ClickHouse, SQLite
+  and other databases. Explore tables and relationships, write and run SQL, and
+  turn query results into charts in your browser.
+instructions: |-
+  Open the HTTPS domain and sign in with the username admin and the generated password in the app service's Basic Auth settings. Then create a separate Dory account. Keep Basic Auth enabled and restrict access to trusted users. Anyone with access can register without email verification and connect to databases reachable from the server.
+
+  Back up the PostgreSQL service, the data volume and the app environment together. Keep DS_SECRET_KEY unchanged to preserve access to saved connections. Back up connected databases separately.
+changeLog:
+  - date: 2026-12-28
+    description: First release
+links:
+  - label: Website
+    url: https://getdory.dev
+  - label: Documentation
+    url: https://www.getdory.dev/docs/deploy/self-hosting
+  - label: GitHub
+    url: https://github.com/dorylab/dory
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: dory
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: dorylab/dory:v0.43.1
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: dory-db
+tags:
+  - Databases
+  - Analytics
+  - Developer Tools
