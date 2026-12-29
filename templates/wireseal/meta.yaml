@@ -1,0 +1,60 @@
+name: Wireseal
+description:
+  Wireseal is an open-source (AGPL-3.0) AI API gateway that routes
+  zero-credit-card free-tier and bring-your-own-key (BYOK) providers behind
+  OpenAI (/v1), Anthropic (/v1/messages), Responses (/v1/responses), and
+  Streamable HTTP MCP (/mcp) endpoints. It runs as a single Node.js container
+  with no external database required, exposes /health and /ready probes, and
+  signs inference responses with Ed25519 receipts.
+instructions: >-
+  Wireseal listens on port 8787 and exposes OpenAI (/v1), Anthropic
+  (/v1/messages), Responses (/v1/responses), and MCP (/mcp) endpoints along with
+  /health and /ready probes. If you leave Self-Host API Key blank, Easypanel
+  generates a random WIRESEAL_SELFHOST_API_KEY automatically; open the service
+  Environment tab to copy it and pass it as Authorization: Bearer <key> or
+  x-api-key: <key>. By default the container runs statelessly with an ephemeral
+  Ed25519 signing key and in-memory receipts; set WIRESEAL_ED25519_PRIVATE_KEY
+  to pin a persistent signing identity across restarts.
+changeLog:
+  - date: 2026-12-29
+    description: First release (v5.2.1)
+links:
+  - label: Website
+    url: https://wireseal.dev
+  - label: Documentation
+    url: https://wireseal.dev/developers
+  - label: Github
+    url: https://github.com/arshiaxbt/wireseal
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: wireseal
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/arshiaxbt/wireseal:5.2.1
+    selfHostApiKey:
+      type: string
+      title: Self-Host API Key
+      description:
+        API key required on /v1/* and /api/models requests (at least 16
+        characters). Auto-generated if left blank; view it in the service
+        Environment tab after deployment.
+    ed25519PrivateKey:
+      type: string
+      title: Ed25519 Private Key (Optional)
+      description:
+        Base64-encoded PKCS#8 Ed25519 private key to keep receipt signatures
+        consistent across restarts. Leave blank to generate an ephemeral key on
+        startup.
+tags:
+  - AI
+  - API
+  - Developer Tools
+  - Self-Hosted
