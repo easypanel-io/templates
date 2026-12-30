@@ -1,0 +1,45 @@
+name: MijaScope
+description:
+  Turn your database into dashboards your whole team can read. MijaScope is an
+  open-source alternative to Metabase, light enough for a 1 GB server. It only
+  reads MySQL, MariaDB, PostgreSQL and SQLite, and runs as one small container
+  with no extra database. The interface comes in ten languages, including Arabic
+  from right to left.
+instructions: >-
+  Open the app at your assigned domain and create the admin account. The app's
+  own screens say Mijhar, its original name. For MySQL or MariaDB, add your
+  database in the app with a user that can only read. For PostgreSQL, put its
+  address in this service's Environment tab, for example
+  SALES_DB_URL=postgres://reader:password@host:5432/sales, deploy again, and
+  type SALES_DB_URL when you add the database in the app. Everything MijaScope
+  stores is in the /var/lib/mijhar volume.
+changeLog:
+  - date: 2026-12-29
+    description: First Release
+links:
+  - label: Website
+    url: https://mijascope.pages.dev/
+  - label: Documentation
+    url: https://github.com/XJOC/mijhar/blob/main/docs/deploy/install.md
+  - label: Github
+    url: https://github.com/XJOC/mijhar
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: mijascope
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/xjoc/mijhar:v2.20.2
+tags:
+  - Analytics
+  - Business Intelligence
+  - Dashboard
+  - SQL
+  - Open Source
