@@ -1,0 +1,78 @@
+name: Research digest
+description:
+  An AI agent writes you a daily research digest on the topics you follow, with
+  a link to the source of every point. Read it on a private page or in your RSS
+  reader. The agent runs at Automatio, a paid service that starts free with
+  1,000 credits.
+instructions:
+  Open the domain of the service and sign in with the password you set, or with
+  APP_PASSWORD from the Environment tab when you left it empty. Without an
+  Automatio API key the app shows a demo with a saved digest. A digest is
+  written every day at 06:00 UTC and spends credits of your Automatio account.
+changeLog:
+  - date: 2026-12-30
+    description: First Release
+links:
+  - label: Website
+    url: https://automatio.ai
+  - label: Documentation
+    url: https://github.com/automatio-co/research-digest#readme
+  - label: Github
+    url: https://github.com/automatio-co/research-digest
+contributors:
+  - name: Automatio
+    url: https://github.com/automatio-co
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - appVersion
+    - topics
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: research-digest
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: node:24.24.0-alpine
+    appVersion:
+      type: string
+      title: App Version (npm package @automatio-ai/research-digest)
+      default: 1.2.0
+    apiKey:
+      type: string
+      title: Automatio API Key
+      description:
+        Make a key with agent runs switched on at
+        https://automatio.ai/integrations?tab=api-keys. Leave it empty to see
+        the demo.
+    password:
+      type: string
+      title: Password (at least 12 characters, empty for a random one)
+    topics:
+      type: string
+      title: Topics, separated by a semicolon
+      default:
+        New releases of the Node.js runtime; News from the James Webb Space
+        Telescope
+benefits:
+  - title: Every point has a source
+    description: Each point links to the page the agent read it on.
+  - title: No database
+    description:
+      The digests stay in your Automatio account, and the app finds them there.
+features:
+  - title: Daily run
+    description:
+      A digest is written every day at 06:00 UTC, or when you press the button.
+  - title: RSS feed
+    description: Read the last seven digests in your RSS reader.
+  - title: Password
+    description: Nobody else can read your digests or spend your credits.
+tags:
+  - AI
+  - Productivity
+  - Self-Hosted
