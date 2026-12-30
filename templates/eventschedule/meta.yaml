@@ -1,0 +1,37 @@
+name: Event Schedule
+description:
+  Open-source event calendar with ticketing, appointment booking, newsletters
+  and QR check-in. No platform fees, and every paid feature is included when you
+  selfhost.
+instructions:
+  Open the domain and create an account at /sign_up. The first account is the
+  admin.
+changeLog:
+  - date: 2026-12-27
+    description: First Release
+links:
+  - label: Website
+    url: https://eventschedule.com
+  - label: Documentation
+    url: https://eventschedule.com/docs/selfhost/docker
+  - label: Github
+    url: https://github.com/eventschedule/eventschedule
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: eventschedule
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/eventschedule/eventschedule:1.0.162
+tags:
+  - Events
+  - Calendar
+  - Ticketing
+  - Open Source
