@@ -1,0 +1,33 @@
+name: Enramada Community
+description: >-
+  Self-hosted mind maps that look alive — full visual editor, maps stored only
+  on your server. AGPL-3.0, no accounts, no telemetry, no database.
+instructions: >-
+  No setup is required. Open the service domain after deployment and start
+  creating mind maps. Maps are stored in the persistent data volume.
+changeLog:
+  - date: 2026-12-30
+    description: Template Release
+links:
+  - label: Website
+    url: https://enramada.tropikalstudio.com/
+  - label: GitHub
+    url: https://github.com/sharpccess/Enramada-Community
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: enramada-community
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/sharpccess/enramada-community:v0.84.4
+tags:
+  - Mind Map
+  - Productivity
+  - Notes
