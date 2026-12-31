@@ -1,0 +1,49 @@
+name: Lazu
+description: Lazu is an open-source AI gateway and billing ledger built in Go
+  for coding agents (Claude Code, Codex, OpenCode) and video generation APIs. It
+  exposes unified OpenAI-compatible, Anthropic Messages, and Responses
+  endpoints with per-key hard budgets, prompt-cache session affinity, automatic
+  channel failover, and real-time cost tracking.
+instructions: Sign in at the deployed domain with the configured root username
+  and the auto-generated ROOT_PASSWORD shown in the backend service's
+  Environment tab, then add upstream provider credentials and create budgeted
+  API keys.
+changeLog:
+  - date: 2026-12-15
+    description: Initial template release (v0.7.304)
+links:
+  - label: Website
+    url: https://lazu.ai
+  - label: Documentation
+    url: https://lazu.ai/docs
+  - label: Github
+    url: https://github.com/lazu-ai/lazu
+schema:
+  type: object
+  required:
+    - appServiceName
+    - apiServiceImage
+    - frontendServiceImage
+    - rootUsername
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: lazu
+    apiServiceImage:
+      type: string
+      title: API Image
+      default: ghcr.io/lazu-ai/lazu/api:v0.7.304
+    frontendServiceImage:
+      type: string
+      title: Frontend Image
+      default: ghcr.io/lazu-ai/lazu/frontend:v0.7.304
+    rootUsername:
+      type: string
+      title: Root Username
+      default: root
+tags:
+  - AI
+  - Language Models
+  - API Gateway
+  - Self-Hosted
