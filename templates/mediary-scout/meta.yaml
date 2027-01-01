@@ -1,0 +1,47 @@
+name: Mediary Scout
+description: >-
+  Mediary Scout organizes movies and TV shows from personal cloud drives in a
+  self-hosted library. Browse posters and episode lists, track new releases, and
+  resume playback where you left off. The template installs the single-user web
+  app and a private PostgreSQL 16 database.
+instructions: >-
+  Wait for both services to start. Open the app service console and run node
+  scripts/reset-password.mjs to generate your first login password. Sign in at
+  the primary HTTPS domain and change the password in Settings before connecting
+  a drive. Keep the domain on the protected proxy port 3301. Port 3000 is
+  reserved for local access. Redeploy the app after changing the primary domain.
+  Back up PostgreSQL and /app/data together.
+changeLog:
+  - date: 2027-01-01
+    description: Initial release for Mediary Scout v2027.01.01
+links:
+  - label: Website
+    url: https://mediaryscout.app/
+  - label: Documentation
+    url: https://github.com/fancydirty/mediary-scout/blob/main/docs/deploy.md
+  - label: GitHub
+    url: https://github.com/fancydirty/mediary-scout
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+    - databaseServiceName
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: mediary-scout
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/fancydirty/mediary-scout:v2027.01.01
+    databaseServiceName:
+      type: string
+      title: Database Service Name
+      default: mediary-scout-db
+tags:
+  - Media
+  - Movies
+  - TV Shows
+  - Self-Hosted
