@@ -34,12 +34,12 @@ schema:
     appServiceImage:
       type: string
       title: Web Image
-      default: ghcr.io/raktim94/nodedr-restaurant-pos-web:1.49.0
+      default: ghcr.io/raktim94/nodedr-restaurant-pos-web:1.59.5
       description: OrderRestro web app Docker image
     backendServiceImage:
       type: string
       title: Backend Image
-      default: ghcr.io/raktim94/nodedr-restaurant-pos-backend:1.49.0
+      default: ghcr.io/raktim94/nodedr-restaurant-pos-backend:1.59.5
       description: OrderRestro API backend Docker image
 tags:
   - Restaurant
